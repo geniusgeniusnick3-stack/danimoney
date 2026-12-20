@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import json
 import logging
+import math
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone
 from typing import Iterable, Sequence
@@ -141,6 +142,9 @@ class RiskGate:
         except (TypeError, ValueError):
             return ["input unreadable (missing or non-numeric) - fail-closed"]
 
+        if not all(math.isfinite(v) for v in (wallet, active, amount, rate)):
+            return ["input contains non-finite values (NaN/inf) - fail-closed"]
+
         reasons: list[str] = []
 
         # 1. Never commit the entire wallet.
@@ -219,6 +223,18 @@ class FundingStrategy:
             return Decision(
                 decided_at=now, symbol=snap.symbol, action="hold", plan=None,
                 reasons=["market snapshot unreadable (missing or non-numeric) "
+                         "- fail-closed"],
+                snapshot=snap,
+            )
+
+        # NaN and infinity parse fine but compare false against every bound, so a
+        # broken feed would sail through every check and place an order. Reject
+        # them explicitly rather than relying on comparisons.
+        if not all(math.isfinite(v) for v in (rate, wallet, active)):
+            self._last_decision = now
+            return Decision(
+                decided_at=now, symbol=snap.symbol, action="hold", plan=None,
+                reasons=["market snapshot contains non-finite values (NaN/inf) "
                          "- fail-closed"],
                 snapshot=snap,
             )
