@@ -64,7 +64,7 @@
     "ledger": "LEDGER",
     "healthy": "HEALTHY",
     "blocked": "BLOCKED",
-    "data": "Private local dashboard · real historical data · read-only",
+    "data": "Public showcase dashboard · sanitised demo data · read-only",
     "version": "Funding Operations / v0.1 mockup"
   },
   "zh-TW": {
@@ -74,7 +74,7 @@
     "lifecycle": "生命週期",
     "earnings": "收益",
     "events": "事件與健康狀態",
-    "demo": "私人唯讀",
+    "demo": "脫敏展示",
     "menu": "選單",
     "rail": "工作區",
     "readOnly": "唯讀・模擬資料",
@@ -200,7 +200,7 @@
     "ledger": "账本",
     "healthy": "健康",
     "blocked": "已阻挡",
-    "data": "私人本机仪表板・真实历史数据・只读",
+    "data": "公开展示仪表板・脱敏示范数据・只读",
     "version": "Funding Operations / v0.1 示意版"
   }
 }

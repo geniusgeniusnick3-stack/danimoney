@@ -208,7 +208,22 @@ class FundingStrategy:
                     snapshot=snap,
                 )
 
-        if snap.best_lending_rate <= 0 or snap.wallet_balance <= 0:
+        # Coerce once, up front: malformed market data must never raise inside a
+        # live cycle. The whole entry point is fail-closed, not just the gate.
+        try:
+            rate = float(snap.best_lending_rate)
+            wallet = float(snap.wallet_balance)
+            active = float(snap.active_amount)
+        except (TypeError, ValueError):
+            self._last_decision = now
+            return Decision(
+                decided_at=now, symbol=snap.symbol, action="hold", plan=None,
+                reasons=["market snapshot unreadable (missing or non-numeric) "
+                         "- fail-closed"],
+                snapshot=snap,
+            )
+
+        if rate <= 0 or wallet <= 0:
             self._last_decision = now
             return Decision(
                 decided_at=now, symbol=snap.symbol, action="hold", plan=None,
@@ -218,34 +233,33 @@ class FundingStrategy:
 
         # Market below policy floor: sit out rather than quote unreasonably.
         # Quoting above the market does not fill; it only hides the decision.
-        if snap.best_lending_rate < self.policy.min_rate:
+        if rate < self.policy.min_rate:
             self._last_decision = now
             return Decision(
                 decided_at=now, symbol=snap.symbol, action="hold", plan=None,
-                reasons=[f"market rate {snap.best_lending_rate:.4%} is below "
+                reasons=[f"market rate {rate:.4%} is below "
                          f"the policy floor {self.policy.min_rate:.4%}"],
                 snapshot=snap,
             )
 
         # Size the order to the exposure ceiling rather than the whole wallet:
         # never commit 100% of capital to a single venue state.
-        total = snap.wallet_balance + snap.active_amount
-        headroom = total * self.policy.max_active_ratio - snap.active_amount
-        amount = round(min(snap.wallet_balance, max(headroom, 0.0)), 8)
+        total = wallet + active
+        headroom = total * self.policy.max_active_ratio - active
+        amount = round(min(wallet, max(headroom, 0.0)), 8)
 
         if amount <= 0:
             self._last_decision = now
             return Decision(
                 decided_at=now, symbol=snap.symbol, action="hold", plan=None,
                 reasons=[f"no exposure headroom left "
-                         f"(active {snap.active_amount:.2f} of "
-                         f"{total:.2f} total)"],
+                         f"(active {active:.2f} of {total:.2f} total)"],
                 snapshot=snap,
             )
 
         plan = OrderPlan(
             symbol=snap.symbol,
-            rate=max(snap.best_lending_rate, self.policy.min_rate),
+            rate=max(rate, self.policy.min_rate),
             amount=amount,
             duration_days=self.policy.duration_days,
             parts=self._split_parts(amount),
@@ -261,7 +275,7 @@ class FundingStrategy:
                 plan=plan, reasons=reasons, snapshot=snap,
             )
 
-        exposure_pct = (snap.active_amount + amount) / total if total else 0.0
+        exposure_pct = (active + amount) / total if total else 0.0
         return Decision(
             decided_at=now, symbol=snap.symbol, action="place", plan=plan,
             reasons=[

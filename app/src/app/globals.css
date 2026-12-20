@@ -841,8 +841,8 @@ p.sub { color: var(--muted); font-size: 13px; margin: 0 0 20px; line-height: 1.6
 
 
 /* ==========================================================================
-      Disabled buttons and inputs must LOOK disabled.
-      (Reported issue: a disabled save button looked the same as an enabled one.)
+      Disabled buttons and inputs must LOOK disabled: a disabled control that
+      looks identical to an enabled one invites repeated clicks.
    ========================================================================== */
 button:disabled {
   opacity: .38;
