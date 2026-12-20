@@ -259,3 +259,126 @@ def test_placement_rows_have_the_columns_the_table_renders():
         assert row.get("annualized_return_pct") is not None, row["id"]
         assert row.get("actual_lending_time") not in (None, ""), row["id"]
         assert abs(row["annualized_return_pct"] - row["rate_daily"] * 365 * 100) < 0.01
+
+
+# ---------------------------------------------------------------------------
+# 語言切換：以文字節點套字典，不再靠 selector 白名單
+# ---------------------------------------------------------------------------
+
+def _phrases_keys() -> set[str]:
+    """把 index.html 裡 phrases 字典的所有英文鍵收集起來。"""
+    keys = set(re.findall(r"'([^']{2,200})':\s*\{\s*'zh-TW':", HTML))
+    for block in re.findall(r"Object\.assign\(phrases,\{(.*?)\}\);", HTML, re.S):
+        keys |= set(re.findall(r"'([^']{2,200})':\s*\{\s*'zh-TW':", block))
+    return keys
+
+
+def test_translate_helpers_always_receive_three_locales():
+    """L()/t3() 必須三語都給；少給一個，切到那個語言就會顯示 undefined。
+
+    2026-12-21 實測抓到：renderMarket 的兩行只給兩參數 → zh-CN 整列出現 undefined。
+    """
+    two_arg = re.findall(r"(?:[^A-Za-z])(?:L|t3)\('[^']*','[^']*'\)", HTML)
+    assert not two_arg, f"這幾處只給兩個語言：{two_arg[:5]}"
+
+
+def test_language_is_applied_by_walking_text_nodes():
+    """切換語言必須靠「文字節點 → 字典」，不是逐個 selector 指定。
+
+    白名單寫法的破口：任何沒列進 map 的元素永遠停在英文（例：各頁右上角
+    .asof 的 EVIDENCE／ACCOUNTING VIEW／PIPELINE、生命週期卡片內文）。
+    """
+    body = script_body()
+    for fn in ("localizeTree", "restoreTree", "localizeValue"):
+        assert f"function {fn}(" in body, f"缺 {fn}()：又回到 selector 白名單寫法了"
+    assert "document.createTreeWalker" in body, "沒有走訪文字節點"
+    assert "MutationObserver" in body, "動態渲染後沒有重新套用翻譯"
+    # 切回 en 要先還原原文，否則會殘留中文
+    assert re.search(r"applyLanguage\(lang\)\{[^}]*restoreTree\(\)", body), "切回 en 沒有還原原文"
+    assert re.search(r"function relocalize\(\)\{.*?localizeTree\(document\.body\)", body, re.S), "relocalize 沒有收尾套用翻譯"
+
+
+# 靜態標記中允許保留的英文字（識別碼／品牌／交易所名詞／貨幣代碼）
+_ALLOWED_TOKEN = re.compile(
+    r"DEMO-[A-Z0-9-]+|PLAN_[A-Z]+|demo_feed\.log|BITFINEX|FRR|USDT?|fUSD|fUST|FUSD|FUST|"
+    r"UTC(\+08:00)?|API|ID|FEE-ADJUSTED|NET|LEDGER|OPS|EN|v0\.\d|YC|"
+    r"Funding Operations|FUNDING"
+)
+_RULE_PATTERNS = [
+    re.compile(r"^\d+d \d+h$"),
+    re.compile(r"^\d+ (ACTIVE|POSITIONS?|PLACEMENTS|EARNINGS|RECORDS?)$"),
+    re.compile(r"^\d{1,2} [A-Z]{3}( \d{4})?$"),
+    re.compile(r"^\d{1,2} [A-Z]{3} — \d{1,2} [A-Z]{3}$"),
+    re.compile(r"^\d{1,2} [A-Z][a-z]{2} \d{4} · \d{2}:\d{2}:\d{2} UTC$"),
+    re.compile(r"^\d{1,2} [A-Z][a-z]{2} · \d{2}:\d{2}:\d{2}$"),
+    re.compile(r"^\d+ (days?|active positions?)$"),
+    re.compile(r"^[A-Z][A-Z0-9_]*( / [A-Z][A-Z0-9_]*)*$"),
+    re.compile(r"^\d+ records$"),
+    re.compile(r"^CLOSED( \((used|expired)\))?$"),
+    re.compile(r"^Demo trade ID · .+$"),
+    re.compile(r"^.+ · Taipei time$"),
+]
+
+
+def _multi_copy_values() -> set[str]:
+    """multiCopy 的三語字串（放貸部位面板標題／表頭）也是即時覆寫的來源。"""
+    block = re.search(r"const multiCopy=\{(.*?)\}\[lang\]", HTML, re.S)
+    assert block, "找不到 multiCopy"
+    return set(re.findall(r":'([^']{2,200})'", block.group(1)))
+
+
+def _i18n_en_values() -> set[str]:
+    """I18N['en'] 的值＝用 map/arrays 逐元素指定的英文；這些也算「有中文」。"""
+    block = re.search(r"'en':\{(.*?)\},\s*'zh-TW'", HTML, re.S)
+    assert block, "找不到 I18N['en']"
+    return set(re.findall(r":'([^']{2,200})'", block.group(1)))
+
+
+def test_static_markup_has_no_untranslated_english_copy():
+    """靜態 HTML 裡每一段看得到的英文，都必須查得到中文（或屬識別碼）。
+
+    這是「切語言不能只翻一半」的機器化契約：以前靠人工逐頁目視，
+    結果 EVIDENCE／ACCOUNTING VIEW／PIPELINE／側欄標語整批漏掉。
+    """
+    keys = _phrases_keys() | _i18n_en_values() | _multi_copy_values()
+    keys_upper = {k.upper() for k in keys}
+    from html.parser import HTMLParser
+
+    class Leaves(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.skip = 0
+            self.items: list[str] = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ("script", "style", "noscript"):
+                self.skip += 1
+
+        def handle_endtag(self, tag):
+            if tag in ("script", "style", "noscript") and self.skip:
+                self.skip -= 1
+
+        def handle_data(self, data):
+            if not self.skip:
+                text = data.strip()
+                if text:
+                    self.items.append(text)
+
+    parser = Leaves()
+    parser.feed(HTML)
+    missing = []
+    for text in parser.items:
+        if not re.search(r"[A-Za-z]{3,}", text):
+            continue
+        if text in keys or text in {"Funding Operations — Portfolio Dashboard"}:
+            continue
+        if text.upper() in keys_upper:
+            continue
+        if any(p.match(text) for p in _RULE_PATTERNS):
+            continue
+        stripped = _ALLOWED_TOKEN.sub(" ", text)
+        stripped = re.sub(r"[^A-Za-z]", " ", stripped)
+        leftovers = re.findall(r"[A-Za-z]{3,}", stripped)
+        if leftovers:
+            missing.append((text[:60], leftovers))
+    assert not missing, f"這些靜態英文字沒有中文翻譯：{missing[:8]}"
