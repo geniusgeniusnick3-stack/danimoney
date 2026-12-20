@@ -211,7 +211,7 @@ const RULE_W={
 function rw(k){const e=RULE_W[k]||{};return e[current]||e['zh-TW']||'';}
 function cnYMD(y,m,d){return (y?y+rw('y'):'')+m+rw('mo')+d+rw('dy')}
 function localizeValue(raw){
-  if(current==='en')return null;
+  if(isEn())return null;
   const s=String(raw).trim();
   if(!s)return null;
   let m;
@@ -244,7 +244,7 @@ function localizeNode(node){
   node.nodeValue=tr;
 }
 function localizeTree(root){
-  if(current==='en')return;
+  if(isEn())return;
   const w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null);
   let n; while((n=w.nextNode()))localizeNode(n);
 }
@@ -255,13 +255,13 @@ function restoreTree(){
 function asofStamp(lang){
   const iso=((window.__lastDashboard&&window.__lastDashboard.generated_at_utc)||'2026-04-07T00:00:00+00:00');
   const y=iso.slice(0,4), m=Number(iso.slice(5,7)), d=Number(iso.slice(8,10));
-  return lang==='en' ? (String(d).padStart(2,'0')+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]+' '+y+' · 12:00:00 UTC')
-                     : (y+'\u5e74'+m+'\u6708'+d+'\u65e5 · 12:00:00 UTC');
+  return pickLang(lang, (String(d).padStart(2,'0')+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]+' '+y+' · 12:00:00 UTC'),
+                          (y+'\u5e74'+m+'\u6708'+d+'\u65e5 · 12:00:00 UTC'));
 }
 let locTimer=null;
 if(typeof MutationObserver==='function'){
   new MutationObserver(()=>{
-    if(current==='en')return;
+    if(isEn())return;
     clearTimeout(locTimer); locTimer=setTimeout(()=>localizeTree(document.body),60);
   }).observe(document.body,{childList:true,subtree:true,characterData:true});
 }
@@ -282,7 +282,7 @@ document.querySelector('#navScrim').addEventListener('click',()=>setNav(false));
 buttons.forEach(b=>b.addEventListener('click',()=>setNav(false)));
 document.querySelectorAll('.table-wrap').forEach(w=>{const h=document.createElement('div');h.className='table-scroll-hint';h.textContent='← swipe for more columns';w.parentNode.insertBefore(h,w);});
 window.addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
-async function loadHistoryLedger(){try{const d=window.DASHBOARD_HISTORY;if(!d)throw new Error('history data unavailable');const esc=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});const renderPlacements=()=>{const q=document.querySelector('#placementSearch').value.toLowerCase();const a=document.querySelector('#placementAsset').value;const rows=d.placements.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#placementsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.start)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td>'+(current==='en'?x.source:t3('','放貸紀錄','放贷记录'))+'</td><td class="num">'+fmt(x.amount)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'</td><td>'+esc(x.start)+'</td><td>'+esc(x.end)+'</td><td>'+esc(statusText(x.status))+'</td></tr>').join('');document.querySelector('#placementShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};const renderEarnings=()=>{const q=document.querySelector('#earningSearch').value.toLowerCase();const a=document.querySelector('#earningAsset').value;const rows=d.earnings.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#earningsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.date)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td class="num '+(x.amount>=0?'up':'amber')+'">'+(x.amount>=0?'+':'')+fmt(x.amount)+'</td><td class="num">'+fmt(x.balance)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'<br><span class="muted">'+esc(x.actual_lending_start)+' → '+esc(x.actual_lending_end)+'</span></td><td>'+(current==='en'?esc(x.kind):(x.kind==='funding_interest'?t3('','放貸利息','放贷利息'):t3('','帳本事件','账本事件')))+'</td><td>'+esc(x.description==='Sanitised funding interest demonstration'?t3('Sanitised funding interest demonstration','脫敏放貸利息示範','脱敏放贷利息示范'):x.description)+'</td></tr>').join('');document.querySelector('#earningShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};document.querySelector('#historyPlacementCount').textContent=d.placement_count+' '+t3('PLACEMENTS','筆借出','笔借出');document.querySelector('#historyEarningCount').textContent=d.earnings_count+' '+t3('EARNINGS','筆收益','笔收益');if(!loadHistoryLedger._wired){loadHistoryLedger._wired=true;['placementSearch','placementAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderPlacements));['earningSearch','earningAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderEarnings))}renderPlacements();renderEarnings()}catch(e){console.error(e)}}
+async function loadHistoryLedger(){try{const d=window.DASHBOARD_HISTORY;if(!d)throw new Error('history data unavailable');const esc=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});const renderPlacements=()=>{const q=document.querySelector('#placementSearch').value.toLowerCase();const a=document.querySelector('#placementAsset').value;const rows=d.placements.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#placementsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.start)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td>'+t3(x.source,'放貸紀錄','放贷记录')+'</td><td class="num">'+fmt(x.amount)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'</td><td>'+esc(x.start)+'</td><td>'+esc(x.end)+'</td><td>'+esc(statusText(x.status))+'</td></tr>').join('');document.querySelector('#placementShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};const renderEarnings=()=>{const q=document.querySelector('#earningSearch').value.toLowerCase();const a=document.querySelector('#earningAsset').value;const rows=d.earnings.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#earningsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.date)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td class="num '+(x.amount>=0?'up':'amber')+'">'+(x.amount>=0?'+':'')+fmt(x.amount)+'</td><td class="num">'+fmt(x.balance)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'<br><span class="muted">'+esc(x.actual_lending_start)+' → '+esc(x.actual_lending_end)+'</span></td><td>'+(x.kind==='funding_interest'?t3(esc(x.kind),'放貸利息','放贷利息'):t3(esc(x.kind),'帳本事件','账本事件'))+'</td><td>'+esc(x.description==='Sanitised funding interest demonstration'?t3('Sanitised funding interest demonstration','脫敏放貸利息示範','脱敏放贷利息示范'):x.description)+'</td></tr>').join('');document.querySelector('#earningShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};document.querySelector('#historyPlacementCount').textContent=d.placement_count+' '+t3('PLACEMENTS','筆借出','笔借出');document.querySelector('#historyEarningCount').textContent=d.earnings_count+' '+t3('EARNINGS','筆收益','笔收益');if(!loadHistoryLedger._wired){loadHistoryLedger._wired=true;['placementSearch','placementAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderPlacements));['earningSearch','earningAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderEarnings))}renderPlacements();renderEarnings()}catch(e){console.error(e)}}
 loadHistoryLedger();setTimeout(()=>{if(!document.querySelector('#placementsBody').children.length)loadHistoryLedger()},800);
 async function loadHistoricalData(){try{const r=await fetch('data/dashboard_demo.json',{cache:'no-store'});if(!r.ok)throw new Error('history '+r.status);const d=await r.json();window.__lastDashboard=d;const usd=d.snapshots.USD.at(-1)||{};const fmt=n=>Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const u=d.coverage.fUSD,constf=d.coverage.fUST;document.querySelector('#metricWallet').textContent='$'+fmt(usd.wallet_balance);document.querySelector('#metricActive').textContent='$'+fmt(usd.credits_out);document.querySelector('#usdCoverage').textContent=u.trades+' / '+u.credits;document.querySelector('#ustCoverage').textContent=constf.trades+' / '+constf.credits;document.querySelector('#usdLedger').textContent=d.coverage.ledgers.USD;document.querySelector('#ustLedger').textContent=d.coverage.ledgers.UST;document.querySelector('#historySource').textContent='CONNECTED · '+d.generated_at_utc.slice(0,10);const ev=d.events.slice(0,3);document.querySelectorAll('#overview .timeline .event').forEach((el,i)=>{if(!ev[i])return;const e=ev[i];el.querySelector('time').textContent=e.timestamp_local||'';el.querySelector('strong').textContent=e.tag;el.querySelector('p').textContent=e.source+' · '+levelText(e.level)});renderEvents(d);renderActivePositions(d);renderEarnings(d.daily_earnings);renderMarket(d);renderInterest(d);}catch(e){document.querySelector('#historySource').textContent='HISTORY LOAD FAILED';console.error(e)}}
 let earnDays=7, earnSource=[];
@@ -329,6 +329,8 @@ document.addEventListener('click',e=>{
   renderEarnings();
 });
 /* ---------- language-aware helpers ---------- */
+function isEn(){return current==='en'}
+function pickLang(lang,en,zh){return lang==='en'?en:zh}
 function t3(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}
 function levelText(lv){return lv==='WARNING'?t3('WARNING','警告','警告'):lv==='INFO'?t3('INFO','資訊','信息'):lv==='OK'?t3('OK','正常','正常'):lv}
 function statusText(s){const v=String(s||'');return v==='CLOSED (used)'?t3('CLOSED (used)','已結案（已使用）','已结案（已使用）'):v==='CLOSED (expired)'?t3('CLOSED (expired)','已結案（已到期）','已结案（已到期）'):v==='CLOSED'?t3('CLOSED','已結案','已结案'):v==='ACTIVE'?t3('ACTIVE','有效','有效'):v}
@@ -362,7 +364,7 @@ function relocalize(){
 let interestWindow=0;
 function eqL(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}
 function eqMoney(v){return '$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
-function eqDate(iso,lang){const p=String(iso).slice(0,10).split('-');if(p.length<3)return String(iso);const mon=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return lang==='en'?(mon[Number(p[1])-1]+' '+Number(p[2])):(p[1]+'/'+p[2])}
+function eqDate(iso,lang){const p=String(iso).slice(0,10).split('-');if(p.length<3)return String(iso);const mon=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return pickLang(lang,(mon[Number(p[1])-1]+' '+Number(p[2])),(p[1]+'/'+p[2]))}
 function interestFromSeries(series){
   const out=[];
   for(let i=1;i<series.length;i++){

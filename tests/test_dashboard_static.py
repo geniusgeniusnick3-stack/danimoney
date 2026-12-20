@@ -572,28 +572,33 @@ def test_zh_cn_and_zh_tw_strings_use_the_right_script():
     assert not bad, bad[:6]
 
 
-T3_SIGNATURES = (
+LANG_HELPERS = (
+    "function isEn(){return current==='en'}",
+    "function pickLang(lang,en,zh){return lang==='en'?en:zh}",
     "function t3(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}",
     "function eqL(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}",
     "const L=(en,zh,cn)=>current==='zh-TW'?zh:(current==='zh-CN'?cn:en);",
 )
 
 
-def test_language_is_only_selected_through_t3():
-    """語言只能透過 t3()／eqL()／L() 挑字，不准在呼叫端寫三元。
+def test_language_is_only_selected_through_the_helpers():
+    """語言判斷只能出現在五個單行 helper 裡，呼叫端一律透過它們。
 
-    第 7 輪外部審查指出：`index.html:285` 的歷史列渲染用「括號包住的巢狀三元」挑語言，
-    這種寫法每出現一種新形狀，靜態掃描器就得跟著補一條 regex——上一輪補 `t3()`、
-    這輪補 `cnt()`、下一輪補巢狀括號，永遠追不完。改成結構性規則：把呼叫端的三元
-    全部收斂成 `t3('en','繁','簡')`，於是「字串 → 語言」只剩一個出入口，
-    掃描器只要守三字字面值那一類就好。
+    這是被外部審查逼出來的結構：連續四輪各抓到一種新形狀（`t3()`、`cnt()`、
+    三元分支、巢狀括號三元），再下一輪連 `current === 'en' ? …` 也逃掉了。
+    補 regex 永遠追不完，於是把「挑語言」收斂成五個出入口：
 
-    這條測試就是那個出口的守門員：三個 helper 以外，全檔不得再有語言比較三元。
+    - `isEn()`：守衛（`if(isEn()) return`)
+    - `pickLang(lang,en,zh)`：帶 lang 參數的格式器
+    - `t3()` / `eqL()` / `L()`：依全域 `current` 挑字
+
+    這條測試把五個 helper 的本體從原始碼移掉後，全檔不得再出現任何
+    `current|lang === 'en'|'zh-TW'|'zh-CN'`。
     """
     body = script_body()
     stripped = body
-    for sig in T3_SIGNATURES:
-        assert sig in stripped, f"找不到預期的語言 helper：{sig[:40]}"
+    for sig in LANG_HELPERS:
+        assert sig in stripped, f"找不到預期的語言 helper：{sig[:48]}"
         stripped = stripped.replace(sig, "")
-    leftover = re.findall(r"(?:current|lang)\s*===\s*'(?:zh-TW|zh-CN)'\s*\?", stripped)
-    assert not leftover, f"helper 之外仍有 {len(leftover)} 個語言比較三元，請改用 t3()"
+    leftover = re.findall(r"(?:current|lang)\s*===\s*'(?:en|zh-TW|zh-CN)'", stripped)
+    assert not leftover, f"helper 之外仍有 {len(leftover)} 處語言比較，請改用 t3()/isEn()/pickLang()"
