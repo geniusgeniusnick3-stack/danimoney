@@ -1,7 +1,5 @@
 # Danimoney — Funding Operations Platform (Showcase)
 
-[![tests](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml/badge.svg)](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml)
-
 > **中文說明 →** [README.zh-TW.md](README.zh-TW.md)
 
 Architecture and code showcase for a **non-custodial** funding-operations SaaS:
