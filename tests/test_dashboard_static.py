@@ -283,10 +283,11 @@ def test_translate_helpers_always_receive_three_locales():
 
 
 def test_language_is_applied_by_walking_text_nodes():
-    """切換語言必須靠「文字節點 → 字典」，不是逐個 selector 指定。
+    """切換語言要有一層「文字節點 → 字典」的通用套用；selector 白名單不再是唯一機制。
 
-    白名單寫法的破口：任何沒列進 map 的元素永遠停在英文（例：各頁右上角
-    .asof 的 EVIDENCE／ACCOUNTING VIEW／PIPELINE、生命週期卡片內文）。
+    map/arrays 仍存在（處理語意鍵），但白名單的破口是：任何沒列進去的元素永遠
+    停在英文（例：各頁右上角 .asof 的 EVIDENCE／ACCOUNTING VIEW／PIPELINE、
+    生命週期卡片內文）。走訪層就是補這個洞，兩者並存。
     """
     body = script_body()
     for fn in ("localizeTree", "restoreTree", "localizeValue"):
@@ -382,3 +383,18 @@ def test_static_markup_has_no_untranslated_english_copy():
         if leftovers:
             missing.append((text[:60], leftovers))
     assert not missing, f"這些靜態英文字沒有中文翻譯：{missing[:8]}"
+
+
+def test_language_switch_always_restores_english_first():
+    """每一次切語言都要先還原英文原文，不能只有切回 `en` 才還原。
+
+    只綁 `en` 的實測後果：zh-TW → zh-CN 時，節點上還留著繁中譯文，
+    `localizeNode` 的「已是我們寫入的譯文就跳過」判斷會把它當成已套用，
+    於是簡中模式整段顯示繁中（2026-12-21 外部審查抓到；瀏覽器實測
+    lifecycle 仍出現「證據」「示範」「信心度」）。
+    """
+    body = script_body()
+    start = body.index("function applyLanguage(lang){")
+    head = body[start : start + 600]
+    assert "restoreTree()" in head, "applyLanguage 沒有在開頭還原英文原文"
+    assert "if(lang==='en')restoreTree()" not in body, "restoreTree 又被綁回 en，zh-TW→zh-CN 會留繁中"
