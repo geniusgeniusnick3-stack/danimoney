@@ -3983,29 +3983,29 @@
   "market": {
     "fUSD": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
-      "frr_apr_pct": 11,
+      "frr_apr_pct": 10,
       "frr_daily_pct": 0.0001,
-      "frr_24h_min_pct": 11,
+      "frr_24h_min_pct": 9,
       "frr_24h_max_pct": 11,
-      "avg_period_days": 77.64,
-      "provided": 5900000000.0,
-      "used": 5900000000.0,
-      "utilisation_pct": 99,
-      "below_threshold": 400000000.0,
-      "samples": 168
+      "avg_period_days": 30,
+      "provided": 1000000000.0,
+      "used": 900000000.0,
+      "utilisation_pct": 90,
+      "below_threshold": 100000000.0,
+      "samples": 48
     },
     "fUST": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
-      "frr_apr_pct": 10,
+      "frr_apr_pct": 9,
       "frr_daily_pct": 0.0001,
-      "frr_24h_min_pct": 10,
+      "frr_24h_min_pct": 8,
       "frr_24h_max_pct": 10,
-      "avg_period_days": 72.0,
+      "avg_period_days": 30,
       "provided": 500000000.0,
       "used": 400000000.0,
-      "utilisation_pct": 78,
-      "below_threshold": 100000000.0,
-      "samples": 168
+      "utilisation_pct": 80,
+      "below_threshold": 50000000.0,
+      "samples": 48
     }
   }
 }

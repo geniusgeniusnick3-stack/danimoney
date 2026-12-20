@@ -42,10 +42,12 @@ Three ideas carry most of the design:
 1. **Funds stay in the customer's account.** Withdrawal permission is never
    requested, so the platform *cannot* move money out — enforced by the
    exchange's permission model rather than by promise.
-2. **Policy is data, not code.** Rate floors and exposure ceilings live in
-   config, which is why the architecture can be published while the numbers
-   stay private — and why a decision can be replayed against the exact policy
-   that produced it.
+2. **Policy is injected, not hardcoded in the logic.** The strategy receives a
+   policy object; this repository ships `ExamplePolicy`, whose every value is an
+   obvious placeholder. The production build constructs the same object from a
+   private config file — which is why the architecture can be published while the
+   numbers stay private, and why a decision can be replayed against the exact
+   policy that produced it. (The config loader itself is not part of this bundle.)
 3. **The risk gate fails closed.** If a check cannot be evaluated, the answer
    is no. A gate that fails open looks like protection while providing none.
 

@@ -7,3 +7,4 @@ private_history_normalized.json
 *.key
 *.pem
 .DS_Store
+REVIEW_SPEC.md

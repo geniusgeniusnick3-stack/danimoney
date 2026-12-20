@@ -131,31 +131,40 @@ class RiskGate:
 
     def evaluate(self, snap: MarketSnapshot, plan: OrderPlan) -> list[str]:
         """Return reasons to reject. Empty list means the plan may proceed."""
+        # Coerce first: unreadable input must become a veto, not an exception.
+        # An exception is not fail-closed - it is a crash inside a live cycle.
+        try:
+            wallet = float(snap.wallet_balance)
+            active = float(snap.active_amount)
+            amount = float(plan.amount)
+            rate = float(plan.rate)
+        except (TypeError, ValueError):
+            return ["input unreadable (missing or non-numeric) - fail-closed"]
+
         reasons: list[str] = []
 
         # 1. Never commit the entire wallet.
-        total = snap.wallet_balance + snap.active_amount
+        total = wallet + active
         if total <= 0:
             reasons.append("no balance data - cannot evaluate exposure (fail-closed)")
-        elif (snap.active_amount + plan.amount) / total > self.policy.max_active_ratio:
+        elif (active + amount) / total > self.policy.max_active_ratio:
             reasons.append(
                 f"exposure would reach "
-                f"{(snap.active_amount + plan.amount) / total:.0%}, "
+                f"{(active + amount) / total:.0%}, "
                 f"above the {self.policy.max_active_ratio:.0%} ceiling"
             )
 
         # 2. Refuse to quote below the policy floor.
-        if plan.rate < self.policy.min_rate:
+        if rate < self.policy.min_rate:
             reasons.append(
-                f"rate {plan.rate:.4%} is below the policy floor "
+                f"rate {rate:.4%} is below the policy floor "
                 f"{self.policy.min_rate:.4%}"
             )
 
         # 3. Sanity: a plan larger than the wallet is a bug, not an opportunity.
-        if plan.amount > snap.wallet_balance:
+        if amount > wallet:
             reasons.append(
-                f"plan amount {plan.amount:.2f} exceeds wallet "
-                f"{snap.wallet_balance:.2f}"
+                f"plan amount {amount:.2f} exceeds wallet {wallet:.2f}"
             )
 
         return reasons

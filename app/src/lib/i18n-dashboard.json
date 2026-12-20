@@ -6,7 +6,7 @@
     "lifecycle": "Lifecycle explorer",
     "earnings": "Earnings",
     "events": "Events & health",
-    "demo": "PRIVATE READ-ONLY",
+    "demo": "SANITIZED DEMO",
     "menu": "MENU",
     "rail": "Workspace",
     "readOnly": "Read-only · simulated data",
@@ -132,7 +132,7 @@
     "ledger": "帳本",
     "healthy": "健康",
     "blocked": "已阻擋",
-    "data": "私人本機儀表板・真實歷史資料・唯讀",
+    "data": "公開展示儀表板・脫敏示範資料・唯讀",
     "version": "Funding Operations / v0.1 示意版"
   },
   "zh-CN": {
