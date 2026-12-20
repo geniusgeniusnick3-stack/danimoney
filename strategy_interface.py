@@ -252,9 +252,16 @@ class FundingStrategy:
                 plan=plan, reasons=reasons, snapshot=snap,
             )
 
+        exposure_pct = (snap.active_amount + amount) / total if total else 0.0
         return Decision(
             decided_at=now, symbol=snap.symbol, action="place", plan=plan,
-            reasons=[], snapshot=snap,
+            reasons=[
+                f"passed gate: exposure {exposure_pct:.0%} within "
+                f"{self.policy.max_active_ratio:.0%} ceiling",
+                f"rate {plan.rate:.4%} at or above floor "
+                f"{self.policy.min_rate:.4%}",
+            ],
+            snapshot=snap,
         )
 
 

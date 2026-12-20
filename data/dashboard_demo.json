@@ -3261,750 +3261,750 @@
   "events": [
     {
       "timestamp_local": "2026-04-07 02:00:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "OFFER_SKIP",
+      "source": "demo_feed.log",
+      "tag": "PLAN_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:07:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_ENTER",
+      "source": "demo_feed.log",
+      "tag": "PLAN_STEP",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:14:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_PLAN",
+      "source": "demo_feed.log",
+      "tag": "PLAN_BUILD",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:21:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "OFFER_SKIP",
+      "source": "demo_feed.log",
+      "tag": "PLAN_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:28:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_ENTER",
+      "source": "demo_feed.log",
+      "tag": "PLAN_STEP",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:35:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_PLAN",
+      "source": "demo_feed.log",
+      "tag": "PLAN_BUILD",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:42:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "OFFER_SKIP",
+      "source": "demo_feed.log",
+      "tag": "PLAN_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:49:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_ENTER",
+      "source": "demo_feed.log",
+      "tag": "PLAN_STEP",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 02:56:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SUBMIT_PLAN",
+      "source": "demo_feed.log",
+      "tag": "PLAN_BUILD",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:03:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "FUNDS",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:10:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "DEFICIT",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:17:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "DECISION",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:24:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:31:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "LONG_TERM",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:38:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:45:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 03:52:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "BOOT",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 03:59:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "BOOT",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 04:06:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "BOOT",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 04:13:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "BOOT",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 04:20:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 04:27:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 04:34:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 04:41:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 04:48:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 04:55:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:02:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:09:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:16:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:23:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:30:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:37:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:44:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 05:51:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 05:58:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:05:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:12:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:19:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:26:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:33:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:40:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 06:47:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 06:54:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:01:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:08:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:15:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:22:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:29:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:36:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:43:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:50:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 07:57:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:04:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:11:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:18:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:25:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:32:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:39:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:46:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 08:53:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:00:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:07:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:14:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:21:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:28:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:35:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:42:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 09:49:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 09:56:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:03:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:10:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:17:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:24:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:31:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:38:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:45:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:52:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 10:59:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 11:06:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 11:13:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 11:20:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "TG",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "ERROR"
     },
     {
       "timestamp_local": "2026-04-07 11:27:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "TG",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "ERROR"
     },
     {
       "timestamp_local": "2026-04-07 11:34:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 11:41:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 11:48:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 11:55:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:02:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "TG",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "ERROR"
     },
     {
       "timestamp_local": "2026-04-07 12:09:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 12:16:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:23:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:30:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:37:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:44:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 12:51:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 12:58:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:05:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:12:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:19:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 13:26:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:33:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:40:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:47:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 13:54:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 14:01:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:08:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:15:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:22:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:29:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 14:36:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:43:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:50:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 14:57:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:04:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "GATE",
+      "source": "demo_feed.log",
+      "tag": "POLICY_CHECK",
       "level": "INFO"
     },
     {
       "timestamp_local": "2026-04-07 15:11:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:18:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:25:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:32:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:39:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:46:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "SWITCH",
+      "source": "demo_feed.log",
+      "tag": "MODE_READ",
       "level": "WARNING"
     },
     {
       "timestamp_local": "2026-04-07 15:53:00,000",
-      "source": "demo_feed__2026-04-07_00-00-00.log",
-      "tag": "WALLET_SYNCED",
+      "source": "demo_feed.log",
+      "tag": "BALANCE_READ",
       "level": "WARNING"
     }
   ],
   "market": {
     "fUSD": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
-      "frr_apr_pct": 10.92,
+      "frr_apr_pct": 11,
       "frr_daily_pct": 0.0001,
-      "frr_24h_min_pct": 10.92,
-      "frr_24h_max_pct": 11.06,
+      "frr_24h_min_pct": 11,
+      "frr_24h_max_pct": 11,
       "avg_period_days": 77.64,
-      "provided": 5912246527.990909,
-      "used": 5855952333.172759,
-      "utilisation_pct": 99.0,
-      "below_threshold": 410019084.96365505,
+      "provided": 5900000000.0,
+      "used": 5900000000.0,
+      "utilisation_pct": 99,
+      "below_threshold": 400000000.0,
       "samples": 168
     },
     "fUST": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
-      "frr_apr_pct": 9.99,
+      "frr_apr_pct": 10,
       "frr_daily_pct": 0.0001,
-      "frr_24h_min_pct": 9.99,
-      "frr_24h_max_pct": 10.13,
+      "frr_24h_min_pct": 10,
+      "frr_24h_max_pct": 10,
       "avg_period_days": 72.0,
-      "provided": 482530780.0035047,
-      "used": 377779949.49418825,
-      "utilisation_pct": 78.3,
-      "below_threshold": 118619959.46150687,
+      "provided": 500000000.0,
+      "used": 400000000.0,
+      "utilisation_pct": 78,
+      "below_threshold": 100000000.0,
       "samples": 168
     }
   }

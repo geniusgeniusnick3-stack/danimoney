@@ -84,6 +84,26 @@ Then open `http://127.0.0.1:8766/index.html`.
 | Funding engine | Python 3.11+, standard library + exchange REST |
 | Dashboard | Self-contained HTML/CSS/JS on synthetic JSON |
 
+## Known limitations
+
+An honest architecture document lists what does not work yet:
+
+- **Single venue only.** Rate comparison across exchanges would change the sizing
+  logic, not just the client.
+- **The exposure ceiling is static.** A dynamic ceiling (volatility-aware or
+  utilisation-aware) is designed but not implemented.
+- **Deposit attribution is address-based.** A customer sending from a contract
+  account that generates fresh addresses breaks the mapping and needs manual review.
+- **The dashboard is read-only by design**, so operational actions need a separate
+  authenticated path — more friction, deliberately.
+
+## About `app/`
+
+`app/` is a **source excerpt, not a runnable application**. It contains the files
+that carry the design decisions: the layout shell, the i18n dictionary, the sign-in
+page and the design system. The data layer, auth backend, API routes and tests are
+not included, so `next build` will not succeed here. Treat it as reading material.
+
 ## Repository structure
 
 ```text
