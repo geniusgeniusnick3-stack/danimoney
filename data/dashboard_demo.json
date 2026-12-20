@@ -1,0 +1,4011 @@
+{
+  "mode": "public-sanitized-showcase-read-only",
+  "label": "Public sanitized demonstration · no live execution",
+  "generated_at_utc": "2026-04-07T00:00:00+00:00",
+  "coverage": {
+    "fUSD": {
+      "symbol": "fUSD",
+      "display_asset": "USD",
+      "trades": 12,
+      "loans": 2,
+      "credits": 10,
+      "trade_amount_total": 1250.0,
+      "earliest_utc": "2026-01-01T00:00:00+00:00",
+      "latest_utc": "2026-01-14T00:00:00+00:00"
+    },
+    "fUST": {
+      "symbol": "fUST",
+      "display_asset": "USDT",
+      "trades": 12,
+      "loans": 2,
+      "credits": 10,
+      "trade_amount_total": 875.0,
+      "earliest_utc": "2026-01-01T00:00:00+00:00",
+      "latest_utc": "2026-01-14T00:00:00+00:00"
+    },
+    "ledgers": {
+      "USD": 6,
+      "UST": 6
+    },
+    "sqlite": {
+      "usd_snapshots": 0,
+      "usdt_snapshots": 0
+    }
+  },
+  "lifecycle": {
+    "asset": "USD",
+    "original_start": "2026-01-03 09:00 +08:00",
+    "estimated_expiry": "2026-05-03 09:00 +08:00",
+    "source": "sanitized demonstration data",
+    "confidence": "demo"
+  },
+  "daily_earnings": [
+    {
+      "date": "2026-01-01",
+      "usd_net": 0.02,
+      "ust_net": 0.01,
+      "entries": 3
+    },
+    {
+      "date": "2026-01-02",
+      "usd_net": 0.024,
+      "ust_net": 0.013,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-03",
+      "usd_net": 0.028,
+      "ust_net": 0.016,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-04",
+      "usd_net": 0.032,
+      "ust_net": 0.019,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-05",
+      "usd_net": 0.036,
+      "ust_net": 0.022,
+      "entries": 4
+    },
+    {
+      "date": "2026-01-06",
+      "usd_net": 0.04,
+      "ust_net": 0.01,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-07",
+      "usd_net": 0.044,
+      "ust_net": 0.013,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-08",
+      "usd_net": 0.02,
+      "ust_net": 0.016,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-09",
+      "usd_net": 0.024,
+      "ust_net": 0.019,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-10",
+      "usd_net": 0.028,
+      "ust_net": 0.022,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-11",
+      "usd_net": 0.032,
+      "ust_net": 0.01,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-12",
+      "usd_net": 0.036,
+      "ust_net": 0.013,
+      "entries": 6
+    },
+    {
+      "date": "2026-01-13",
+      "usd_net": 0.04,
+      "ust_net": 0.016,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-14",
+      "usd_net": 0.044,
+      "ust_net": 0.019,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-15",
+      "usd_net": 0.02,
+      "ust_net": 0.022,
+      "entries": 1
+    },
+    {
+      "date": "2026-01-16",
+      "usd_net": 0.024,
+      "ust_net": 0.01,
+      "entries": 8
+    },
+    {
+      "date": "2026-01-17",
+      "usd_net": 0.028,
+      "ust_net": 0.013,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-18",
+      "usd_net": 0.032,
+      "ust_net": 0.016,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-19",
+      "usd_net": 0.036,
+      "ust_net": 0.019,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-20",
+      "usd_net": 0.04,
+      "ust_net": 0.022,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-21",
+      "usd_net": 0.044,
+      "ust_net": 0.01,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-22",
+      "usd_net": 0.02,
+      "ust_net": 0.013,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-23",
+      "usd_net": 0.024,
+      "ust_net": 0.016,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-24",
+      "usd_net": 0.028,
+      "ust_net": 0.019,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-25",
+      "usd_net": 0.032,
+      "ust_net": 0.022,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-26",
+      "usd_net": 0.036,
+      "ust_net": 0.01,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-27",
+      "usd_net": 0.04,
+      "ust_net": 0.013,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-28",
+      "usd_net": 0.044,
+      "ust_net": 0.016,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-29",
+      "usd_net": 0.02,
+      "ust_net": 0.019,
+      "entries": 2
+    },
+    {
+      "date": "2026-01-30",
+      "usd_net": 0.024,
+      "ust_net": 0.022,
+      "entries": 2
+    }
+  ],
+  "snapshots": {
+    "USD": [
+      {
+        "date": "2026-01-01",
+        "ts_ms": 1767225600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-02",
+        "ts_ms": 1767312000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-03",
+        "ts_ms": 1767398400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-04",
+        "ts_ms": 1767484800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-05",
+        "ts_ms": 1767571200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-06",
+        "ts_ms": 1767657600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-07",
+        "ts_ms": 1767744000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-08",
+        "ts_ms": 1767830400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-09",
+        "ts_ms": 1767916800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-10",
+        "ts_ms": 1768003200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-11",
+        "ts_ms": 1768089600000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-12",
+        "ts_ms": 1768176000000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-13",
+        "ts_ms": 1768262400000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-14",
+        "ts_ms": 1768348800000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-15",
+        "ts_ms": 1768435200000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-16",
+        "ts_ms": 1768521600000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-17",
+        "ts_ms": 1768608000000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-18",
+        "ts_ms": 1768694400000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-19",
+        "ts_ms": 1768780800000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-20",
+        "ts_ms": 1768867200000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-21",
+        "ts_ms": 1768953600000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-22",
+        "ts_ms": 1769040000000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-23",
+        "ts_ms": 1769126400000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-24",
+        "ts_ms": 1769212800000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-25",
+        "ts_ms": 1769299200000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-26",
+        "ts_ms": 1769385600000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-27",
+        "ts_ms": 1769472000000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-28",
+        "ts_ms": 1769558400000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-29",
+        "ts_ms": 1769644800000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-30",
+        "ts_ms": 1769731200000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-01-31",
+        "ts_ms": 1769817600000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-01",
+        "ts_ms": 1769904000000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-02",
+        "ts_ms": 1769990400000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-03",
+        "ts_ms": 1770076800000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-04",
+        "ts_ms": 1770163200000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-05",
+        "ts_ms": 1770249600000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-06",
+        "ts_ms": 1770336000000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-07",
+        "ts_ms": 1770422400000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-08",
+        "ts_ms": 1770508800000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-09",
+        "ts_ms": 1770595200000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-10",
+        "ts_ms": 1770681600000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-11",
+        "ts_ms": 1770768000000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-12",
+        "ts_ms": 1770854400000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-13",
+        "ts_ms": 1770940800000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-14",
+        "ts_ms": 1771027200000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-15",
+        "ts_ms": 1771113600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-16",
+        "ts_ms": 1771200000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-17",
+        "ts_ms": 1771286400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-18",
+        "ts_ms": 1771372800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-19",
+        "ts_ms": 1771459200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-20",
+        "ts_ms": 1771545600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-21",
+        "ts_ms": 1771632000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-22",
+        "ts_ms": 1771718400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-23",
+        "ts_ms": 1771804800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-24",
+        "ts_ms": 1771891200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-25",
+        "ts_ms": 1771977600000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-26",
+        "ts_ms": 1772064000000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-27",
+        "ts_ms": 1772150400000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-02-28",
+        "ts_ms": 1772236800000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-01",
+        "ts_ms": 1772323200000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-02",
+        "ts_ms": 1772409600000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-03",
+        "ts_ms": 1772496000000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-04",
+        "ts_ms": 1772582400000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-05",
+        "ts_ms": 1772668800000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-06",
+        "ts_ms": 1772755200000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-07",
+        "ts_ms": 1772841600000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-08",
+        "ts_ms": 1772928000000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-09",
+        "ts_ms": 1773014400000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-10",
+        "ts_ms": 1773100800000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-11",
+        "ts_ms": 1773187200000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-12",
+        "ts_ms": 1773273600000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-13",
+        "ts_ms": 1773360000000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-14",
+        "ts_ms": 1773446400000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-15",
+        "ts_ms": 1773532800000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-16",
+        "ts_ms": 1773619200000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-17",
+        "ts_ms": 1773705600000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-18",
+        "ts_ms": 1773792000000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-19",
+        "ts_ms": 1773878400000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-20",
+        "ts_ms": 1773964800000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-21",
+        "ts_ms": 1774051200000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-22",
+        "ts_ms": 1774137600000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-23",
+        "ts_ms": 1774224000000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-24",
+        "ts_ms": 1774310400000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-25",
+        "ts_ms": 1774396800000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-26",
+        "ts_ms": 1774483200000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-27",
+        "ts_ms": 1774569600000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-28",
+        "ts_ms": 1774656000000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-29",
+        "ts_ms": 1774742400000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-30",
+        "ts_ms": 1774828800000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-03-31",
+        "ts_ms": 1774915200000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-01",
+        "ts_ms": 1775001600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-02",
+        "ts_ms": 1775088000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-03",
+        "ts_ms": 1775174400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-04",
+        "ts_ms": 1775260800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-05",
+        "ts_ms": 1775347200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-06",
+        "ts_ms": 1775433600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-07",
+        "ts_ms": 1775520000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-08",
+        "ts_ms": 1775606400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-09",
+        "ts_ms": 1775692800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-10",
+        "ts_ms": 1775779200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-11",
+        "ts_ms": 1775865600000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-12",
+        "ts_ms": 1775952000000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-13",
+        "ts_ms": 1776038400000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-14",
+        "ts_ms": 1776124800000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-15",
+        "ts_ms": 1776211200000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-16",
+        "ts_ms": 1776297600000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-17",
+        "ts_ms": 1776384000000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-18",
+        "ts_ms": 1776470400000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-19",
+        "ts_ms": 1776556800000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-20",
+        "ts_ms": 1776643200000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-21",
+        "ts_ms": 1776729600000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-22",
+        "ts_ms": 1776816000000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-23",
+        "ts_ms": 1776902400000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-24",
+        "ts_ms": 1776988800000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-25",
+        "ts_ms": 1777075200000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-26",
+        "ts_ms": 1777161600000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-27",
+        "ts_ms": 1777248000000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-28",
+        "ts_ms": 1777334400000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-29",
+        "ts_ms": 1777420800000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-04-30",
+        "ts_ms": 1777507200000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-01",
+        "ts_ms": 1777593600000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-02",
+        "ts_ms": 1777680000000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-03",
+        "ts_ms": 1777766400000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-04",
+        "ts_ms": 1777852800000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-05",
+        "ts_ms": 1777939200000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-06",
+        "ts_ms": 1778025600000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-07",
+        "ts_ms": 1778112000000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-08",
+        "ts_ms": 1778198400000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-09",
+        "ts_ms": 1778284800000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-10",
+        "ts_ms": 1778371200000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-11",
+        "ts_ms": 1778457600000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-12",
+        "ts_ms": 1778544000000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-13",
+        "ts_ms": 1778630400000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-14",
+        "ts_ms": 1778716800000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-15",
+        "ts_ms": 1778803200000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-16",
+        "ts_ms": 1778889600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-17",
+        "ts_ms": 1778976000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-18",
+        "ts_ms": 1779062400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-19",
+        "ts_ms": 1779148800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-20",
+        "ts_ms": 1779235200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-21",
+        "ts_ms": 1779321600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-22",
+        "ts_ms": 1779408000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-23",
+        "ts_ms": 1779494400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-24",
+        "ts_ms": 1779580800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-25",
+        "ts_ms": 1779667200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-26",
+        "ts_ms": 1779753600000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-27",
+        "ts_ms": 1779840000000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-28",
+        "ts_ms": 1779926400000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-29",
+        "ts_ms": 1780012800000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-30",
+        "ts_ms": 1780099200000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-05-31",
+        "ts_ms": 1780185600000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-01",
+        "ts_ms": 1780272000000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-02",
+        "ts_ms": 1780358400000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-03",
+        "ts_ms": 1780444800000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-04",
+        "ts_ms": 1780531200000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-05",
+        "ts_ms": 1780617600000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-06",
+        "ts_ms": 1780704000000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-07",
+        "ts_ms": 1780790400000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-08",
+        "ts_ms": 1780876800000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-09",
+        "ts_ms": 1780963200000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-10",
+        "ts_ms": 1781049600000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-11",
+        "ts_ms": 1781136000000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-12",
+        "ts_ms": 1781222400000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-13",
+        "ts_ms": 1781308800000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-14",
+        "ts_ms": 1781395200000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-15",
+        "ts_ms": 1781481600000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-16",
+        "ts_ms": 1781568000000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-17",
+        "ts_ms": 1781654400000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-18",
+        "ts_ms": 1781740800000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-19",
+        "ts_ms": 1781827200000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-20",
+        "ts_ms": 1781913600000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-21",
+        "ts_ms": 1782000000000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-22",
+        "ts_ms": 1782086400000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-23",
+        "ts_ms": 1782172800000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-24",
+        "ts_ms": 1782259200000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-25",
+        "ts_ms": 1782345600000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-26",
+        "ts_ms": 1782432000000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-27",
+        "ts_ms": 1782518400000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-28",
+        "ts_ms": 1782604800000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-29",
+        "ts_ms": 1782691200000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-06-30",
+        "ts_ms": 1782777600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-01",
+        "ts_ms": 1782864000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-02",
+        "ts_ms": 1782950400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-03",
+        "ts_ms": 1783036800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-04",
+        "ts_ms": 1783123200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-05",
+        "ts_ms": 1783209600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-06",
+        "ts_ms": 1783296000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-07",
+        "ts_ms": 1783382400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-08",
+        "ts_ms": 1783468800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-09",
+        "ts_ms": 1783555200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-10",
+        "ts_ms": 1783641600000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-11",
+        "ts_ms": 1783728000000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-12",
+        "ts_ms": 1783814400000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-13",
+        "ts_ms": 1783900800000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-14",
+        "ts_ms": 1783987200000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-15",
+        "ts_ms": 1784073600000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-16",
+        "ts_ms": 1784160000000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-17",
+        "ts_ms": 1784246400000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-18",
+        "ts_ms": 1784332800000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-19",
+        "ts_ms": 1784419200000,
+        "wallet_balance": 1002.35,
+        "available_cash": 14.25,
+        "credits_out": 988.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-20",
+        "ts_ms": 1784505600000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.0,
+        "credits_out": 992.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-21",
+        "ts_ms": 1784592000000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.75,
+        "credits_out": 994.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-22",
+        "ts_ms": 1784678400000,
+        "wallet_balance": 1009.4,
+        "available_cash": 13.5,
+        "credits_out": 995.9,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-23",
+        "ts_ms": 1784764800000,
+        "wallet_balance": 1011.75,
+        "available_cash": 14.25,
+        "credits_out": 997.5,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-24",
+        "ts_ms": 1784851200000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.0,
+        "credits_out": 1002.1,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-25",
+        "ts_ms": 1784937600000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.75,
+        "credits_out": 1003.7,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-26",
+        "ts_ms": 1785024000000,
+        "wallet_balance": 1018.8,
+        "available_cash": 13.5,
+        "credits_out": 1005.3,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-27",
+        "ts_ms": 1785110400000,
+        "wallet_balance": 1000.0,
+        "available_cash": 14.25,
+        "credits_out": 985.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-28",
+        "ts_ms": 1785196800000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.0,
+        "credits_out": 990.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-29",
+        "ts_ms": 1785283200000,
+        "wallet_balance": 1004.7,
+        "available_cash": 12.75,
+        "credits_out": 991.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-30",
+        "ts_ms": 1785369600000,
+        "wallet_balance": 1007.05,
+        "available_cash": 13.5,
+        "credits_out": 993.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-07-31",
+        "ts_ms": 1785456000000,
+        "wallet_balance": 1009.4,
+        "available_cash": 14.25,
+        "credits_out": 995.15,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-01",
+        "ts_ms": 1785542400000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.0,
+        "credits_out": 999.75,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-02",
+        "ts_ms": 1785628800000,
+        "wallet_balance": 1014.1,
+        "available_cash": 12.75,
+        "credits_out": 1001.35,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-03",
+        "ts_ms": 1785715200000,
+        "wallet_balance": 1016.45,
+        "available_cash": 13.5,
+        "credits_out": 1002.95,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-04",
+        "ts_ms": 1785801600000,
+        "wallet_balance": 1018.8,
+        "available_cash": 14.25,
+        "credits_out": 1004.55,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-05",
+        "ts_ms": 1785888000000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.0,
+        "credits_out": 988.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-06",
+        "ts_ms": 1785974400000,
+        "wallet_balance": 1002.35,
+        "available_cash": 12.75,
+        "credits_out": 989.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-07",
+        "ts_ms": 1786060800000,
+        "wallet_balance": 1004.7,
+        "available_cash": 13.5,
+        "credits_out": 991.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-08",
+        "ts_ms": 1786147200000,
+        "wallet_balance": 1007.05,
+        "available_cash": 14.25,
+        "credits_out": 992.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-09",
+        "ts_ms": 1786233600000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.0,
+        "credits_out": 997.4,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-10",
+        "ts_ms": 1786320000000,
+        "wallet_balance": 1011.75,
+        "available_cash": 12.75,
+        "credits_out": 999.0,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-11",
+        "ts_ms": 1786406400000,
+        "wallet_balance": 1014.1,
+        "available_cash": 13.5,
+        "credits_out": 1000.6,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-12",
+        "ts_ms": 1786492800000,
+        "wallet_balance": 1016.45,
+        "available_cash": 14.25,
+        "credits_out": 1002.2,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-13",
+        "ts_ms": 1786579200000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.0,
+        "credits_out": 1006.8,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-14",
+        "ts_ms": 1786665600000,
+        "wallet_balance": 1000.0,
+        "available_cash": 12.75,
+        "credits_out": 987.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-15",
+        "ts_ms": 1786752000000,
+        "wallet_balance": 1002.35,
+        "available_cash": 13.5,
+        "credits_out": 988.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-16",
+        "ts_ms": 1786838400000,
+        "wallet_balance": 1004.7,
+        "available_cash": 14.25,
+        "credits_out": 990.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-17",
+        "ts_ms": 1786924800000,
+        "wallet_balance": 1007.05,
+        "available_cash": 12.0,
+        "credits_out": 995.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-18",
+        "ts_ms": 1787011200000,
+        "wallet_balance": 1009.4,
+        "available_cash": 12.75,
+        "credits_out": 996.65,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-19",
+        "ts_ms": 1787097600000,
+        "wallet_balance": 1011.75,
+        "available_cash": 13.5,
+        "credits_out": 998.25,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-20",
+        "ts_ms": 1787184000000,
+        "wallet_balance": 1014.1,
+        "available_cash": 14.25,
+        "credits_out": 999.85,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-21",
+        "ts_ms": 1787270400000,
+        "wallet_balance": 1016.45,
+        "available_cash": 12.0,
+        "credits_out": 1004.45,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-22",
+        "ts_ms": 1787356800000,
+        "wallet_balance": 1018.8,
+        "available_cash": 12.75,
+        "credits_out": 1006.05,
+        "funding_symbol": "FUSD"
+      },
+      {
+        "date": "2026-08-23",
+        "ts_ms": 1787443200000,
+        "wallet_balance": 1000.0,
+        "available_cash": 13.5,
+        "credits_out": 986.5,
+        "funding_symbol": "FUSD"
+      }
+    ],
+    "USDT": [
+      {
+        "date": "2026-01-01",
+        "ts_ms": 1767225600000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.0,
+        "credits_out": 608.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-02",
+        "ts_ms": 1767312000000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.75,
+        "credits_out": 609.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-03",
+        "ts_ms": 1767398400000,
+        "wallet_balance": 624.7,
+        "available_cash": 13.5,
+        "credits_out": 611.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-04",
+        "ts_ms": 1767484800000,
+        "wallet_balance": 627.05,
+        "available_cash": 14.25,
+        "credits_out": 612.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-05",
+        "ts_ms": 1767571200000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.0,
+        "credits_out": 617.4,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-06",
+        "ts_ms": 1767657600000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.75,
+        "credits_out": 619.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-07",
+        "ts_ms": 1767744000000,
+        "wallet_balance": 634.1,
+        "available_cash": 13.5,
+        "credits_out": 620.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-08",
+        "ts_ms": 1767830400000,
+        "wallet_balance": 636.45,
+        "available_cash": 14.25,
+        "credits_out": 622.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-09",
+        "ts_ms": 1767916800000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.0,
+        "credits_out": 626.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-10",
+        "ts_ms": 1768003200000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.75,
+        "credits_out": 607.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-11",
+        "ts_ms": 1768089600000,
+        "wallet_balance": 622.35,
+        "available_cash": 13.5,
+        "credits_out": 608.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-12",
+        "ts_ms": 1768176000000,
+        "wallet_balance": 624.7,
+        "available_cash": 14.25,
+        "credits_out": 610.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-13",
+        "ts_ms": 1768262400000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.0,
+        "credits_out": 615.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-14",
+        "ts_ms": 1768348800000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.75,
+        "credits_out": 616.65,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-15",
+        "ts_ms": 1768435200000,
+        "wallet_balance": 631.75,
+        "available_cash": 13.5,
+        "credits_out": 618.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-16",
+        "ts_ms": 1768521600000,
+        "wallet_balance": 634.1,
+        "available_cash": 14.25,
+        "credits_out": 619.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-17",
+        "ts_ms": 1768608000000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.0,
+        "credits_out": 624.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-18",
+        "ts_ms": 1768694400000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.75,
+        "credits_out": 626.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-19",
+        "ts_ms": 1768780800000,
+        "wallet_balance": 620.0,
+        "available_cash": 13.5,
+        "credits_out": 606.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-20",
+        "ts_ms": 1768867200000,
+        "wallet_balance": 622.35,
+        "available_cash": 14.25,
+        "credits_out": 608.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-21",
+        "ts_ms": 1768953600000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.0,
+        "credits_out": 612.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-22",
+        "ts_ms": 1769040000000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.75,
+        "credits_out": 614.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-23",
+        "ts_ms": 1769126400000,
+        "wallet_balance": 629.4,
+        "available_cash": 13.5,
+        "credits_out": 615.9,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-24",
+        "ts_ms": 1769212800000,
+        "wallet_balance": 631.75,
+        "available_cash": 14.25,
+        "credits_out": 617.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-25",
+        "ts_ms": 1769299200000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.0,
+        "credits_out": 622.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-26",
+        "ts_ms": 1769385600000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.75,
+        "credits_out": 623.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-27",
+        "ts_ms": 1769472000000,
+        "wallet_balance": 638.8,
+        "available_cash": 13.5,
+        "credits_out": 625.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-28",
+        "ts_ms": 1769558400000,
+        "wallet_balance": 620.0,
+        "available_cash": 14.25,
+        "credits_out": 605.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-29",
+        "ts_ms": 1769644800000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.0,
+        "credits_out": 610.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-30",
+        "ts_ms": 1769731200000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.75,
+        "credits_out": 611.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-01-31",
+        "ts_ms": 1769817600000,
+        "wallet_balance": 627.05,
+        "available_cash": 13.5,
+        "credits_out": 613.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-01",
+        "ts_ms": 1769904000000,
+        "wallet_balance": 629.4,
+        "available_cash": 14.25,
+        "credits_out": 615.15,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-02",
+        "ts_ms": 1769990400000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.0,
+        "credits_out": 619.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-03",
+        "ts_ms": 1770076800000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.75,
+        "credits_out": 621.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-04",
+        "ts_ms": 1770163200000,
+        "wallet_balance": 636.45,
+        "available_cash": 13.5,
+        "credits_out": 622.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-05",
+        "ts_ms": 1770249600000,
+        "wallet_balance": 638.8,
+        "available_cash": 14.25,
+        "credits_out": 624.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-06",
+        "ts_ms": 1770336000000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.0,
+        "credits_out": 608.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-07",
+        "ts_ms": 1770422400000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.75,
+        "credits_out": 609.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-08",
+        "ts_ms": 1770508800000,
+        "wallet_balance": 624.7,
+        "available_cash": 13.5,
+        "credits_out": 611.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-09",
+        "ts_ms": 1770595200000,
+        "wallet_balance": 627.05,
+        "available_cash": 14.25,
+        "credits_out": 612.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-10",
+        "ts_ms": 1770681600000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.0,
+        "credits_out": 617.4,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-11",
+        "ts_ms": 1770768000000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.75,
+        "credits_out": 619.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-12",
+        "ts_ms": 1770854400000,
+        "wallet_balance": 634.1,
+        "available_cash": 13.5,
+        "credits_out": 620.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-13",
+        "ts_ms": 1770940800000,
+        "wallet_balance": 636.45,
+        "available_cash": 14.25,
+        "credits_out": 622.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-14",
+        "ts_ms": 1771027200000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.0,
+        "credits_out": 626.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-15",
+        "ts_ms": 1771113600000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.75,
+        "credits_out": 607.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-16",
+        "ts_ms": 1771200000000,
+        "wallet_balance": 622.35,
+        "available_cash": 13.5,
+        "credits_out": 608.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-17",
+        "ts_ms": 1771286400000,
+        "wallet_balance": 624.7,
+        "available_cash": 14.25,
+        "credits_out": 610.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-18",
+        "ts_ms": 1771372800000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.0,
+        "credits_out": 615.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-19",
+        "ts_ms": 1771459200000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.75,
+        "credits_out": 616.65,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-20",
+        "ts_ms": 1771545600000,
+        "wallet_balance": 631.75,
+        "available_cash": 13.5,
+        "credits_out": 618.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-21",
+        "ts_ms": 1771632000000,
+        "wallet_balance": 634.1,
+        "available_cash": 14.25,
+        "credits_out": 619.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-22",
+        "ts_ms": 1771718400000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.0,
+        "credits_out": 624.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-23",
+        "ts_ms": 1771804800000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.75,
+        "credits_out": 626.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-24",
+        "ts_ms": 1771891200000,
+        "wallet_balance": 620.0,
+        "available_cash": 13.5,
+        "credits_out": 606.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-25",
+        "ts_ms": 1771977600000,
+        "wallet_balance": 622.35,
+        "available_cash": 14.25,
+        "credits_out": 608.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-26",
+        "ts_ms": 1772064000000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.0,
+        "credits_out": 612.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-27",
+        "ts_ms": 1772150400000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.75,
+        "credits_out": 614.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-02-28",
+        "ts_ms": 1772236800000,
+        "wallet_balance": 629.4,
+        "available_cash": 13.5,
+        "credits_out": 615.9,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-01",
+        "ts_ms": 1772323200000,
+        "wallet_balance": 631.75,
+        "available_cash": 14.25,
+        "credits_out": 617.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-02",
+        "ts_ms": 1772409600000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.0,
+        "credits_out": 622.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-03",
+        "ts_ms": 1772496000000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.75,
+        "credits_out": 623.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-04",
+        "ts_ms": 1772582400000,
+        "wallet_balance": 638.8,
+        "available_cash": 13.5,
+        "credits_out": 625.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-05",
+        "ts_ms": 1772668800000,
+        "wallet_balance": 620.0,
+        "available_cash": 14.25,
+        "credits_out": 605.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-06",
+        "ts_ms": 1772755200000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.0,
+        "credits_out": 610.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-07",
+        "ts_ms": 1772841600000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.75,
+        "credits_out": 611.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-08",
+        "ts_ms": 1772928000000,
+        "wallet_balance": 627.05,
+        "available_cash": 13.5,
+        "credits_out": 613.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-09",
+        "ts_ms": 1773014400000,
+        "wallet_balance": 629.4,
+        "available_cash": 14.25,
+        "credits_out": 615.15,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-10",
+        "ts_ms": 1773100800000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.0,
+        "credits_out": 619.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-11",
+        "ts_ms": 1773187200000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.75,
+        "credits_out": 621.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-12",
+        "ts_ms": 1773273600000,
+        "wallet_balance": 636.45,
+        "available_cash": 13.5,
+        "credits_out": 622.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-13",
+        "ts_ms": 1773360000000,
+        "wallet_balance": 638.8,
+        "available_cash": 14.25,
+        "credits_out": 624.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-14",
+        "ts_ms": 1773446400000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.0,
+        "credits_out": 608.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-15",
+        "ts_ms": 1773532800000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.75,
+        "credits_out": 609.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-16",
+        "ts_ms": 1773619200000,
+        "wallet_balance": 624.7,
+        "available_cash": 13.5,
+        "credits_out": 611.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-17",
+        "ts_ms": 1773705600000,
+        "wallet_balance": 627.05,
+        "available_cash": 14.25,
+        "credits_out": 612.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-18",
+        "ts_ms": 1773792000000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.0,
+        "credits_out": 617.4,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-19",
+        "ts_ms": 1773878400000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.75,
+        "credits_out": 619.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-20",
+        "ts_ms": 1773964800000,
+        "wallet_balance": 634.1,
+        "available_cash": 13.5,
+        "credits_out": 620.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-21",
+        "ts_ms": 1774051200000,
+        "wallet_balance": 636.45,
+        "available_cash": 14.25,
+        "credits_out": 622.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-22",
+        "ts_ms": 1774137600000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.0,
+        "credits_out": 626.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-23",
+        "ts_ms": 1774224000000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.75,
+        "credits_out": 607.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-24",
+        "ts_ms": 1774310400000,
+        "wallet_balance": 622.35,
+        "available_cash": 13.5,
+        "credits_out": 608.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-25",
+        "ts_ms": 1774396800000,
+        "wallet_balance": 624.7,
+        "available_cash": 14.25,
+        "credits_out": 610.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-26",
+        "ts_ms": 1774483200000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.0,
+        "credits_out": 615.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-27",
+        "ts_ms": 1774569600000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.75,
+        "credits_out": 616.65,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-28",
+        "ts_ms": 1774656000000,
+        "wallet_balance": 631.75,
+        "available_cash": 13.5,
+        "credits_out": 618.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-29",
+        "ts_ms": 1774742400000,
+        "wallet_balance": 634.1,
+        "available_cash": 14.25,
+        "credits_out": 619.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-30",
+        "ts_ms": 1774828800000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.0,
+        "credits_out": 624.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-03-31",
+        "ts_ms": 1774915200000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.75,
+        "credits_out": 626.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-01",
+        "ts_ms": 1775001600000,
+        "wallet_balance": 620.0,
+        "available_cash": 13.5,
+        "credits_out": 606.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-02",
+        "ts_ms": 1775088000000,
+        "wallet_balance": 622.35,
+        "available_cash": 14.25,
+        "credits_out": 608.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-03",
+        "ts_ms": 1775174400000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.0,
+        "credits_out": 612.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-04",
+        "ts_ms": 1775260800000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.75,
+        "credits_out": 614.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-05",
+        "ts_ms": 1775347200000,
+        "wallet_balance": 629.4,
+        "available_cash": 13.5,
+        "credits_out": 615.9,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-06",
+        "ts_ms": 1775433600000,
+        "wallet_balance": 631.75,
+        "available_cash": 14.25,
+        "credits_out": 617.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-07",
+        "ts_ms": 1775520000000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.0,
+        "credits_out": 622.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-08",
+        "ts_ms": 1775606400000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.75,
+        "credits_out": 623.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-09",
+        "ts_ms": 1775692800000,
+        "wallet_balance": 638.8,
+        "available_cash": 13.5,
+        "credits_out": 625.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-10",
+        "ts_ms": 1775779200000,
+        "wallet_balance": 620.0,
+        "available_cash": 14.25,
+        "credits_out": 605.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-11",
+        "ts_ms": 1775865600000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.0,
+        "credits_out": 610.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-12",
+        "ts_ms": 1775952000000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.75,
+        "credits_out": 611.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-13",
+        "ts_ms": 1776038400000,
+        "wallet_balance": 627.05,
+        "available_cash": 13.5,
+        "credits_out": 613.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-14",
+        "ts_ms": 1776124800000,
+        "wallet_balance": 629.4,
+        "available_cash": 14.25,
+        "credits_out": 615.15,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-15",
+        "ts_ms": 1776211200000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.0,
+        "credits_out": 619.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-16",
+        "ts_ms": 1776297600000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.75,
+        "credits_out": 621.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-17",
+        "ts_ms": 1776384000000,
+        "wallet_balance": 636.45,
+        "available_cash": 13.5,
+        "credits_out": 622.95,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-18",
+        "ts_ms": 1776470400000,
+        "wallet_balance": 638.8,
+        "available_cash": 14.25,
+        "credits_out": 624.55,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-19",
+        "ts_ms": 1776556800000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.0,
+        "credits_out": 608.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-20",
+        "ts_ms": 1776643200000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.75,
+        "credits_out": 609.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-21",
+        "ts_ms": 1776729600000,
+        "wallet_balance": 624.7,
+        "available_cash": 13.5,
+        "credits_out": 611.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-22",
+        "ts_ms": 1776816000000,
+        "wallet_balance": 627.05,
+        "available_cash": 14.25,
+        "credits_out": 612.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-23",
+        "ts_ms": 1776902400000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.0,
+        "credits_out": 617.4,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-24",
+        "ts_ms": 1776988800000,
+        "wallet_balance": 631.75,
+        "available_cash": 12.75,
+        "credits_out": 619.0,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-25",
+        "ts_ms": 1777075200000,
+        "wallet_balance": 634.1,
+        "available_cash": 13.5,
+        "credits_out": 620.6,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-26",
+        "ts_ms": 1777161600000,
+        "wallet_balance": 636.45,
+        "available_cash": 14.25,
+        "credits_out": 622.2,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-27",
+        "ts_ms": 1777248000000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.0,
+        "credits_out": 626.8,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-28",
+        "ts_ms": 1777334400000,
+        "wallet_balance": 620.0,
+        "available_cash": 12.75,
+        "credits_out": 607.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-29",
+        "ts_ms": 1777420800000,
+        "wallet_balance": 622.35,
+        "available_cash": 13.5,
+        "credits_out": 608.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-04-30",
+        "ts_ms": 1777507200000,
+        "wallet_balance": 624.7,
+        "available_cash": 14.25,
+        "credits_out": 610.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-01",
+        "ts_ms": 1777593600000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.0,
+        "credits_out": 615.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-02",
+        "ts_ms": 1777680000000,
+        "wallet_balance": 629.4,
+        "available_cash": 12.75,
+        "credits_out": 616.65,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-03",
+        "ts_ms": 1777766400000,
+        "wallet_balance": 631.75,
+        "available_cash": 13.5,
+        "credits_out": 618.25,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-04",
+        "ts_ms": 1777852800000,
+        "wallet_balance": 634.1,
+        "available_cash": 14.25,
+        "credits_out": 619.85,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-05",
+        "ts_ms": 1777939200000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.0,
+        "credits_out": 624.45,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-06",
+        "ts_ms": 1778025600000,
+        "wallet_balance": 638.8,
+        "available_cash": 12.75,
+        "credits_out": 626.05,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-07",
+        "ts_ms": 1778112000000,
+        "wallet_balance": 620.0,
+        "available_cash": 13.5,
+        "credits_out": 606.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-08",
+        "ts_ms": 1778198400000,
+        "wallet_balance": 622.35,
+        "available_cash": 14.25,
+        "credits_out": 608.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-09",
+        "ts_ms": 1778284800000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.0,
+        "credits_out": 612.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-10",
+        "ts_ms": 1778371200000,
+        "wallet_balance": 627.05,
+        "available_cash": 12.75,
+        "credits_out": 614.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-11",
+        "ts_ms": 1778457600000,
+        "wallet_balance": 629.4,
+        "available_cash": 13.5,
+        "credits_out": 615.9,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-12",
+        "ts_ms": 1778544000000,
+        "wallet_balance": 631.75,
+        "available_cash": 14.25,
+        "credits_out": 617.5,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-13",
+        "ts_ms": 1778630400000,
+        "wallet_balance": 634.1,
+        "available_cash": 12.0,
+        "credits_out": 622.1,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-14",
+        "ts_ms": 1778716800000,
+        "wallet_balance": 636.45,
+        "available_cash": 12.75,
+        "credits_out": 623.7,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-15",
+        "ts_ms": 1778803200000,
+        "wallet_balance": 638.8,
+        "available_cash": 13.5,
+        "credits_out": 625.3,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-16",
+        "ts_ms": 1778889600000,
+        "wallet_balance": 620.0,
+        "available_cash": 14.25,
+        "credits_out": 605.75,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-17",
+        "ts_ms": 1778976000000,
+        "wallet_balance": 622.35,
+        "available_cash": 12.0,
+        "credits_out": 610.35,
+        "funding_symbol": "FUST"
+      },
+      {
+        "date": "2026-05-18",
+        "ts_ms": 1779062400000,
+        "wallet_balance": 624.7,
+        "available_cash": 12.75,
+        "credits_out": 611.95,
+        "funding_symbol": "FUST"
+      }
+    ]
+  },
+  "active_positions": [
+    {
+      "id": "DEMO-POS-000001",
+      "asset": "USD",
+      "symbol": "fUSD",
+      "kind": "credit",
+      "amount": 520.0,
+      "status": "ACTIVE",
+      "rate_daily": 0.00025,
+      "period_days": 30,
+      "remaining_label": "21d 04h"
+    },
+    {
+      "id": "DEMO-POS-000002",
+      "asset": "USD",
+      "symbol": "fUSD",
+      "kind": "credit",
+      "amount": 465.0,
+      "status": "ACTIVE",
+      "rate_daily": 0.00027,
+      "period_days": 60,
+      "remaining_label": "47d 16h"
+    },
+    {
+      "id": "DEMO-POS-000003",
+      "asset": "USDT",
+      "symbol": "fUST",
+      "kind": "credit",
+      "amount": 611.95,
+      "status": "ACTIVE",
+      "rate_daily": 0.00022,
+      "period_days": 14,
+      "remaining_label": "09d 08h"
+    }
+  ],
+  "active_offers": [
+    {
+      "id": "DEMO-OFFER-000001",
+      "asset": "USD",
+      "symbol": "fUSD",
+      "kind": "offer",
+      "amount": 1.5,
+      "status": "OPEN",
+      "rate_daily": 0.00024,
+      "period_days": 30
+    }
+  ],
+  "events": [
+    {
+      "timestamp_local": "2026-04-07 02:00:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "OFFER_SKIP",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:07:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_ENTER",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:14:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_PLAN",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:21:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "OFFER_SKIP",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:28:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_ENTER",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:35:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_PLAN",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:42:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "OFFER_SKIP",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:49:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_ENTER",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 02:56:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SUBMIT_PLAN",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:03:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "FUNDS",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:10:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "DEFICIT",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:17:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "DECISION",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:24:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:31:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "LONG_TERM",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:38:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:45:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:52:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "BOOT",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 03:59:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "BOOT",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:06:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "BOOT",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:13:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "BOOT",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:20:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:27:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:34:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:41:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:48:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 04:55:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:02:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:09:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:16:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:23:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:30:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:37:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:44:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:51:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 05:58:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:05:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:12:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:19:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:26:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:33:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:40:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:47:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 06:54:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:01:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:08:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:15:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:22:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:29:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:36:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:43:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:50:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 07:57:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:04:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:11:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:18:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:25:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:32:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:39:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:46:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 08:53:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:00:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:07:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:14:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:21:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:28:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:35:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:42:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:49:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 09:56:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:03:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:10:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:17:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:24:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:31:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:38:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:45:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:52:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 10:59:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:06:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:13:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:20:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "TG",
+      "level": "ERROR"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:27:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "TG",
+      "level": "ERROR"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:34:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:41:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:48:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 11:55:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:02:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "TG",
+      "level": "ERROR"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:09:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:16:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:23:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:30:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:37:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:44:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:51:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 12:58:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:05:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:12:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:19:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:26:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:33:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:40:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:47:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 13:54:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:01:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:08:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:15:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:22:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:29:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:36:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:43:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:50:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 14:57:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:04:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "GATE",
+      "level": "INFO"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:11:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:18:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:25:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:32:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:39:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:46:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "SWITCH",
+      "level": "WARNING"
+    },
+    {
+      "timestamp_local": "2026-04-07 15:53:00,000",
+      "source": "demo_feed__2026-04-07_00-00-00.log",
+      "tag": "WALLET_SYNCED",
+      "level": "WARNING"
+    }
+  ],
+  "market": {
+    "fUSD": {
+      "as_of_utc": "2026-04-07T00:00:00+00:00",
+      "frr_apr_pct": 10.92,
+      "frr_daily_pct": 0.0001,
+      "frr_24h_min_pct": 10.92,
+      "frr_24h_max_pct": 11.06,
+      "avg_period_days": 77.64,
+      "provided": 5912246527.990909,
+      "used": 5855952333.172759,
+      "utilisation_pct": 99.0,
+      "below_threshold": 410019084.96365505,
+      "samples": 168
+    },
+    "fUST": {
+      "as_of_utc": "2026-04-07T00:00:00+00:00",
+      "frr_apr_pct": 9.99,
+      "frr_daily_pct": 0.0001,
+      "frr_24h_min_pct": 9.99,
+      "frr_24h_max_pct": 10.13,
+      "avg_period_days": 72.0,
+      "provided": 482530780.0035047,
+      "used": 377779949.49418825,
+      "utilisation_pct": 78.3,
+      "below_threshold": 118619959.46150687,
+      "samples": 168
+    }
+  }
+}

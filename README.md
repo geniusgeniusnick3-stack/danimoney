@@ -1,0 +1,94 @@
+# Danimoney — Funding Operations Platform (Showcase)
+
+Architecture and code showcase for a **non-custodial** funding-operations SaaS:
+customers connect a restricted exchange API key, and the platform lends their
+balance on the peer-to-peer funding market on their behalf. Funds never leave
+the customer's own exchange account.
+
+> **This repository is a sanitised demonstration bundle.** Every number here is
+> synthetic. There is no live account, no exchange connection, and no live
+> performance claim.
+
+## What you can look at
+
+| Path | What it shows |
+|---|---|
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | System design, security model, and the reasoning behind each decision |
+| [`strategy_interface.py`](strategy_interface.py) | **Runnable.** The decision pipeline: market snapshot → policy → risk gate → order plan → replayable record |
+| [`app/`](app/) | UI source excerpt: layout shell, i18n dashboard dictionary, sign-in flow, design system |
+| [`index.html`](index.html) | The operations dashboard itself, running on synthetic data |
+| [`PRODUCT.md`](PRODUCT.md) | Product scope and safety constraints |
+
+Try the strategy interface — it runs on the standard library alone:
+
+```bash
+python3 strategy_interface.py
+```
+
+It prints four market scenarios (normal, wallet nearly lent, market below the
+policy floor, no balance) and a cooldown demonstration, then a replay summary.
+Every decision records *why*, including the ones that did nothing.
+
+## The short version of the architecture
+
+```
+Web app (Next.js)  →  workers (Node)  →  funding engine (Python, one process per tenant)  →  exchange
+```
+
+Three ideas carry most of the design:
+
+1. **Funds stay in the customer's account.** Withdrawal permission is never
+   requested, so the platform *cannot* move money out — enforced by the
+   exchange's permission model rather than by promise.
+2. **Policy is data, not code.** Rate floors and exposure ceilings live in
+   config, which is why the architecture can be published while the numbers
+   stay private — and why a decision can be replayed against the exact policy
+   that produced it.
+3. **The risk gate fails closed.** If a check cannot be evaluated, the answer
+   is no. A gate that fails open looks like protection while providing none.
+
+`ARCHITECTURE.md` covers the rest, including the parts that do not work yet.
+
+## Data and safety boundaries
+
+This showcase intentionally does **not** include:
+
+- Exchange API credentials, key-binding crypto, or authenticated clients
+- Order submission, cancellation, reconciliation, or any write path
+- Production policy values: rate floors, exposure ceilings, split sizes,
+  duration rules, allocation rules
+- Customer data, real balances, real on-chain addresses, tenant identifiers
+- Infrastructure details: hosts, paths, ports, deployment configuration
+- Live performance claims
+
+All history records use synthetic identifiers such as `DEMO-000001` and
+`DEMO-EARN-000001`.
+
+## Run the dashboard locally
+
+```bash
+python3 -m http.server 8766 --bind 127.0.0.1
+```
+
+Then open `http://127.0.0.1:8766/index.html`.
+
+## Stack
+
+| Layer | Technology |
+|---|---|
+| Web application | Next.js (App Router), React, TypeScript |
+| Data | PostgreSQL, Drizzle ORM |
+| Workers | Node.js (TypeScript), one supervisor per tenant |
+| Funding engine | Python 3.11+, standard library + exchange REST |
+| Dashboard | Self-contained HTML/CSS/JS on synthetic JSON |
+
+## Repository structure
+
+```text
+ARCHITECTURE.md               System design and engineering decisions
+strategy_interface.py         Runnable decision-pipeline demonstration
+PRODUCT.md                    Product scope and safety constraints
+index.html                    Operations dashboard UI
+app/                          UI source excerpt (Next.js)
+data/                         Synthetic demonstration data
+```

@@ -1,0 +1,155 @@
+/**
+ * Dashboard i18n: 66 keys x 3 languages.
+ *
+ * The dictionary lives in `i18n-dashboard.json`; edit copy there.
+ * Do not duplicate it here - two copies will drift apart.
+ */
+import dict from './i18n-dashboard.json';
+
+export type Lang = 'en' | 'zh-TW' | 'zh-CN';
+
+export const LANGS: { value: Lang; label: string }[] = [
+  { value: 'en', label: 'EN' },
+  { value: 'zh-TW', label: '繁中' },
+  { value: 'zh-CN', label: '简中' },
+];
+
+const DICT = dict as Record<Lang, Record<string, string>>;
+
+/** 取字串；找不到就回退英文，再回退鍵名（永遠不會顯示 undefined）。 */
+export function t(lang: Lang, key: string): string {
+  return DICT[lang]?.[key] ?? DICT.en?.[key] ?? key;
+}
+
+/** 依語言組出「A / B / C」這種多語清單（有些詞不在字典裡）。 */
+export const extra = {
+  btcBoughtTotal: { en: 'BTC bought (total)', 'zh-TW': '累計買入 BTC', 'zh-CN': '累计买入 BTC' },
+  btcHeldNow: { en: 'Held now', 'zh-TW': '目前持有', 'zh-CN': '目前持有' },
+  btcWithdrawnNote: { en: 'incl. withdrawn', 'zh-TW': '含已提領', 'zh-CN': '含已提领' },
+  availableCash: { en: 'Available cash', 'zh-TW': '可用資金', 'zh-CN': '可用资金' },
+  utilization: { en: 'Utilization', 'zh-TW': '資金使用率', 'zh-CN': '资金使用率' },
+  openOffers: { en: 'Open offers', 'zh-TW': '未成交掛單', 'zh-CN': '未成交挂单' },
+  historicalCoverage: { en: 'Historical coverage', 'zh-TW': '歷史資料涵蓋', 'zh-CN': '历史数据涵盖' },
+  tradesCredits: { en: 'trades / credits', 'zh-TW': '成交 / 部位', 'zh-CN': '成交 / 部位' },
+  ledgerEntries: { en: 'ledger entries', 'zh-TW': '帳本筆數', 'zh-CN': '账本笔数' },
+  marketBenchmark: { en: 'Market benchmark', 'zh-TW': '市場基準', 'zh-CN': '市场基准' },
+  bestDemand: { en: 'Best borrower demand', 'zh-TW': '需求最高利率', 'zh-CN': '需求最高利率' },
+  marketFrr: { en: 'Market FRR (reference)', 'zh-TW': '市場 FRR（參考）', 'zh-CN': '市场 FRR（参考）' },
+  marketFrrNote: {
+    en: 'Reference rate only — not the rate your funds actually earn.',
+    'zh-TW': '僅為市場參考利率，不代表你的資金實際成交利率。',
+    'zh-CN': '仅为市场参考利率，不代表你的资金实际成交利率。',
+  },
+  marketP30P50: { en: 'Market p30 / p50', 'zh-TW': '市場 p30 / p50', 'zh-CN': '市场 p30 / p50' },
+  yourRate: { en: 'Your lending rate', 'zh-TW': '你的放貸利率', 'zh-CN': '你的放贷利率' },
+  noValue: { en: 'not reported', 'zh-TW': '交易所未報值', 'zh-CN': '交易所未报值' },
+  depth: { en: 'Borrower demand depth (top 6)', 'zh-TW': '借款需求深度（前 6 檔）', 'zh-CN': '借款需求深度（前 6 档）' },
+  dateId: { en: 'Date / ID', 'zh-TW': '日期 / ID', 'zh-CN': '日期 / ID' },
+  annualized: { en: 'Annualized return', 'zh-TW': '年化報酬', 'zh-CN': '年化报酬' },
+  actualTime: { en: 'Actual lending time', 'zh-TW': '實際放貸時間', 'zh-CN': '实际放贷时间' },
+  dailyRate: { en: 'Daily rate', 'zh-TW': '每日利率', 'zh-CN': '日利率' },
+  segmentStart: { en: 'Segment start', 'zh-TW': '區段起始', 'zh-CN': '区段起始' },
+  expires: { en: 'Expires', 'zh-TW': '到期', 'zh-CN': '到期' },
+  status: { en: 'Status', 'zh-TW': '狀態', 'zh-CN': '状态' },
+  start: { en: 'Start', 'zh-TW': '開始', 'zh-CN': '开始' },
+  end: { en: 'End', 'zh-TW': '結束', 'zh-CN': '结束' },
+  balance: { en: 'Balance', 'zh-TW': '餘額', 'zh-CN': '余额' },
+  description: { en: 'Description', 'zh-TW': '說明', 'zh-CN': '说明' },
+  type: { en: 'Type', 'zh-TW': '類型', 'zh-CN': '类型' },
+  currency: { en: 'Currency', 'zh-TW': '幣別', 'zh-CN': '币别' },
+  syncStatus: { en: 'Bitfinex read', 'zh-TW': 'Bitfinex 讀取', 'zh-CN': 'Bitfinex 读取' },
+  keyLabel: { en: 'API key', 'zh-TW': 'API 金鑰', 'zh-CN': 'API 密钥' },
+  ownership: { en: 'Execution', 'zh-TW': '執行歸屬', 'zh-CN': '执行归属' },
+  externalHosted: { en: 'Externally hosted (read-only)', 'zh-TW': '外部託管（平台只讀）', 'zh-CN': '外部托管（平台只读）' },
+  platformRunning: { en: 'Platform executing', 'zh-TW': '平台執行中', 'zh-CN': '平台执行中' },
+  tenantState: { en: 'Tenant state', 'zh-TW': '租戶狀態', 'zh-CN': '租户状态' },
+  exempt: { en: 'Exempt', 'zh-TW': '豁免', 'zh-CN': '豁免' },
+  exemptYes: { en: 'Yes (no platform fee, no limits)', 'zh-TW': '是（不計服務費、不受限）', 'zh-CN': '是（不计服务费、不受限）' },
+  exemptNo: { en: 'No', 'zh-TW': '否', 'zh-CN': '否' },
+  syncedCurrencies: { en: 'Synced currencies', 'zh-TW': '已同步幣別', 'zh-CN': '已同步币别' },
+  lastRead: { en: 'Last read', 'zh-TW': '最後讀取', 'zh-CN': '最后读取' },
+  result: { en: 'Result', 'zh-TW': '結果', 'zh-CN': '结果' },
+  readFailed: { en: 'READ FAILED', 'zh-TW': '讀取失敗', 'zh-CN': '读取失败' },
+  dataFreshness: { en: 'Data freshness', 'zh-TW': '資料即時性', 'zh-CN': '数据即时性' },
+  wallet: { en: 'Wallet', 'zh-TW': '錢包', 'zh-CN': '钱包' },
+  days: { en: 'days', 'zh-TW': '天', 'zh-CN': '天' },
+  notSynced: { en: 'not synced yet', 'zh-TW': '尚未同步', 'zh-CN': '尚未同步' },
+  noPositions: { en: 'No active lending positions', 'zh-TW': '目前沒有進行中的放貸部位', 'zh-CN': '目前没有进行中的放贷部位' },
+  noPlacements: { en: 'No history yet (appears after sync)', 'zh-TW': '還沒有歷史紀錄（同步後會出現）', 'zh-CN': '还没有历史记录（同步后会出现）' },
+  noEarnings: { en: 'No interest entries yet', 'zh-TW': '還沒有利息入帳紀錄', 'zh-CN': '还没有利息入账记录' },
+  noEvents: { en: 'No events yet', 'zh-TW': '尚無事件紀錄', 'zh-CN': '尚无事件记录' },
+  noDaily: { en: 'No interest in this period', 'zh-TW': '這段期間沒有利息紀錄', 'zh-CN': '这段期间没有利息记录' },
+  entries: { en: 'Entries', 'zh-TW': '帳本筆數', 'zh-CN': '账本笔数' },
+  net30: { en: 'Net interest', 'zh-TW': '淨收益', 'zh-CN': '净收益' },
+  exchangeFee: { en: 'Exchange fee', 'zh-TW': '交易所手續費', 'zh-CN': '交易所手续费' },
+  platformFeeZero: { en: 'Platform service fee', 'zh-TW': '平台服務費', 'zh-CN': '平台服务费' },
+  grossNote: { en: 'before 15% fee', 'zh-TW': '扣手續費前', 'zh-CN': '扣手续费前' },
+  feeNote: { en: 'Bitfinex 15%', 'zh-TW': 'Bitfinex 15%', 'zh-CN': 'Bitfinex 15%' },
+  netNote: { en: 'after 15% fee', 'zh-TW': '已扣 15% 手續費', 'zh-CN': '已扣 15% 手续费' },
+  scrollHint: { en: '← swipe for more columns', 'zh-TW': '← 左右滑動看更多欄位', 'zh-CN': '← 左右滑动看更多栏位' },
+  lastSync: { en: 'LAST SYNC', 'zh-TW': '最後同步', 'zh-CN': '最后同步' },
+  positionParams: { en: 'Position parameters', 'zh-TW': '部位參數', 'zh-CN': '部位参数' },
+  principal: { en: 'Principal', 'zh-TW': '本金', 'zh-CN': '本金' },
+  period: { en: 'Period', 'zh-TW': '天期', 'zh-CN': '天期' },
+  grossApr: { en: 'Gross APR', 'zh-TW': '毛利率', 'zh-CN': '毛利率' },
+  netApr: { en: 'Net APR (after 15%)', 'zh-TW': '淨年化（扣 15%）', 'zh-CN': '净年化（扣 15%）' },
+  elapsed: { en: 'Elapsed', 'zh-TW': '已走過', 'zh-CN': '已走过' },
+  accrued: { en: 'Interest accrued (est.)', 'zh-TW': '累計已收利息（估）', 'zh-CN': '累计已收利息（估）' },
+  expiresAt: { en: 'Expected expiry', 'zh-TW': '預計到期', 'zh-CN': '预计到期' },
+  todayLabel: { en: 'Today', 'zh-TW': '今天', 'zh-CN': '今天' },
+  liveFromExchange: { en: 'LIVE FROM EXCHANGE', 'zh-TW': '交易所即時值', 'zh-CN': '交易所即时值' },
+  periodDays: { en: 'day funding', 'zh-TW': '天期放貸', 'zh-CN': '天期放贷' },
+  dayStart: { en: 'start', 'zh-TW': '起算', 'zh-CN': '起算' },
+  dayEnd: { en: 'expiry', 'zh-TW': '到期', 'zh-CN': '到期' },
+  // ---- 放貸控制 / 設定 / DCA（新增面板，三語都要有）----
+  ctrlTitle: { en: 'Lending control', 'zh-TW': '放貸控制', 'zh-CN': '放贷控制' },
+  ctrlActive: { en: 'Lending', 'zh-TW': '放貸中', 'zh-CN': '放贷中' },
+  ctrlPausing: { en: 'Pausing (finishing round)', 'zh-TW': '暫停中（等本輪結束）', 'zh-CN': '暂停中（等本轮结束）' },
+  ctrlPaused: { en: 'Paused', 'zh-TW': '已暫停', 'zh-CN': '已暂停' },
+  ctrlReady: { en: 'Ready to start', 'zh-TW': '待啟動', 'zh-CN': '待启动' },
+  ctrlPending: { en: 'No API key', 'zh-TW': '尚未綁定金鑰', 'zh-CN': '尚未绑定密钥' },
+  ctrlError: { en: 'Error', 'zh-TW': '異常，需處理', 'zh-CN': '异常，需处理' },
+  ctrlOffboarded: { en: 'Offboarded', 'zh-TW': '已退出', 'zh-CN': '已退出' },
+  serviceBalance: { en: 'Service balance', 'zh-TW': '服務費餘額', 'zh-CN': '服务费余额' },
+  exemptNoFee: { en: 'Exempt (no fee)', 'zh-TW': '豁免（不計費）', 'zh-CN': '豁免（不计费）' },
+  exemptNoLimit: { en: 'Exempt (no limits)', 'zh-TW': '豁免（不受限）', 'zh-CN': '豁免（不受限）' },
+  trial: { en: 'Trial', 'zh-TW': '試用期', 'zh-CN': '试用期' },
+  trialEnded: { en: 'Ended', 'zh-TW': '已結束', 'zh-CN': '已结束' },
+  btnStart: { en: 'Start lending', 'zh-TW': '啟動放貸', 'zh-CN': '启动放贷' },
+  btnPause: { en: 'Pause lending', 'zh-TW': '暫停放貸', 'zh-CN': '暂停放贷' },
+  pauseHintLong: { en: '"Pause" only stops new offers — money already lent out cannot be recalled and keeps accruing interest until maturity (Bitfinex mechanism).', 'zh-TW': '「暫停」只是不再掛新單——已借出的部位不會被收回，會照合約計息到到期為止（Bitfinex 的機制）。', 'zh-CN': '「暂停」只是不再挂新单——已借出的仓位不会被收回，会照合约计息到到期为止（Bitfinex 的机制）。' },
+  pausingNote: { en: 'Pausing: the current round is finishing. This view refreshes every 8s; "Start lending" unlocks once the state becomes Paused.', 'zh-TW': '暫停中：等這一輪跑完就會停止。狀態每 8 秒自動更新，變成「已暫停」後就能按「啟動放貸」。', 'zh-CN': '暂停中：等这一轮跑完就会停止。状态每 8 秒自动更新，变成「已暂停」后就能按「启动放贷」。' },
+  activeNote: { en: 'Currently lending, so "Start lending" is locked. Press "Pause lending" to stop.', 'zh-TW': '目前放貸中，所以「啟動放貸」是鎖住的（已經在跑了）。要停請按「暫停放貸」。', 'zh-CN': '目前放贷中，所以「启动放贷」是锁住的。要停请按「暂停放贷」。' },
+  setTitle: { en: 'Lending settings', 'zh-TW': '放貸設定', 'zh-CN': '放贷设置' },
+  editable: { en: 'Editable', 'zh-TW': '可修改', 'zh-CN': '可修改' },
+  readOnlyRunning: { en: 'Lending · read-only', 'zh-TW': '放貸中・僅供檢視', 'zh-CN': '放贷中・仅供查看' },
+  ccyLabel: { en: 'Lending currencies', 'zh-TW': '放貸幣別', 'zh-CN': '放贷币别' },
+  dcaLabel: { en: 'BTC DCA (buy BTC with monthly interest)', 'zh-TW': 'BTC DCA（每月用利息買 BTC）', 'zh-CN': 'BTC DCA（每月用利息买 BTC）' },
+  enable: { en: 'Enable', 'zh-TW': '啟用', 'zh-CN': '启用' },
+  perBuyAmount: { en: '(target amount per buy)', 'zh-TW': '（每次想買的金額）', 'zh-CN': '（每次想买的金额）' },
+  currentSetting: { en: 'Current', 'zh-TW': '目前設定', 'zh-CN': '当前设置' },
+  notLending: { en: 'No lending', 'zh-TW': '不放貸', 'zh-CN': '不放贷' },
+  noBtc: { en: 'No BTC', 'zh-TW': '不買 BTC', 'zh-CN': '不买 BTC' },
+  btcPair: { en: 'BTC pair', 'zh-TW': 'BTC 交易對', 'zh-CN': 'BTC 交易对' },
+  btnSave: { en: 'Save settings', 'zh-TW': '儲存設定', 'zh-CN': '保存设置' },
+  saving: { en: 'Saving…', 'zh-TW': '儲存中…', 'zh-CN': '保存中…' },
+  unsaved: { en: 'Unsaved changes', 'zh-TW': '有未儲存的變更', 'zh-CN': '有未保存的变更' },
+  saved: { en: 'Saved. Takes effect next time you press "Start lending".', 'zh-TW': '已儲存。下次按「啟動放貸」時生效。', 'zh-CN': '已保存。下次按「启动放贷」时生效。' },
+  dcaExplainer: { en: 'Monthly: the engine checks whether this month\'s lending interest reaches your amount (plus a fee buffer). If yes it buys once; if not it buys nothing and re-checks next month. Unused interest keeps earning. Funded by interest only — principal is never touched.', 'zh-TW': 'DCA 每月結算一次。系統看這個月的放貸利息有沒有達到你設定的金額（含手續費緩衝）——達到就買一次，不足就這個月不買、下個月重新計算。沒用到的利息照常累積。資金來源是利息，不動用本金。', 'zh-CN': 'DCA 每月结算一次。系统看这个月的放贷利息有没有达到你设定的金额（含手续费缓冲）——达到就买一次，不足就这个月不买、下个月重新计算。没用到的利息照常累积。资金来源是利息，不动用本金。' },
+  dcaPairNote: { en: 'Each currency is a separate lending instance, buying with that currency\'s wallet: USD lends → tBTCUSD, USDT lends → tBTCUST (Bitfinex supports both).', 'zh-TW': '每個幣別是各自獨立的放貸實例，用該幣別的錢包買入：放貸 USD 買 tBTCUSD、放貸 USDT 買 tBTCUST（Bitfinex 兩個交易對都有）。', 'zh-CN': '每个币别是各自独立的放贷实例，用该币别的钱包买入：放贷 USD 买 tBTCUSD、放贷 USDT 买 tBTCUST（Bitfinex 两个交易对都有）。' },
+  dcaAccum: { en: 'BTC DCA accumulation', 'zh-TW': 'BTC DCA 累積', 'zh-CN': 'BTC DCA 累积' },
+  dcaInvested: { en: 'Invested', 'zh-TW': '累積投入', 'zh-CN': '累积投入' },
+  dcaBtc: { en: 'BTC acquired', 'zh-TW': '累積 BTC', 'zh-CN': '累积 BTC' },
+  dcaAvgCost: { en: 'Avg cost', 'zh-TW': '平均成本', 'zh-CN': '平均成本' },
+  dcaPerBtc: { en: 'per BTC', 'zh-TW': '每顆 BTC', 'zh-CN': '每颗 BTC' },
+  dcaBuys: { en: 'Purchases', 'zh-TW': '買入次數', 'zh-CN': '买入次数' },
+  dcaDate: { en: 'Date', 'zh-TW': '日期', 'zh-CN': '日期' },
+  dcaPair: { en: 'Pair', 'zh-TW': '交易對', 'zh-CN': '交易对' },
+  dcaPrice: { en: 'Price', 'zh-TW': '價格', 'zh-CN': '价格' },
+  dcaSpent: { en: 'Spent', 'zh-TW': '投入金額', 'zh-CN': '投入金额' },
+  // ---- 放貸控制 / 設定 / DCA（新增面板，三語都要有）----
+} as const;
+
+export function x(key: keyof typeof extra, lang: Lang): string {
+  return extra[key][lang] ?? extra[key].en;
+}
