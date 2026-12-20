@@ -76,6 +76,20 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 Then open `http://127.0.0.1:8766/index.html`.
 
+## Tests
+
+The decision pipeline ships with tests, because the claims above are mechanical:
+
+```bash
+python3 -m pytest -q      # pytest is the only development dependency
+```
+
+36 tests cover every branch (place / hold / veto), the fail-closed paths
+(unreadable values, non-finite `NaN`/`inf` at both the entry point and the risk
+gate), order sizing and splitting, the replay summary, and the boundaries this
+repository claims: standard library only, no network or exchange client, no
+production policy values.
+
 ## Stack
 
 | Layer | Technology |
@@ -111,6 +125,7 @@ not included, so `next build` will not succeed here. Treat it as reading materia
 ```text
 ARCHITECTURE.md               System design and engineering decisions
 strategy_interface.py         Runnable decision-pipeline demonstration
+tests/                        pytest suite for the decision pipeline
 PRODUCT.md                    Product scope and safety constraints
 index.html                    Operations dashboard UI
 app/                          UI source excerpt (Next.js)

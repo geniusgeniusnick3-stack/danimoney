@@ -69,6 +69,18 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 然後開啟 `http://127.0.0.1:8766/index.html`。
 
+## 測試
+
+決策流程附測試，因為上面那些宣稱都是可以被機械檢查的：
+
+```bash
+python3 -m pytest -q      # pytest 是唯一的開發相依
+```
+
+36 個測試涵蓋：每個分支（place / hold / veto）、fail-closed 路徑（無法讀取的
+值、入口與風控閘門兩處的 `NaN`/`inf`）、下單規模與拆單、重放摘要，以及這個
+repo 宣稱的邊界：只用標準函式庫、沒有網路或交易所 client、不含生產政策數值。
+
 ## 技術棧
 
 | 層 | 技術 |
@@ -90,6 +102,7 @@ python3 -m http.server 8766 --bind 127.0.0.1
 ```text
 ARCHITECTURE.md               系統設計與工程決策（英文）
 strategy_interface.py         可執行的決策流程示範
+tests/                        決策流程的 pytest 測試
 PRODUCT.md                    產品範圍與安全限制
 index.html                    放貸作業儀表板
 app/                          UI 程式碼節錄（Next.js）
