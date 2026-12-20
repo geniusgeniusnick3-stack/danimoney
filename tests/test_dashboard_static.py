@@ -538,8 +538,9 @@ def _bilingual_strings() -> list[tuple[str, str, str]]:
     for a, b, c in re.findall(r"'([^']*)'\s*,\s*'([^']*)'\s*,\s*'([^']*)'", HTML):
         if _has_cjk(b) and _has_cjk(c):
             out.append(("triple-literal", b, c))
-    # 三元分支兩個方向都要收：`x==='zh-TW' ? 繁 : 簡` 的 else 分支就是簡中值，
-    # 只收 `==='zh-CN' ? X` 會漏掉它（第 6 輪外部審查指出的缺口）。
+    # 三元分支兩個方向都收（防禦性）：`x==='zh-TW' ? 繁 : 簡` 的 else 分支就是簡中值。
+    # 第 7 輪之後正常情況這裡收不到東西，因為語言挑選一律走 t3()，
+    # 由 test_language_is_only_selected_through_t3 守著。
     for m in re.finditer(
         r"(?:current|lang)\s*===\s*'(zh-TW|zh-CN)'\s*\?\s*'([^']*)'\s*:\s*'([^']*)'", HTML
     ):
@@ -569,3 +570,30 @@ def test_zh_cn_and_zh_tw_strings_use_the_right_script():
         if wrong_tw:
             bad.append((label, "zh-TW", tw[:40], "".join(wrong_tw), "".join(SIMP_TO_TRAD[c] for c in wrong_tw)))
     assert not bad, bad[:6]
+
+
+T3_SIGNATURES = (
+    "function t3(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}",
+    "function eqL(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}",
+    "const L=(en,zh,cn)=>current==='zh-TW'?zh:(current==='zh-CN'?cn:en);",
+)
+
+
+def test_language_is_only_selected_through_t3():
+    """語言只能透過 t3()／eqL()／L() 挑字，不准在呼叫端寫三元。
+
+    第 7 輪外部審查指出：`index.html:285` 的歷史列渲染用「括號包住的巢狀三元」挑語言，
+    這種寫法每出現一種新形狀，靜態掃描器就得跟著補一條 regex——上一輪補 `t3()`、
+    這輪補 `cnt()`、下一輪補巢狀括號，永遠追不完。改成結構性規則：把呼叫端的三元
+    全部收斂成 `t3('en','繁','簡')`，於是「字串 → 語言」只剩一個出入口，
+    掃描器只要守三字字面值那一類就好。
+
+    這條測試就是那個出口的守門員：三個 helper 以外，全檔不得再有語言比較三元。
+    """
+    body = script_body()
+    stripped = body
+    for sig in T3_SIGNATURES:
+        assert sig in stripped, f"找不到預期的語言 helper：{sig[:40]}"
+        stripped = stripped.replace(sig, "")
+    leftover = re.findall(r"(?:current|lang)\s*===\s*'(?:zh-TW|zh-CN)'\s*\?", stripped)
+    assert not leftover, f"helper 之外仍有 {len(leftover)} 個語言比較三元，請改用 t3()"
