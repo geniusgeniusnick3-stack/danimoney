@@ -538,8 +538,14 @@ def _bilingual_strings() -> list[tuple[str, str, str]]:
     for a, b, c in re.findall(r"'([^']*)'\s*,\s*'([^']*)'\s*,\s*'([^']*)'", HTML):
         if _has_cjk(b) and _has_cjk(c):
             out.append(("triple-literal", b, c))
-    for m in re.finditer(r"(?:current|lang)\s*===\s*'zh-CN'\s*\?\s*'([^']*)'", HTML):
-        out.append(("ternary", "", m.group(1)))
+    # 三元分支兩個方向都要收：`x==='zh-TW' ? 繁 : 簡` 的 else 分支就是簡中值，
+    # 只收 `==='zh-CN' ? X` 會漏掉它（第 6 輪外部審查指出的缺口）。
+    for m in re.finditer(
+        r"(?:current|lang)\s*===\s*'(zh-TW|zh-CN)'\s*\?\s*'([^']*)'\s*:\s*'([^']*)'", HTML
+    ):
+        tag, first, second = m.groups()
+        tw, cn = (first, second) if tag == "zh-TW" else (second, first)
+        out.append((f"ternary {tag}", tw, cn))
     for v in re.findall(r"'zh-CN'\s*:\s*'([^']*)'", HTML):
         out.append(("zh-CN value", "", v))
     return out
