@@ -398,3 +398,21 @@ def test_language_switch_always_restores_english_first():
     head = body[start : start + 600]
     assert "restoreTree()" in head, "applyLanguage 沒有在開頭還原英文原文"
     assert "if(lang==='en')restoreTree()" not in body, "restoreTree 又被綁回 en，zh-TW→zh-CN 會留繁中"
+
+
+def test_localisation_rules_hold_no_hardcoded_chinese():
+    """規則函式本體不得出現中文字面值：所有中文都要經 RULE_W／rw() 分繁簡。
+
+    2026-12-21 外部審查連兩輪抓到同一家族：規則裡直接寫死繁中字串
+    （`台北時間`、`示範交易 ID`），簡中模式就露出繁體字。修法是把它們搬進
+    `RULE_W` 的 zh-TW／zh-CN 兩欄，並用這條測試釘住「函式本體零中文」。
+    """
+    body = script_body()
+    for fn, nxt in (("function cnYMD(", "function localizeValue("),
+                    ("function localizeValue(", "function localizeNode(")):
+        seg = body[body.index(fn) : body.index(nxt)]
+        cjk = set(re.findall(r"[\u4e00-\u9fff]", seg))
+        assert not cjk, f"{fn} 內有中文字面值：{''.join(sorted(cjk))}"
+    for key in ("day", "hour", "active", "pos", "tpe", "tradeId", "y", "mo", "dy"):
+        assert f"{key}:{{'zh-TW'" in body, f"RULE_W 缺 {key}"
+        assert f"{key}:{{'zh-TW'" in body and "'zh-CN'" in body, "RULE_W 缺 zh-CN 欄"

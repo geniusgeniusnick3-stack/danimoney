@@ -197,25 +197,37 @@ const originalLeafText=new Map([...document.querySelectorAll('*')].filter(el=>!e
 const ORIG = new WeakMap();           // textNode -> {en, applied}
 const MONS = {JAN:1,FEB:2,MAR:3,APR:4,MAY:5,JUN:6,JUL:7,AUG:8,SEP:9,OCT:10,NOV:11,DEC:12};
 const MON_SHORT = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
-function cnYMD(y,m,d){return (y?y+'\u5e74':'')+m+'\u6708'+d+'\u65e5'}
+const RULE_W={
+  day:{'zh-TW':'\u5929','zh-CN':'\u5929'}, hour:{'zh-TW':'\u5c0f\u6642','zh-CN':'\u5c0f\u65f6'},
+  active:{'zh-TW':'\u7b46\u6709\u6548','zh-CN':'\u7b14\u6709\u6548'},
+  pos:{'zh-TW':'\u7b46\u90e8\u4f4d','zh-CN':'\u7b14\u90e8\u4f4d'},
+  tpe:{'zh-TW':'\u53f0\u5317\u6642\u9593','zh-CN':'\u53f0\u5317\u65f6\u95f4'},
+  tradeId:{'zh-TW':'\u793a\u7bc4\u4ea4\u6613 ID','zh-CN':'\u793a\u8303\u4ea4\u6613 ID'},
+  y:{'zh-TW':'\u5e74','zh-CN':'\u5e74'}, mo:{'zh-TW':'\u6708','zh-CN':'\u6708'},
+  dy:{'zh-TW':'\u65e5','zh-CN':'\u65e5'}
+};
+/* 規則輸出的中文字一律經由 rw()：函式本體不得出現中文字面值，
+   否則簡中／繁中會露出來（2026-12-21 外部審查逐輪抓到的正是這種殘留）。 */
+function rw(k){const e=RULE_W[k]||{};return e[current]||e['zh-TW']||'';}
+function cnYMD(y,m,d){return (y?y+rw('y'):'')+m+rw('mo')+d+rw('dy')}
 function localizeValue(raw){
   if(current==='en')return null;
   const s=String(raw).trim();
   if(!s)return null;
   let m;
-  if((m=s.match(/^(\d+)d (\d+)h$/))) return m[1]+'\u5929 '+m[2]+'\u5c0f\u6642';
-  if((m=s.match(/^(\d+) ACTIVE$/))) return m[1]+' \u7b46\u6709\u6548';
-  if((m=s.match(/^(\d+) POSITIONS?$/))) return m[1]+' \u7b46\u90e8\u4f4d';
+  if((m=s.match(/^(\d+)d (\d+)h$/))) return m[1]+rw('day')+' '+m[2]+rw('hour');
+  if((m=s.match(/^(\d+) ACTIVE$/))) return m[1]+' '+rw('active');
+  if((m=s.match(/^(\d+) POSITIONS?$/))) return m[1]+' '+rw('pos');
   if((m=s.match(/^(\d{1,2}) ([A-Z]{3}) (\d{4})$/)) && MONS[m[2]]) return cnYMD(m[3],MONS[m[2]],Number(m[1]));
   if((m=s.match(/^(\d{1,2}) ([A-Z]{3}) — (\d{1,2}) ([A-Z]{3})$/)) && MONS[m[2]] && MONS[m[4]])
     return cnYMD('',MONS[m[2]],Number(m[1]))+' — '+cnYMD('',MONS[m[4]],Number(m[3]));
   if((m=s.match(/^(\d{1,2}) ([A-Z]{3})$/)) && MONS[m[2]]) return cnYMD('',MONS[m[2]],Number(m[1]));
   if((m=s.match(/^(\d{1,2}) ([A-Z][a-z]{2}) (\d{4}) · (\d{2}:\d{2}:\d{2} UTC)$/)) && MON_SHORT[m[2]])
     return cnYMD(m[3],MON_SHORT[m[2]],Number(m[1]))+' · '+m[4];
-  if((m=s.match(/^Demo trade ID · (.+)$/))) return (current==='zh-CN'?'\u793a\u8303\u4ea4\u6613 ID':'\u793a\u7bc4\u4ea4\u6613 ID')+' · '+m[1];
-  if((m=s.match(/^(.+) · Taipei time$/))) return m[1]+' · 台北時間';
+  if((m=s.match(/^Demo trade ID · (.+)$/))) return rw('tradeId')+' · '+m[1];
+  if((m=s.match(/^(.+) · Taipei time$/))) return m[1]+' · '+rw('tpe');
   if((m=s.match(/^(\d{1,2}) ([A-Z][a-z]{2}) · (\d{2}:\d{2}:\d{2})$/)) && MON_SHORT[m[2]])
-    return MON_SHORT[m[2]]+'月'+Number(m[1])+'日 · '+m[3];
+    return MON_SHORT[m[2]]+rw('mo')+Number(m[1])+rw('dy')+' · '+m[3];
   const hit=phrases[s];
   if(hit) return Object.prototype.hasOwnProperty.call(hit,current)?hit[current]:null;
   return null;
