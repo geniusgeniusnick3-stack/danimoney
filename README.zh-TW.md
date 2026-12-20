@@ -1,6 +1,8 @@
 # Danimoney（戴尼瑪尼）— 放貸作業平台（展示版）
 
 > [English version →](README.md)
+>
+> **Live demo →** [geniusgeniusnick3-stack.github.io/danimoney](https://geniusgeniusnick3-stack.github.io/danimoney/)
 
 一套**非託管**放貸 SaaS 的架構與程式碼展示：客戶綁定受限制的交易所 API
 key，平台代為在 P2P funding 市場放貸。**資金始終留在客戶自己的交易所帳戶**。
@@ -13,6 +15,7 @@ key，平台代為在 P2P funding 市場放貸。**資金始終留在客戶自�
 
 | 路徑 | 內容 |
 |---|---|
+| **[Live demo](https://geniusgeniusnick3-stack.github.io/danimoney/)** | 儀表板直接在瀏覽器跑，合成資料，不用安裝 |
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | 系統設計、安全模型、每個決策背後的理由（英文） |
 | [`strategy_interface.py`](strategy_interface.py) | **可直接執行**。決策流程：市場快照 → 政策 → 風控閘門 → 下單計畫 → 可重放的決策紀錄 |
 | [`app/`](app/) | UI 程式碼節錄：版面骨架、儀表板 i18n 字典、登入流程、設計系統 |

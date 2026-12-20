@@ -1,6 +1,10 @@
 # Danimoney — Funding Operations Platform (Showcase)
 
+[![tests](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml/badge.svg)](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml)
+
 > **中文說明 →** [README.zh-TW.md](README.zh-TW.md)
+>
+> **Live demo →** [geniusgeniusnick3-stack.github.io/danimoney](https://geniusgeniusnick3-stack.github.io/danimoney/)
 
 Architecture and code showcase for a **non-custodial** funding-operations SaaS:
 customers connect a restricted exchange API key, and the platform lends their
@@ -15,6 +19,7 @@ the customer's own exchange account.
 
 | Path | What it shows |
 |---|---|
+| **[Live demo](https://geniusgeniusnick3-stack.github.io/danimoney/)** | The dashboard running in the browser, on synthetic data — no install |
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | System design, security model, and the reasoning behind each decision |
 | [`strategy_interface.py`](strategy_interface.py) | **Runnable.** The decision pipeline: market snapshot → policy → risk gate → order plan → replayable record |
 | [`app/`](app/) | UI source excerpt: layout shell, i18n dashboard dictionary, sign-in flow, design system |
