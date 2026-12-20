@@ -234,241 +234,241 @@
       {
         "date": "2025-08-17",
         "ts_ms": 1755388800000,
-        "wallet_balance": 1000.24,
+        "wallet_balance": 1000.25,
         "available_cash": 15.0,
-        "credits_out": 985.24,
+        "credits_out": 985.25,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-18",
         "ts_ms": 1755475200000,
-        "wallet_balance": 1000.48,
+        "wallet_balance": 1000.51,
         "available_cash": 15.01,
-        "credits_out": 985.47,
+        "credits_out": 985.5,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-19",
         "ts_ms": 1755561600000,
-        "wallet_balance": 1000.73,
+        "wallet_balance": 1000.78,
         "available_cash": 15.01,
-        "credits_out": 985.72,
+        "credits_out": 985.77,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-20",
         "ts_ms": 1755648000000,
-        "wallet_balance": 1000.97,
-        "available_cash": 15.01,
-        "credits_out": 985.96,
+        "wallet_balance": 1001.04,
+        "available_cash": 15.02,
+        "credits_out": 986.02,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-21",
         "ts_ms": 1755734400000,
-        "wallet_balance": 1001.21,
+        "wallet_balance": 1001.3,
         "available_cash": 15.02,
-        "credits_out": 986.19,
+        "credits_out": 986.28,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-22",
         "ts_ms": 1755820800000,
-        "wallet_balance": 1001.45,
+        "wallet_balance": 1001.56,
         "available_cash": 15.02,
-        "credits_out": 986.43,
+        "credits_out": 986.54,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-23",
         "ts_ms": 1755907200000,
-        "wallet_balance": 1001.69,
+        "wallet_balance": 1001.82,
         "available_cash": 15.03,
-        "credits_out": 986.66,
+        "credits_out": 986.79,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-24",
         "ts_ms": 1755993600000,
-        "wallet_balance": 1001.94,
+        "wallet_balance": 1002.07,
         "available_cash": 15.03,
-        "credits_out": 986.91,
+        "credits_out": 987.04,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-25",
         "ts_ms": 1756080000000,
-        "wallet_balance": 1002.18,
+        "wallet_balance": 1002.32,
         "available_cash": 15.03,
-        "credits_out": 987.15,
+        "credits_out": 987.29,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-26",
         "ts_ms": 1756166400000,
-        "wallet_balance": 1002.42,
+        "wallet_balance": 1002.58,
         "available_cash": 15.04,
-        "credits_out": 987.38,
+        "credits_out": 987.54,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-27",
         "ts_ms": 1756252800000,
-        "wallet_balance": 1002.66,
+        "wallet_balance": 1002.84,
         "available_cash": 15.04,
-        "credits_out": 987.62,
+        "credits_out": 987.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-28",
         "ts_ms": 1756339200000,
-        "wallet_balance": 1002.9,
-        "available_cash": 15.04,
-        "credits_out": 987.86,
+        "wallet_balance": 1003.11,
+        "available_cash": 15.05,
+        "credits_out": 988.06,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-29",
         "ts_ms": 1756425600000,
-        "wallet_balance": 1003.15,
+        "wallet_balance": 1003.37,
         "available_cash": 15.05,
-        "credits_out": 988.1,
+        "credits_out": 988.32,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-08-30",
         "ts_ms": 1756512000000,
-        "wallet_balance": 1003.39,
-        "available_cash": 15.05,
-        "credits_out": 988.34,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2025-08-31",
-        "ts_ms": 1756598400000,
         "wallet_balance": 1003.63,
         "available_cash": 15.05,
         "credits_out": 988.58,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2025-08-31",
+        "ts_ms": 1756598400000,
+        "wallet_balance": 1003.89,
+        "available_cash": 15.06,
+        "credits_out": 988.83,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2025-09-01",
         "ts_ms": 1756684800000,
-        "wallet_balance": 1003.87,
+        "wallet_balance": 1004.13,
         "available_cash": 15.06,
-        "credits_out": 988.81,
+        "credits_out": 989.07,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-02",
         "ts_ms": 1756771200000,
-        "wallet_balance": 1004.11,
-        "available_cash": 15.06,
-        "credits_out": 989.05,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2025-09-03",
-        "ts_ms": 1756857600000,
         "wallet_balance": 1004.36,
         "available_cash": 15.07,
         "credits_out": 989.29,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2025-09-03",
+        "ts_ms": 1756857600000,
+        "wallet_balance": 1004.59,
+        "available_cash": 15.07,
+        "credits_out": 989.52,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2025-09-04",
         "ts_ms": 1756944000000,
-        "wallet_balance": 1004.6,
+        "wallet_balance": 1004.8,
         "available_cash": 15.07,
-        "credits_out": 989.53,
+        "credits_out": 989.73,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-05",
         "ts_ms": 1757030400000,
-        "wallet_balance": 1004.84,
-        "available_cash": 15.07,
-        "credits_out": 989.77,
+        "wallet_balance": 1005.02,
+        "available_cash": 15.08,
+        "credits_out": 989.94,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-06",
         "ts_ms": 1757116800000,
-        "wallet_balance": 1005.08,
+        "wallet_balance": 1005.24,
         "available_cash": 15.08,
-        "credits_out": 990.0,
+        "credits_out": 990.16,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-07",
         "ts_ms": 1757203200000,
-        "wallet_balance": 1005.32,
+        "wallet_balance": 1005.47,
         "available_cash": 15.08,
-        "credits_out": 990.24,
+        "credits_out": 990.39,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-08",
         "ts_ms": 1757289600000,
-        "wallet_balance": 1005.57,
-        "available_cash": 15.08,
-        "credits_out": 990.49,
+        "wallet_balance": 1005.7,
+        "available_cash": 15.09,
+        "credits_out": 990.61,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-09",
         "ts_ms": 1757376000000,
-        "wallet_balance": 1005.81,
+        "wallet_balance": 1005.93,
         "available_cash": 15.09,
-        "credits_out": 990.72,
+        "credits_out": 990.84,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-10",
         "ts_ms": 1757462400000,
-        "wallet_balance": 1006.05,
+        "wallet_balance": 1006.16,
         "available_cash": 15.09,
-        "credits_out": 990.96,
+        "credits_out": 991.07,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-11",
         "ts_ms": 1757548800000,
-        "wallet_balance": 1006.29,
-        "available_cash": 15.09,
-        "credits_out": 991.2,
+        "wallet_balance": 1006.39,
+        "available_cash": 15.1,
+        "credits_out": 991.29,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-12",
         "ts_ms": 1757635200000,
-        "wallet_balance": 1006.53,
+        "wallet_balance": 1006.61,
         "available_cash": 15.1,
-        "credits_out": 991.43,
+        "credits_out": 991.51,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-13",
         "ts_ms": 1757721600000,
-        "wallet_balance": 1006.78,
+        "wallet_balance": 1006.83,
         "available_cash": 15.1,
-        "credits_out": 991.68,
+        "credits_out": 991.73,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-14",
         "ts_ms": 1757808000000,
-        "wallet_balance": 1007.02,
+        "wallet_balance": 1007.05,
         "available_cash": 15.11,
-        "credits_out": 991.91,
+        "credits_out": 991.94,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-15",
         "ts_ms": 1757894400000,
-        "wallet_balance": 1007.26,
+        "wallet_balance": 1007.27,
         "available_cash": 15.11,
-        "credits_out": 992.15,
+        "credits_out": 992.16,
         "funding_symbol": "FUSD"
       },
       {
@@ -490,241 +490,241 @@
       {
         "date": "2025-09-18",
         "ts_ms": 1758153600000,
-        "wallet_balance": 1007.99,
+        "wallet_balance": 1008.0,
         "available_cash": 15.12,
-        "credits_out": 992.87,
+        "credits_out": 992.88,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-19",
         "ts_ms": 1758240000000,
-        "wallet_balance": 1008.23,
+        "wallet_balance": 1008.26,
         "available_cash": 15.12,
-        "credits_out": 993.11,
+        "credits_out": 993.14,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-20",
         "ts_ms": 1758326400000,
-        "wallet_balance": 1008.47,
+        "wallet_balance": 1008.52,
         "available_cash": 15.13,
-        "credits_out": 993.34,
+        "credits_out": 993.39,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-21",
         "ts_ms": 1758412800000,
-        "wallet_balance": 1008.71,
+        "wallet_balance": 1008.79,
         "available_cash": 15.13,
-        "credits_out": 993.58,
+        "credits_out": 993.66,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-22",
         "ts_ms": 1758499200000,
-        "wallet_balance": 1008.95,
-        "available_cash": 15.13,
-        "credits_out": 993.82,
+        "wallet_balance": 1009.05,
+        "available_cash": 15.14,
+        "credits_out": 993.91,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-23",
         "ts_ms": 1758585600000,
-        "wallet_balance": 1009.2,
+        "wallet_balance": 1009.31,
         "available_cash": 15.14,
-        "credits_out": 994.06,
+        "credits_out": 994.17,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-24",
         "ts_ms": 1758672000000,
-        "wallet_balance": 1009.44,
+        "wallet_balance": 1009.56,
         "available_cash": 15.14,
-        "credits_out": 994.3,
+        "credits_out": 994.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-25",
         "ts_ms": 1758758400000,
-        "wallet_balance": 1009.68,
+        "wallet_balance": 1009.81,
         "available_cash": 15.15,
-        "credits_out": 994.53,
+        "credits_out": 994.66,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-26",
         "ts_ms": 1758844800000,
-        "wallet_balance": 1009.92,
+        "wallet_balance": 1010.07,
         "available_cash": 15.15,
-        "credits_out": 994.77,
+        "credits_out": 994.92,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-27",
         "ts_ms": 1758931200000,
-        "wallet_balance": 1010.16,
+        "wallet_balance": 1010.33,
         "available_cash": 15.15,
-        "credits_out": 995.01,
+        "credits_out": 995.18,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-28",
         "ts_ms": 1759017600000,
-        "wallet_balance": 1010.41,
+        "wallet_balance": 1010.59,
         "available_cash": 15.16,
-        "credits_out": 995.25,
+        "credits_out": 995.43,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-29",
         "ts_ms": 1759104000000,
-        "wallet_balance": 1010.65,
+        "wallet_balance": 1010.85,
         "available_cash": 15.16,
-        "credits_out": 995.49,
+        "credits_out": 995.69,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-09-30",
         "ts_ms": 1759190400000,
-        "wallet_balance": 1010.89,
-        "available_cash": 15.16,
-        "credits_out": 995.73,
+        "wallet_balance": 1011.12,
+        "available_cash": 15.17,
+        "credits_out": 995.95,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-01",
         "ts_ms": 1759276800000,
-        "wallet_balance": 1011.13,
+        "wallet_balance": 1011.38,
         "available_cash": 15.17,
-        "credits_out": 995.96,
+        "credits_out": 996.21,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-02",
         "ts_ms": 1759363200000,
-        "wallet_balance": 1011.37,
+        "wallet_balance": 1011.63,
         "available_cash": 15.17,
-        "credits_out": 996.2,
+        "credits_out": 996.46,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-03",
         "ts_ms": 1759449600000,
-        "wallet_balance": 1011.62,
-        "available_cash": 15.17,
-        "credits_out": 996.45,
+        "wallet_balance": 1011.87,
+        "available_cash": 15.18,
+        "credits_out": 996.69,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-04",
         "ts_ms": 1759536000000,
-        "wallet_balance": 1011.86,
+        "wallet_balance": 1012.11,
         "available_cash": 15.18,
-        "credits_out": 996.68,
+        "credits_out": 996.93,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-05",
         "ts_ms": 1759622400000,
-        "wallet_balance": 1012.1,
+        "wallet_balance": 1012.33,
         "available_cash": 15.18,
-        "credits_out": 996.92,
+        "credits_out": 997.15,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-06",
         "ts_ms": 1759708800000,
-        "wallet_balance": 1012.34,
+        "wallet_balance": 1012.55,
         "available_cash": 15.19,
-        "credits_out": 997.15,
+        "credits_out": 997.36,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-07",
         "ts_ms": 1759795200000,
-        "wallet_balance": 1012.58,
+        "wallet_balance": 1012.77,
         "available_cash": 15.19,
-        "credits_out": 997.39,
+        "credits_out": 997.58,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-08",
         "ts_ms": 1759881600000,
-        "wallet_balance": 1012.83,
+        "wallet_balance": 1012.99,
         "available_cash": 15.19,
-        "credits_out": 997.64,
+        "credits_out": 997.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-09",
         "ts_ms": 1759968000000,
-        "wallet_balance": 1013.07,
+        "wallet_balance": 1013.22,
         "available_cash": 15.2,
-        "credits_out": 997.87,
+        "credits_out": 998.02,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-10",
         "ts_ms": 1760054400000,
-        "wallet_balance": 1013.31,
+        "wallet_balance": 1013.45,
         "available_cash": 15.2,
-        "credits_out": 998.11,
+        "credits_out": 998.25,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-11",
         "ts_ms": 1760140800000,
-        "wallet_balance": 1013.55,
-        "available_cash": 15.2,
-        "credits_out": 998.35,
+        "wallet_balance": 1013.68,
+        "available_cash": 15.21,
+        "credits_out": 998.47,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-12",
         "ts_ms": 1760227200000,
-        "wallet_balance": 1013.79,
+        "wallet_balance": 1013.91,
         "available_cash": 15.21,
-        "credits_out": 998.58,
+        "credits_out": 998.7,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-13",
         "ts_ms": 1760313600000,
-        "wallet_balance": 1014.04,
+        "wallet_balance": 1014.13,
         "available_cash": 15.21,
-        "credits_out": 998.83,
+        "credits_out": 998.92,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-14",
         "ts_ms": 1760400000000,
-        "wallet_balance": 1014.28,
-        "available_cash": 15.21,
-        "credits_out": 999.07,
+        "wallet_balance": 1014.35,
+        "available_cash": 15.22,
+        "credits_out": 999.13,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-15",
         "ts_ms": 1760486400000,
-        "wallet_balance": 1014.52,
+        "wallet_balance": 1014.57,
         "available_cash": 15.22,
-        "credits_out": 999.3,
+        "credits_out": 999.35,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-16",
         "ts_ms": 1760572800000,
-        "wallet_balance": 1014.76,
+        "wallet_balance": 1014.79,
         "available_cash": 15.22,
-        "credits_out": 999.54,
+        "credits_out": 999.57,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-17",
         "ts_ms": 1760659200000,
-        "wallet_balance": 1015.0,
+        "wallet_balance": 1015.02,
         "available_cash": 15.23,
-        "credits_out": 999.77,
+        "credits_out": 999.79,
         "funding_symbol": "FUSD"
       },
       {
@@ -746,241 +746,241 @@
       {
         "date": "2025-10-20",
         "ts_ms": 1760918400000,
-        "wallet_balance": 1015.73,
+        "wallet_balance": 1015.74,
         "available_cash": 15.24,
-        "credits_out": 1000.49,
+        "credits_out": 1000.5,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-21",
         "ts_ms": 1761004800000,
-        "wallet_balance": 1015.97,
+        "wallet_balance": 1016.0,
         "available_cash": 15.24,
-        "credits_out": 1000.73,
+        "credits_out": 1000.76,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-22",
         "ts_ms": 1761091200000,
-        "wallet_balance": 1016.21,
+        "wallet_balance": 1016.26,
         "available_cash": 15.24,
-        "credits_out": 1000.97,
+        "credits_out": 1001.02,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-23",
         "ts_ms": 1761177600000,
-        "wallet_balance": 1016.46,
+        "wallet_balance": 1016.53,
         "available_cash": 15.25,
-        "credits_out": 1001.21,
+        "credits_out": 1001.28,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-24",
         "ts_ms": 1761264000000,
-        "wallet_balance": 1016.7,
+        "wallet_balance": 1016.79,
         "available_cash": 15.25,
-        "credits_out": 1001.45,
+        "credits_out": 1001.54,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-25",
         "ts_ms": 1761350400000,
-        "wallet_balance": 1016.94,
-        "available_cash": 15.25,
-        "credits_out": 1001.69,
+        "wallet_balance": 1017.05,
+        "available_cash": 15.26,
+        "credits_out": 1001.79,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-26",
         "ts_ms": 1761436800000,
-        "wallet_balance": 1017.18,
+        "wallet_balance": 1017.3,
         "available_cash": 15.26,
-        "credits_out": 1001.92,
+        "credits_out": 1002.04,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-27",
         "ts_ms": 1761523200000,
-        "wallet_balance": 1017.42,
+        "wallet_balance": 1017.56,
         "available_cash": 15.26,
-        "credits_out": 1002.16,
+        "credits_out": 1002.3,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-28",
         "ts_ms": 1761609600000,
-        "wallet_balance": 1017.67,
+        "wallet_balance": 1017.81,
         "available_cash": 15.27,
-        "credits_out": 1002.4,
+        "credits_out": 1002.54,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-29",
         "ts_ms": 1761696000000,
-        "wallet_balance": 1017.91,
+        "wallet_balance": 1018.07,
         "available_cash": 15.27,
-        "credits_out": 1002.64,
+        "credits_out": 1002.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-30",
         "ts_ms": 1761782400000,
-        "wallet_balance": 1018.15,
+        "wallet_balance": 1018.33,
         "available_cash": 15.27,
-        "credits_out": 1002.88,
+        "credits_out": 1003.06,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-10-31",
         "ts_ms": 1761868800000,
-        "wallet_balance": 1018.39,
+        "wallet_balance": 1018.6,
         "available_cash": 15.28,
-        "credits_out": 1003.11,
+        "credits_out": 1003.32,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-01",
         "ts_ms": 1761955200000,
-        "wallet_balance": 1018.63,
+        "wallet_balance": 1018.86,
         "available_cash": 15.28,
-        "credits_out": 1003.35,
+        "credits_out": 1003.58,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-02",
         "ts_ms": 1762041600000,
-        "wallet_balance": 1018.88,
-        "available_cash": 15.28,
-        "credits_out": 1003.6,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2025-11-03",
-        "ts_ms": 1762128000000,
         "wallet_balance": 1019.12,
         "available_cash": 15.29,
         "credits_out": 1003.83,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2025-11-03",
+        "ts_ms": 1762128000000,
+        "wallet_balance": 1019.37,
+        "available_cash": 15.29,
+        "credits_out": 1004.08,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2025-11-04",
         "ts_ms": 1762214400000,
-        "wallet_balance": 1019.36,
+        "wallet_balance": 1019.62,
         "available_cash": 15.29,
-        "credits_out": 1004.07,
+        "credits_out": 1004.33,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-05",
         "ts_ms": 1762300800000,
-        "wallet_balance": 1019.6,
-        "available_cash": 15.29,
-        "credits_out": 1004.31,
+        "wallet_balance": 1019.85,
+        "available_cash": 15.3,
+        "credits_out": 1004.55,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-06",
         "ts_ms": 1762387200000,
-        "wallet_balance": 1019.84,
+        "wallet_balance": 1020.08,
         "available_cash": 15.3,
-        "credits_out": 1004.54,
+        "credits_out": 1004.78,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-07",
         "ts_ms": 1762473600000,
-        "wallet_balance": 1020.09,
+        "wallet_balance": 1020.29,
         "available_cash": 15.3,
-        "credits_out": 1004.79,
+        "credits_out": 1004.99,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-08",
         "ts_ms": 1762560000000,
-        "wallet_balance": 1020.33,
-        "available_cash": 15.3,
-        "credits_out": 1005.03,
+        "wallet_balance": 1020.51,
+        "available_cash": 15.31,
+        "credits_out": 1005.2,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-09",
         "ts_ms": 1762646400000,
-        "wallet_balance": 1020.57,
+        "wallet_balance": 1020.73,
         "available_cash": 15.31,
-        "credits_out": 1005.26,
+        "credits_out": 1005.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-10",
         "ts_ms": 1762732800000,
-        "wallet_balance": 1020.81,
+        "wallet_balance": 1020.96,
         "available_cash": 15.31,
-        "credits_out": 1005.5,
+        "credits_out": 1005.65,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-11",
         "ts_ms": 1762819200000,
-        "wallet_balance": 1021.05,
+        "wallet_balance": 1021.19,
         "available_cash": 15.32,
-        "credits_out": 1005.73,
+        "credits_out": 1005.87,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-12",
         "ts_ms": 1762905600000,
-        "wallet_balance": 1021.3,
+        "wallet_balance": 1021.42,
         "available_cash": 15.32,
-        "credits_out": 1005.98,
+        "credits_out": 1006.1,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-13",
         "ts_ms": 1762992000000,
-        "wallet_balance": 1021.54,
+        "wallet_balance": 1021.65,
         "available_cash": 15.32,
-        "credits_out": 1006.22,
+        "credits_out": 1006.33,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-14",
         "ts_ms": 1763078400000,
-        "wallet_balance": 1021.78,
+        "wallet_balance": 1021.88,
         "available_cash": 15.33,
-        "credits_out": 1006.45,
+        "credits_out": 1006.55,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-15",
         "ts_ms": 1763164800000,
-        "wallet_balance": 1022.02,
+        "wallet_balance": 1022.1,
         "available_cash": 15.33,
-        "credits_out": 1006.69,
+        "credits_out": 1006.77,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-16",
         "ts_ms": 1763251200000,
-        "wallet_balance": 1022.26,
+        "wallet_balance": 1022.32,
         "available_cash": 15.33,
-        "credits_out": 1006.93,
+        "credits_out": 1006.99,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-17",
         "ts_ms": 1763337600000,
-        "wallet_balance": 1022.51,
+        "wallet_balance": 1022.54,
         "available_cash": 15.34,
-        "credits_out": 1007.17,
+        "credits_out": 1007.2,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-18",
         "ts_ms": 1763424000000,
-        "wallet_balance": 1022.75,
+        "wallet_balance": 1022.76,
         "available_cash": 15.34,
-        "credits_out": 1007.41,
+        "credits_out": 1007.42,
         "funding_symbol": "FUSD"
       },
       {
@@ -1002,249 +1002,249 @@
       {
         "date": "2025-11-21",
         "ts_ms": 1763683200000,
-        "wallet_balance": 1023.47,
+        "wallet_balance": 1023.48,
         "available_cash": 15.35,
-        "credits_out": 1008.12,
+        "credits_out": 1008.13,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-22",
         "ts_ms": 1763769600000,
-        "wallet_balance": 1023.72,
+        "wallet_balance": 1023.74,
         "available_cash": 15.36,
-        "credits_out": 1008.36,
+        "credits_out": 1008.38,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-23",
         "ts_ms": 1763856000000,
-        "wallet_balance": 1023.96,
+        "wallet_balance": 1024.01,
         "available_cash": 15.36,
-        "credits_out": 1008.6,
+        "credits_out": 1008.65,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-24",
         "ts_ms": 1763942400000,
-        "wallet_balance": 1024.2,
+        "wallet_balance": 1024.27,
         "available_cash": 15.36,
-        "credits_out": 1008.84,
+        "credits_out": 1008.91,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-25",
         "ts_ms": 1764028800000,
-        "wallet_balance": 1024.44,
+        "wallet_balance": 1024.53,
         "available_cash": 15.37,
-        "credits_out": 1009.07,
+        "credits_out": 1009.16,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-26",
         "ts_ms": 1764115200000,
-        "wallet_balance": 1024.68,
+        "wallet_balance": 1024.79,
         "available_cash": 15.37,
-        "credits_out": 1009.31,
+        "credits_out": 1009.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-27",
         "ts_ms": 1764201600000,
-        "wallet_balance": 1024.93,
-        "available_cash": 15.37,
-        "credits_out": 1009.56,
+        "wallet_balance": 1025.05,
+        "available_cash": 15.38,
+        "credits_out": 1009.67,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-28",
         "ts_ms": 1764288000000,
-        "wallet_balance": 1025.17,
+        "wallet_balance": 1025.3,
         "available_cash": 15.38,
-        "credits_out": 1009.79,
+        "credits_out": 1009.92,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-29",
         "ts_ms": 1764374400000,
-        "wallet_balance": 1025.41,
+        "wallet_balance": 1025.55,
         "available_cash": 15.38,
-        "credits_out": 1010.03,
+        "credits_out": 1010.17,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-11-30",
         "ts_ms": 1764460800000,
-        "wallet_balance": 1025.65,
-        "available_cash": 15.38,
-        "credits_out": 1010.27,
+        "wallet_balance": 1025.81,
+        "available_cash": 15.39,
+        "credits_out": 1010.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-01",
         "ts_ms": 1764547200000,
-        "wallet_balance": 1025.89,
+        "wallet_balance": 1026.07,
         "available_cash": 15.39,
-        "credits_out": 1010.5,
+        "credits_out": 1010.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-02",
         "ts_ms": 1764633600000,
-        "wallet_balance": 1026.14,
-        "available_cash": 15.39,
-        "credits_out": 1010.75,
+        "wallet_balance": 1026.34,
+        "available_cash": 15.4,
+        "credits_out": 1010.94,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-03",
         "ts_ms": 1764720000000,
-        "wallet_balance": 1026.38,
+        "wallet_balance": 1026.6,
         "available_cash": 15.4,
-        "credits_out": 1010.98,
+        "credits_out": 1011.2,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-04",
         "ts_ms": 1764806400000,
-        "wallet_balance": 1026.62,
-        "available_cash": 15.4,
-        "credits_out": 1011.22,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2025-12-05",
-        "ts_ms": 1764892800000,
         "wallet_balance": 1026.86,
         "available_cash": 15.4,
         "credits_out": 1011.46,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2025-12-05",
+        "ts_ms": 1764892800000,
+        "wallet_balance": 1027.12,
+        "available_cash": 15.41,
+        "credits_out": 1011.71,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2025-12-06",
         "ts_ms": 1764979200000,
-        "wallet_balance": 1027.1,
+        "wallet_balance": 1027.36,
         "available_cash": 15.41,
-        "credits_out": 1011.69,
+        "credits_out": 1011.95,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-07",
         "ts_ms": 1765065600000,
-        "wallet_balance": 1027.35,
+        "wallet_balance": 1027.6,
         "available_cash": 15.41,
-        "credits_out": 1011.94,
+        "credits_out": 1012.19,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-08",
         "ts_ms": 1765152000000,
-        "wallet_balance": 1027.59,
-        "available_cash": 15.41,
-        "credits_out": 1012.18,
+        "wallet_balance": 1027.82,
+        "available_cash": 15.42,
+        "credits_out": 1012.4,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-09",
         "ts_ms": 1765238400000,
-        "wallet_balance": 1027.83,
+        "wallet_balance": 1028.04,
         "available_cash": 15.42,
-        "credits_out": 1012.41,
+        "credits_out": 1012.62,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-10",
         "ts_ms": 1765324800000,
-        "wallet_balance": 1028.07,
+        "wallet_balance": 1028.26,
         "available_cash": 15.42,
-        "credits_out": 1012.65,
+        "credits_out": 1012.84,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-11",
         "ts_ms": 1765411200000,
-        "wallet_balance": 1028.31,
-        "available_cash": 15.42,
-        "credits_out": 1012.89,
+        "wallet_balance": 1028.48,
+        "available_cash": 15.43,
+        "credits_out": 1013.05,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-12",
         "ts_ms": 1765497600000,
-        "wallet_balance": 1028.56,
+        "wallet_balance": 1028.7,
         "available_cash": 15.43,
-        "credits_out": 1013.13,
+        "credits_out": 1013.27,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-13",
         "ts_ms": 1765584000000,
-        "wallet_balance": 1028.8,
+        "wallet_balance": 1028.93,
         "available_cash": 15.43,
-        "credits_out": 1013.37,
+        "credits_out": 1013.5,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-14",
         "ts_ms": 1765670400000,
-        "wallet_balance": 1029.04,
+        "wallet_balance": 1029.17,
         "available_cash": 15.44,
-        "credits_out": 1013.6,
+        "credits_out": 1013.73,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-15",
         "ts_ms": 1765756800000,
-        "wallet_balance": 1029.28,
+        "wallet_balance": 1029.4,
         "available_cash": 15.44,
-        "credits_out": 1013.84,
+        "credits_out": 1013.96,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-16",
         "ts_ms": 1765843200000,
-        "wallet_balance": 1029.52,
+        "wallet_balance": 1029.62,
         "available_cash": 15.44,
-        "credits_out": 1014.08,
+        "credits_out": 1014.18,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-17",
         "ts_ms": 1765929600000,
-        "wallet_balance": 1029.77,
+        "wallet_balance": 1029.84,
         "available_cash": 15.45,
-        "credits_out": 1014.32,
+        "credits_out": 1014.39,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-18",
         "ts_ms": 1766016000000,
-        "wallet_balance": 1030.01,
+        "wallet_balance": 1030.06,
         "available_cash": 15.45,
-        "credits_out": 1014.56,
+        "credits_out": 1014.61,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-19",
         "ts_ms": 1766102400000,
-        "wallet_balance": 1030.25,
+        "wallet_balance": 1030.28,
         "available_cash": 15.45,
-        "credits_out": 1014.8,
+        "credits_out": 1014.83,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-20",
         "ts_ms": 1766188800000,
-        "wallet_balance": 1030.49,
+        "wallet_balance": 1030.51,
         "available_cash": 15.46,
-        "credits_out": 1015.03,
+        "credits_out": 1015.05,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-21",
         "ts_ms": 1766275200000,
-        "wallet_balance": 1030.73,
+        "wallet_balance": 1030.74,
         "available_cash": 15.46,
-        "credits_out": 1015.27,
+        "credits_out": 1015.28,
         "funding_symbol": "FUSD"
       },
       {
@@ -1258,241 +1258,241 @@
       {
         "date": "2025-12-23",
         "ts_ms": 1766448000000,
-        "wallet_balance": 1031.22,
+        "wallet_balance": 1031.23,
         "available_cash": 15.47,
-        "credits_out": 1015.75,
+        "credits_out": 1015.76,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-24",
         "ts_ms": 1766534400000,
-        "wallet_balance": 1031.46,
+        "wallet_balance": 1031.48,
         "available_cash": 15.47,
-        "credits_out": 1015.99,
+        "credits_out": 1016.01,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-25",
         "ts_ms": 1766620800000,
-        "wallet_balance": 1031.7,
+        "wallet_balance": 1031.75,
         "available_cash": 15.48,
-        "credits_out": 1016.22,
+        "credits_out": 1016.27,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-26",
         "ts_ms": 1766707200000,
-        "wallet_balance": 1031.94,
+        "wallet_balance": 1032.01,
         "available_cash": 15.48,
-        "credits_out": 1016.46,
+        "credits_out": 1016.53,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-27",
         "ts_ms": 1766793600000,
-        "wallet_balance": 1032.19,
+        "wallet_balance": 1032.28,
         "available_cash": 15.48,
-        "credits_out": 1016.71,
+        "credits_out": 1016.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-28",
         "ts_ms": 1766880000000,
-        "wallet_balance": 1032.43,
+        "wallet_balance": 1032.54,
         "available_cash": 15.49,
-        "credits_out": 1016.94,
+        "credits_out": 1017.05,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-29",
         "ts_ms": 1766966400000,
-        "wallet_balance": 1032.67,
+        "wallet_balance": 1032.79,
         "available_cash": 15.49,
-        "credits_out": 1017.18,
+        "credits_out": 1017.3,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-30",
         "ts_ms": 1767052800000,
-        "wallet_balance": 1032.91,
-        "available_cash": 15.49,
-        "credits_out": 1017.42,
+        "wallet_balance": 1033.04,
+        "available_cash": 15.5,
+        "credits_out": 1017.54,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2025-12-31",
         "ts_ms": 1767139200000,
-        "wallet_balance": 1033.15,
+        "wallet_balance": 1033.3,
         "available_cash": 15.5,
-        "credits_out": 1017.65,
+        "credits_out": 1017.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-01",
         "ts_ms": 1767225600000,
-        "wallet_balance": 1033.4,
+        "wallet_balance": 1033.56,
         "available_cash": 15.5,
-        "credits_out": 1017.9,
+        "credits_out": 1018.06,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-02",
         "ts_ms": 1767312000000,
-        "wallet_balance": 1033.64,
-        "available_cash": 15.5,
-        "credits_out": 1018.14,
+        "wallet_balance": 1033.82,
+        "available_cash": 15.51,
+        "credits_out": 1018.31,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-03",
         "ts_ms": 1767398400000,
-        "wallet_balance": 1033.88,
+        "wallet_balance": 1034.08,
         "available_cash": 15.51,
-        "credits_out": 1018.37,
+        "credits_out": 1018.57,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-04",
         "ts_ms": 1767484800000,
-        "wallet_balance": 1034.12,
-        "available_cash": 15.51,
-        "credits_out": 1018.61,
+        "wallet_balance": 1034.35,
+        "available_cash": 15.52,
+        "credits_out": 1018.83,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-05",
         "ts_ms": 1767571200000,
-        "wallet_balance": 1034.36,
-        "available_cash": 15.52,
-        "credits_out": 1018.84,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2026-01-06",
-        "ts_ms": 1767657600000,
         "wallet_balance": 1034.61,
         "available_cash": 15.52,
         "credits_out": 1019.09,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2026-01-06",
+        "ts_ms": 1767657600000,
+        "wallet_balance": 1034.86,
+        "available_cash": 15.52,
+        "credits_out": 1019.34,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2026-01-07",
         "ts_ms": 1767744000000,
-        "wallet_balance": 1034.85,
-        "available_cash": 15.52,
-        "credits_out": 1019.33,
+        "wallet_balance": 1035.11,
+        "available_cash": 15.53,
+        "credits_out": 1019.58,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-08",
         "ts_ms": 1767830400000,
-        "wallet_balance": 1035.09,
+        "wallet_balance": 1035.34,
         "available_cash": 15.53,
-        "credits_out": 1019.56,
+        "credits_out": 1019.81,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-09",
         "ts_ms": 1767916800000,
-        "wallet_balance": 1035.33,
+        "wallet_balance": 1035.56,
         "available_cash": 15.53,
-        "credits_out": 1019.8,
+        "credits_out": 1020.03,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-10",
         "ts_ms": 1768003200000,
-        "wallet_balance": 1035.57,
-        "available_cash": 15.53,
-        "credits_out": 1020.04,
+        "wallet_balance": 1035.78,
+        "available_cash": 15.54,
+        "credits_out": 1020.24,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-11",
         "ts_ms": 1768089600000,
-        "wallet_balance": 1035.82,
+        "wallet_balance": 1036.0,
         "available_cash": 15.54,
-        "credits_out": 1020.28,
+        "credits_out": 1020.46,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-12",
         "ts_ms": 1768176000000,
-        "wallet_balance": 1036.06,
+        "wallet_balance": 1036.22,
         "available_cash": 15.54,
-        "credits_out": 1020.52,
+        "credits_out": 1020.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-13",
         "ts_ms": 1768262400000,
-        "wallet_balance": 1036.3,
-        "available_cash": 15.54,
-        "credits_out": 1020.76,
+        "wallet_balance": 1036.45,
+        "available_cash": 15.55,
+        "credits_out": 1020.9,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-14",
         "ts_ms": 1768348800000,
-        "wallet_balance": 1036.54,
+        "wallet_balance": 1036.68,
         "available_cash": 15.55,
-        "credits_out": 1020.99,
+        "credits_out": 1021.13,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-15",
         "ts_ms": 1768435200000,
-        "wallet_balance": 1036.78,
+        "wallet_balance": 1036.91,
         "available_cash": 15.55,
-        "credits_out": 1021.23,
+        "credits_out": 1021.36,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-16",
         "ts_ms": 1768521600000,
-        "wallet_balance": 1037.03,
+        "wallet_balance": 1037.14,
         "available_cash": 15.56,
-        "credits_out": 1021.47,
+        "credits_out": 1021.58,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-17",
         "ts_ms": 1768608000000,
-        "wallet_balance": 1037.27,
+        "wallet_balance": 1037.37,
         "available_cash": 15.56,
-        "credits_out": 1021.71,
+        "credits_out": 1021.81,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-18",
         "ts_ms": 1768694400000,
-        "wallet_balance": 1037.51,
+        "wallet_balance": 1037.59,
         "available_cash": 15.56,
-        "credits_out": 1021.95,
+        "credits_out": 1022.03,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-19",
         "ts_ms": 1768780800000,
-        "wallet_balance": 1037.75,
+        "wallet_balance": 1037.81,
         "available_cash": 15.57,
-        "credits_out": 1022.18,
+        "credits_out": 1022.24,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-20",
         "ts_ms": 1768867200000,
-        "wallet_balance": 1037.99,
+        "wallet_balance": 1038.03,
         "available_cash": 15.57,
-        "credits_out": 1022.42,
+        "credits_out": 1022.46,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-21",
         "ts_ms": 1768953600000,
-        "wallet_balance": 1038.24,
+        "wallet_balance": 1038.25,
         "available_cash": 15.57,
-        "credits_out": 1022.67,
+        "credits_out": 1022.68,
         "funding_symbol": "FUSD"
       },
       {
@@ -1514,241 +1514,241 @@
       {
         "date": "2026-01-24",
         "ts_ms": 1769212800000,
-        "wallet_balance": 1038.96,
+        "wallet_balance": 1038.97,
         "available_cash": 15.58,
-        "credits_out": 1023.38,
+        "credits_out": 1023.39,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-25",
         "ts_ms": 1769299200000,
-        "wallet_balance": 1039.2,
+        "wallet_balance": 1039.23,
         "available_cash": 15.59,
-        "credits_out": 1023.61,
+        "credits_out": 1023.64,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-26",
         "ts_ms": 1769385600000,
-        "wallet_balance": 1039.45,
+        "wallet_balance": 1039.49,
         "available_cash": 15.59,
-        "credits_out": 1023.86,
+        "credits_out": 1023.9,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-27",
         "ts_ms": 1769472000000,
-        "wallet_balance": 1039.69,
+        "wallet_balance": 1039.76,
         "available_cash": 15.6,
-        "credits_out": 1024.09,
+        "credits_out": 1024.16,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-28",
         "ts_ms": 1769558400000,
-        "wallet_balance": 1039.93,
+        "wallet_balance": 1040.02,
         "available_cash": 15.6,
-        "credits_out": 1024.33,
+        "credits_out": 1024.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-29",
         "ts_ms": 1769644800000,
-        "wallet_balance": 1040.17,
+        "wallet_balance": 1040.28,
         "available_cash": 15.6,
-        "credits_out": 1024.57,
+        "credits_out": 1024.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-30",
         "ts_ms": 1769731200000,
-        "wallet_balance": 1040.41,
+        "wallet_balance": 1040.53,
         "available_cash": 15.61,
-        "credits_out": 1024.8,
+        "credits_out": 1024.92,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-01-31",
         "ts_ms": 1769817600000,
-        "wallet_balance": 1040.66,
+        "wallet_balance": 1040.79,
         "available_cash": 15.61,
-        "credits_out": 1025.05,
+        "credits_out": 1025.18,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-01",
         "ts_ms": 1769904000000,
-        "wallet_balance": 1040.9,
-        "available_cash": 15.61,
-        "credits_out": 1025.29,
+        "wallet_balance": 1041.04,
+        "available_cash": 15.62,
+        "credits_out": 1025.42,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-02",
         "ts_ms": 1769990400000,
-        "wallet_balance": 1041.14,
+        "wallet_balance": 1041.3,
         "available_cash": 15.62,
-        "credits_out": 1025.52,
+        "credits_out": 1025.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-03",
         "ts_ms": 1770076800000,
-        "wallet_balance": 1041.38,
+        "wallet_balance": 1041.56,
         "available_cash": 15.62,
-        "credits_out": 1025.76,
+        "credits_out": 1025.94,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-04",
         "ts_ms": 1770163200000,
-        "wallet_balance": 1041.62,
-        "available_cash": 15.62,
-        "credits_out": 1026.0,
+        "wallet_balance": 1041.82,
+        "available_cash": 15.63,
+        "credits_out": 1026.19,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-05",
         "ts_ms": 1770249600000,
-        "wallet_balance": 1041.87,
+        "wallet_balance": 1042.09,
         "available_cash": 15.63,
-        "credits_out": 1026.24,
+        "credits_out": 1026.46,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-06",
         "ts_ms": 1770336000000,
-        "wallet_balance": 1042.11,
-        "available_cash": 15.63,
-        "credits_out": 1026.48,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2026-02-07",
-        "ts_ms": 1770422400000,
         "wallet_balance": 1042.35,
         "available_cash": 15.64,
         "credits_out": 1026.71,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2026-02-07",
+        "ts_ms": 1770422400000,
+        "wallet_balance": 1042.61,
+        "available_cash": 15.64,
+        "credits_out": 1026.97,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2026-02-08",
         "ts_ms": 1770508800000,
-        "wallet_balance": 1042.59,
+        "wallet_balance": 1042.85,
         "available_cash": 15.64,
-        "credits_out": 1026.95,
+        "credits_out": 1027.21,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-09",
         "ts_ms": 1770595200000,
-        "wallet_balance": 1042.83,
-        "available_cash": 15.64,
-        "credits_out": 1027.19,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2026-02-10",
-        "ts_ms": 1770681600000,
         "wallet_balance": 1043.08,
         "available_cash": 15.65,
         "credits_out": 1027.43,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2026-02-10",
+        "ts_ms": 1770681600000,
+        "wallet_balance": 1043.31,
+        "available_cash": 15.65,
+        "credits_out": 1027.66,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2026-02-11",
         "ts_ms": 1770768000000,
-        "wallet_balance": 1043.32,
+        "wallet_balance": 1043.53,
         "available_cash": 15.65,
-        "credits_out": 1027.67,
+        "credits_out": 1027.88,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-12",
         "ts_ms": 1770854400000,
-        "wallet_balance": 1043.56,
-        "available_cash": 15.65,
-        "credits_out": 1027.91,
+        "wallet_balance": 1043.75,
+        "available_cash": 15.66,
+        "credits_out": 1028.09,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-13",
         "ts_ms": 1770940800000,
-        "wallet_balance": 1043.8,
+        "wallet_balance": 1043.97,
         "available_cash": 15.66,
-        "credits_out": 1028.14,
+        "credits_out": 1028.31,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-14",
         "ts_ms": 1771027200000,
-        "wallet_balance": 1044.04,
+        "wallet_balance": 1044.19,
         "available_cash": 15.66,
-        "credits_out": 1028.38,
+        "credits_out": 1028.53,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-15",
         "ts_ms": 1771113600000,
-        "wallet_balance": 1044.29,
-        "available_cash": 15.66,
-        "credits_out": 1028.63,
+        "wallet_balance": 1044.42,
+        "available_cash": 15.67,
+        "credits_out": 1028.75,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-16",
         "ts_ms": 1771200000000,
-        "wallet_balance": 1044.53,
+        "wallet_balance": 1044.65,
         "available_cash": 15.67,
-        "credits_out": 1028.86,
+        "credits_out": 1028.98,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-17",
         "ts_ms": 1771286400000,
-        "wallet_balance": 1044.77,
+        "wallet_balance": 1044.88,
         "available_cash": 15.67,
-        "credits_out": 1029.1,
+        "credits_out": 1029.21,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-18",
         "ts_ms": 1771372800000,
-        "wallet_balance": 1045.01,
+        "wallet_balance": 1045.11,
         "available_cash": 15.68,
-        "credits_out": 1029.33,
+        "credits_out": 1029.43,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-19",
         "ts_ms": 1771459200000,
-        "wallet_balance": 1045.25,
+        "wallet_balance": 1045.33,
         "available_cash": 15.68,
-        "credits_out": 1029.57,
+        "credits_out": 1029.65,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-20",
         "ts_ms": 1771545600000,
-        "wallet_balance": 1045.5,
+        "wallet_balance": 1045.55,
         "available_cash": 15.68,
-        "credits_out": 1029.82,
+        "credits_out": 1029.87,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-21",
         "ts_ms": 1771632000000,
-        "wallet_balance": 1045.74,
+        "wallet_balance": 1045.77,
         "available_cash": 15.69,
-        "credits_out": 1030.05,
+        "credits_out": 1030.08,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-22",
         "ts_ms": 1771718400000,
-        "wallet_balance": 1045.98,
+        "wallet_balance": 1045.99,
         "available_cash": 15.69,
-        "credits_out": 1030.29,
+        "credits_out": 1030.3,
         "funding_symbol": "FUSD"
       },
       {
@@ -1778,233 +1778,233 @@
       {
         "date": "2026-02-26",
         "ts_ms": 1772064000000,
-        "wallet_balance": 1046.95,
+        "wallet_balance": 1046.97,
         "available_cash": 15.7,
-        "credits_out": 1031.25,
+        "credits_out": 1031.27,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-27",
         "ts_ms": 1772150400000,
-        "wallet_balance": 1047.19,
+        "wallet_balance": 1047.24,
         "available_cash": 15.71,
-        "credits_out": 1031.48,
+        "credits_out": 1031.53,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-02-28",
         "ts_ms": 1772236800000,
-        "wallet_balance": 1047.43,
+        "wallet_balance": 1047.5,
         "available_cash": 15.71,
-        "credits_out": 1031.72,
+        "credits_out": 1031.79,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-01",
         "ts_ms": 1772323200000,
-        "wallet_balance": 1047.67,
+        "wallet_balance": 1047.76,
         "available_cash": 15.72,
-        "credits_out": 1031.95,
+        "credits_out": 1032.04,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-02",
         "ts_ms": 1772409600000,
-        "wallet_balance": 1047.92,
+        "wallet_balance": 1048.02,
         "available_cash": 15.72,
-        "credits_out": 1032.2,
+        "credits_out": 1032.3,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-03",
         "ts_ms": 1772496000000,
-        "wallet_balance": 1048.16,
+        "wallet_balance": 1048.28,
         "available_cash": 15.72,
-        "credits_out": 1032.44,
+        "credits_out": 1032.56,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-04",
         "ts_ms": 1772582400000,
-        "wallet_balance": 1048.4,
+        "wallet_balance": 1048.53,
         "available_cash": 15.73,
-        "credits_out": 1032.67,
+        "credits_out": 1032.8,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-05",
         "ts_ms": 1772668800000,
-        "wallet_balance": 1048.64,
+        "wallet_balance": 1048.78,
         "available_cash": 15.73,
-        "credits_out": 1032.91,
+        "credits_out": 1033.05,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-06",
         "ts_ms": 1772755200000,
-        "wallet_balance": 1048.88,
-        "available_cash": 15.73,
-        "credits_out": 1033.15,
+        "wallet_balance": 1049.04,
+        "available_cash": 15.74,
+        "credits_out": 1033.3,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-07",
         "ts_ms": 1772841600000,
-        "wallet_balance": 1049.13,
+        "wallet_balance": 1049.3,
         "available_cash": 15.74,
-        "credits_out": 1033.39,
+        "credits_out": 1033.56,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-08",
         "ts_ms": 1772928000000,
-        "wallet_balance": 1049.37,
+        "wallet_balance": 1049.57,
         "available_cash": 15.74,
-        "credits_out": 1033.63,
+        "credits_out": 1033.83,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-09",
         "ts_ms": 1773014400000,
-        "wallet_balance": 1049.61,
-        "available_cash": 15.74,
-        "credits_out": 1033.87,
+        "wallet_balance": 1049.83,
+        "available_cash": 15.75,
+        "credits_out": 1034.08,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-10",
         "ts_ms": 1773100800000,
-        "wallet_balance": 1049.85,
-        "available_cash": 15.75,
-        "credits_out": 1034.1,
-        "funding_symbol": "FUSD"
-      },
-      {
-        "date": "2026-03-11",
-        "ts_ms": 1773187200000,
         "wallet_balance": 1050.09,
         "available_cash": 15.75,
         "credits_out": 1034.34,
         "funding_symbol": "FUSD"
       },
       {
+        "date": "2026-03-11",
+        "ts_ms": 1773187200000,
+        "wallet_balance": 1050.35,
+        "available_cash": 15.76,
+        "credits_out": 1034.59,
+        "funding_symbol": "FUSD"
+      },
+      {
         "date": "2026-03-12",
         "ts_ms": 1773273600000,
-        "wallet_balance": 1050.34,
+        "wallet_balance": 1050.59,
         "available_cash": 15.76,
-        "credits_out": 1034.58,
+        "credits_out": 1034.83,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-13",
         "ts_ms": 1773360000000,
-        "wallet_balance": 1050.58,
+        "wallet_balance": 1050.83,
         "available_cash": 15.76,
-        "credits_out": 1034.82,
+        "credits_out": 1035.07,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-14",
         "ts_ms": 1773446400000,
-        "wallet_balance": 1050.82,
-        "available_cash": 15.76,
-        "credits_out": 1035.06,
+        "wallet_balance": 1051.05,
+        "available_cash": 15.77,
+        "credits_out": 1035.28,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-15",
         "ts_ms": 1773532800000,
-        "wallet_balance": 1051.06,
+        "wallet_balance": 1051.27,
         "available_cash": 15.77,
-        "credits_out": 1035.29,
+        "credits_out": 1035.5,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-16",
         "ts_ms": 1773619200000,
-        "wallet_balance": 1051.3,
+        "wallet_balance": 1051.49,
         "available_cash": 15.77,
-        "credits_out": 1035.53,
+        "credits_out": 1035.72,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-17",
         "ts_ms": 1773705600000,
-        "wallet_balance": 1051.55,
-        "available_cash": 15.77,
-        "credits_out": 1035.78,
+        "wallet_balance": 1051.71,
+        "available_cash": 15.78,
+        "credits_out": 1035.93,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-18",
         "ts_ms": 1773792000000,
-        "wallet_balance": 1051.79,
+        "wallet_balance": 1051.94,
         "available_cash": 15.78,
-        "credits_out": 1036.01,
+        "credits_out": 1036.16,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-19",
         "ts_ms": 1773878400000,
-        "wallet_balance": 1052.03,
+        "wallet_balance": 1052.17,
         "available_cash": 15.78,
-        "credits_out": 1036.25,
+        "credits_out": 1036.39,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-20",
         "ts_ms": 1773964800000,
-        "wallet_balance": 1052.27,
-        "available_cash": 15.78,
-        "credits_out": 1036.49,
+        "wallet_balance": 1052.4,
+        "available_cash": 15.79,
+        "credits_out": 1036.61,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-21",
         "ts_ms": 1774051200000,
-        "wallet_balance": 1052.51,
+        "wallet_balance": 1052.63,
         "available_cash": 15.79,
-        "credits_out": 1036.72,
+        "credits_out": 1036.84,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-22",
         "ts_ms": 1774137600000,
-        "wallet_balance": 1052.76,
+        "wallet_balance": 1052.86,
         "available_cash": 15.79,
-        "credits_out": 1036.97,
+        "credits_out": 1037.07,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-23",
         "ts_ms": 1774224000000,
-        "wallet_balance": 1053.0,
+        "wallet_balance": 1053.08,
         "available_cash": 15.8,
-        "credits_out": 1037.2,
+        "credits_out": 1037.28,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-24",
         "ts_ms": 1774310400000,
-        "wallet_balance": 1053.24,
+        "wallet_balance": 1053.3,
         "available_cash": 15.8,
-        "credits_out": 1037.44,
+        "credits_out": 1037.5,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-25",
         "ts_ms": 1774396800000,
-        "wallet_balance": 1053.48,
+        "wallet_balance": 1053.52,
         "available_cash": 15.8,
-        "credits_out": 1037.68,
+        "credits_out": 1037.72,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-26",
         "ts_ms": 1774483200000,
-        "wallet_balance": 1053.72,
+        "wallet_balance": 1053.74,
         "available_cash": 15.81,
-        "credits_out": 1037.91,
+        "credits_out": 1037.93,
         "funding_symbol": "FUSD"
       },
       {
@@ -2026,81 +2026,81 @@
       {
         "date": "2026-03-29",
         "ts_ms": 1774742400000,
-        "wallet_balance": 1054.45,
+        "wallet_balance": 1054.46,
         "available_cash": 15.82,
-        "credits_out": 1038.63,
+        "credits_out": 1038.64,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-30",
         "ts_ms": 1774828800000,
-        "wallet_balance": 1054.69,
+        "wallet_balance": 1054.71,
         "available_cash": 15.82,
-        "credits_out": 1038.87,
+        "credits_out": 1038.89,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-03-31",
         "ts_ms": 1774915200000,
-        "wallet_balance": 1054.93,
+        "wallet_balance": 1054.98,
         "available_cash": 15.82,
-        "credits_out": 1039.11,
+        "credits_out": 1039.16,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-01",
         "ts_ms": 1775001600000,
-        "wallet_balance": 1055.18,
+        "wallet_balance": 1055.24,
         "available_cash": 15.83,
-        "credits_out": 1039.35,
+        "credits_out": 1039.41,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-02",
         "ts_ms": 1775088000000,
-        "wallet_balance": 1055.42,
+        "wallet_balance": 1055.51,
         "available_cash": 15.83,
-        "credits_out": 1039.59,
+        "credits_out": 1039.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-03",
         "ts_ms": 1775174400000,
-        "wallet_balance": 1055.66,
-        "available_cash": 15.83,
-        "credits_out": 1039.83,
+        "wallet_balance": 1055.77,
+        "available_cash": 15.84,
+        "credits_out": 1039.93,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-04",
         "ts_ms": 1775260800000,
-        "wallet_balance": 1055.9,
+        "wallet_balance": 1056.02,
         "available_cash": 15.84,
-        "credits_out": 1040.06,
+        "credits_out": 1040.18,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-05",
         "ts_ms": 1775347200000,
-        "wallet_balance": 1056.14,
+        "wallet_balance": 1056.27,
         "available_cash": 15.84,
-        "credits_out": 1040.3,
+        "credits_out": 1040.43,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-06",
         "ts_ms": 1775433600000,
-        "wallet_balance": 1056.39,
+        "wallet_balance": 1056.53,
         "available_cash": 15.85,
-        "credits_out": 1040.54,
+        "credits_out": 1040.68,
         "funding_symbol": "FUSD"
       },
       {
         "date": "2026-04-07",
         "ts_ms": 1775520000000,
-        "wallet_balance": 1056.63,
+        "wallet_balance": 1056.78,
         "available_cash": 15.85,
-        "credits_out": 1040.78,
+        "credits_out": 1040.93,
         "funding_symbol": "FUSD"
       }
     ],
@@ -2116,225 +2116,225 @@
       {
         "date": "2025-08-17",
         "ts_ms": 1755388800000,
-        "wallet_balance": 620.13,
+        "wallet_balance": 620.14,
         "available_cash": 9.3,
-        "credits_out": 610.83,
+        "credits_out": 610.84,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-18",
         "ts_ms": 1755475200000,
-        "wallet_balance": 620.27,
+        "wallet_balance": 620.28,
         "available_cash": 9.3,
-        "credits_out": 610.97,
+        "credits_out": 610.98,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-19",
         "ts_ms": 1755561600000,
-        "wallet_balance": 620.4,
+        "wallet_balance": 620.43,
         "available_cash": 9.31,
-        "credits_out": 611.09,
+        "credits_out": 611.12,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-20",
         "ts_ms": 1755648000000,
-        "wallet_balance": 620.53,
+        "wallet_balance": 620.57,
         "available_cash": 9.31,
-        "credits_out": 611.22,
+        "credits_out": 611.26,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-21",
         "ts_ms": 1755734400000,
-        "wallet_balance": 620.67,
+        "wallet_balance": 620.71,
         "available_cash": 9.31,
-        "credits_out": 611.36,
+        "credits_out": 611.4,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-22",
         "ts_ms": 1755820800000,
-        "wallet_balance": 620.8,
+        "wallet_balance": 620.85,
         "available_cash": 9.31,
-        "credits_out": 611.49,
+        "credits_out": 611.54,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-23",
         "ts_ms": 1755907200000,
-        "wallet_balance": 620.93,
+        "wallet_balance": 620.99,
         "available_cash": 9.31,
-        "credits_out": 611.62,
+        "credits_out": 611.68,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-24",
         "ts_ms": 1755993600000,
-        "wallet_balance": 621.07,
+        "wallet_balance": 621.13,
         "available_cash": 9.32,
-        "credits_out": 611.75,
+        "credits_out": 611.81,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-25",
         "ts_ms": 1756080000000,
-        "wallet_balance": 621.2,
+        "wallet_balance": 621.27,
         "available_cash": 9.32,
-        "credits_out": 611.88,
+        "credits_out": 611.95,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-26",
         "ts_ms": 1756166400000,
-        "wallet_balance": 621.33,
+        "wallet_balance": 621.42,
         "available_cash": 9.32,
-        "credits_out": 612.01,
+        "credits_out": 612.1,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-27",
         "ts_ms": 1756252800000,
-        "wallet_balance": 621.47,
+        "wallet_balance": 621.57,
         "available_cash": 9.32,
-        "credits_out": 612.15,
+        "credits_out": 612.25,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-28",
         "ts_ms": 1756339200000,
-        "wallet_balance": 621.6,
-        "available_cash": 9.32,
-        "credits_out": 612.28,
+        "wallet_balance": 621.72,
+        "available_cash": 9.33,
+        "credits_out": 612.39,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-29",
         "ts_ms": 1756425600000,
-        "wallet_balance": 621.73,
+        "wallet_balance": 621.86,
         "available_cash": 9.33,
-        "credits_out": 612.4,
+        "credits_out": 612.53,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-08-30",
         "ts_ms": 1756512000000,
-        "wallet_balance": 621.87,
-        "available_cash": 9.33,
-        "credits_out": 612.54,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2025-08-31",
-        "ts_ms": 1756598400000,
         "wallet_balance": 622.0,
         "available_cash": 9.33,
         "credits_out": 612.67,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-09-01",
-        "ts_ms": 1756684800000,
+        "date": "2025-08-31",
+        "ts_ms": 1756598400000,
         "wallet_balance": 622.13,
         "available_cash": 9.33,
         "credits_out": 612.8,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2025-09-01",
+        "ts_ms": 1756684800000,
+        "wallet_balance": 622.26,
+        "available_cash": 9.33,
+        "credits_out": 612.93,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2025-09-02",
         "ts_ms": 1756771200000,
-        "wallet_balance": 622.27,
-        "available_cash": 9.33,
-        "credits_out": 612.94,
+        "wallet_balance": 622.39,
+        "available_cash": 9.34,
+        "credits_out": 613.05,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-03",
         "ts_ms": 1756857600000,
-        "wallet_balance": 622.4,
+        "wallet_balance": 622.51,
         "available_cash": 9.34,
-        "credits_out": 613.06,
+        "credits_out": 613.17,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-04",
         "ts_ms": 1756944000000,
-        "wallet_balance": 622.53,
+        "wallet_balance": 622.63,
         "available_cash": 9.34,
-        "credits_out": 613.19,
+        "credits_out": 613.29,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-05",
         "ts_ms": 1757030400000,
-        "wallet_balance": 622.67,
+        "wallet_balance": 622.76,
         "available_cash": 9.34,
-        "credits_out": 613.33,
+        "credits_out": 613.42,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-06",
         "ts_ms": 1757116800000,
-        "wallet_balance": 622.8,
+        "wallet_balance": 622.89,
         "available_cash": 9.34,
-        "credits_out": 613.46,
+        "credits_out": 613.55,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-07",
         "ts_ms": 1757203200000,
-        "wallet_balance": 622.93,
-        "available_cash": 9.34,
-        "credits_out": 613.59,
+        "wallet_balance": 623.02,
+        "available_cash": 9.35,
+        "credits_out": 613.67,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-08",
         "ts_ms": 1757289600000,
-        "wallet_balance": 623.07,
+        "wallet_balance": 623.14,
         "available_cash": 9.35,
-        "credits_out": 613.72,
+        "credits_out": 613.79,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-09",
         "ts_ms": 1757376000000,
-        "wallet_balance": 623.2,
+        "wallet_balance": 623.27,
         "available_cash": 9.35,
-        "credits_out": 613.85,
+        "credits_out": 613.92,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-10",
         "ts_ms": 1757462400000,
-        "wallet_balance": 623.33,
+        "wallet_balance": 623.39,
         "available_cash": 9.35,
-        "credits_out": 613.98,
+        "credits_out": 614.04,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-11",
         "ts_ms": 1757548800000,
-        "wallet_balance": 623.47,
+        "wallet_balance": 623.51,
         "available_cash": 9.35,
-        "credits_out": 614.12,
+        "credits_out": 614.16,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-12",
         "ts_ms": 1757635200000,
-        "wallet_balance": 623.6,
+        "wallet_balance": 623.63,
         "available_cash": 9.35,
-        "credits_out": 614.25,
+        "credits_out": 614.28,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-13",
         "ts_ms": 1757721600000,
-        "wallet_balance": 623.73,
+        "wallet_balance": 623.75,
         "available_cash": 9.36,
-        "credits_out": 614.37,
+        "credits_out": 614.39,
         "funding_symbol": "FUST"
       },
       {
@@ -2348,9 +2348,9 @@
       {
         "date": "2025-09-15",
         "ts_ms": 1757894400000,
-        "wallet_balance": 624.0,
+        "wallet_balance": 623.99,
         "available_cash": 9.36,
-        "credits_out": 614.64,
+        "credits_out": 614.63,
         "funding_symbol": "FUST"
       },
       {
@@ -2372,225 +2372,225 @@
       {
         "date": "2025-09-18",
         "ts_ms": 1758153600000,
-        "wallet_balance": 624.4,
+        "wallet_balance": 624.41,
         "available_cash": 9.37,
-        "credits_out": 615.03,
+        "credits_out": 615.04,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-19",
         "ts_ms": 1758240000000,
-        "wallet_balance": 624.53,
+        "wallet_balance": 624.55,
         "available_cash": 9.37,
-        "credits_out": 615.16,
+        "credits_out": 615.18,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-20",
         "ts_ms": 1758326400000,
-        "wallet_balance": 624.67,
+        "wallet_balance": 624.69,
         "available_cash": 9.37,
-        "credits_out": 615.3,
+        "credits_out": 615.32,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-21",
         "ts_ms": 1758412800000,
-        "wallet_balance": 624.8,
+        "wallet_balance": 624.83,
         "available_cash": 9.37,
-        "credits_out": 615.43,
+        "credits_out": 615.46,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-22",
         "ts_ms": 1758499200000,
-        "wallet_balance": 624.93,
+        "wallet_balance": 624.97,
         "available_cash": 9.37,
-        "credits_out": 615.56,
+        "credits_out": 615.6,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-23",
         "ts_ms": 1758585600000,
-        "wallet_balance": 625.07,
+        "wallet_balance": 625.11,
         "available_cash": 9.38,
-        "credits_out": 615.69,
+        "credits_out": 615.73,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-24",
         "ts_ms": 1758672000000,
-        "wallet_balance": 625.2,
+        "wallet_balance": 625.25,
         "available_cash": 9.38,
-        "credits_out": 615.82,
+        "credits_out": 615.87,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-25",
         "ts_ms": 1758758400000,
-        "wallet_balance": 625.33,
+        "wallet_balance": 625.39,
         "available_cash": 9.38,
-        "credits_out": 615.95,
+        "credits_out": 616.01,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-26",
         "ts_ms": 1758844800000,
-        "wallet_balance": 625.47,
+        "wallet_balance": 625.54,
         "available_cash": 9.38,
-        "credits_out": 616.09,
+        "credits_out": 616.16,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-27",
         "ts_ms": 1758931200000,
-        "wallet_balance": 625.6,
-        "available_cash": 9.38,
-        "credits_out": 616.22,
+        "wallet_balance": 625.68,
+        "available_cash": 9.39,
+        "credits_out": 616.29,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-28",
         "ts_ms": 1759017600000,
-        "wallet_balance": 625.73,
+        "wallet_balance": 625.83,
         "available_cash": 9.39,
-        "credits_out": 616.34,
+        "credits_out": 616.44,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-29",
         "ts_ms": 1759104000000,
-        "wallet_balance": 625.87,
+        "wallet_balance": 625.98,
         "available_cash": 9.39,
-        "credits_out": 616.48,
+        "credits_out": 616.59,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-09-30",
         "ts_ms": 1759190400000,
-        "wallet_balance": 626.0,
-        "available_cash": 9.39,
-        "credits_out": 616.61,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2025-10-01",
-        "ts_ms": 1759276800000,
         "wallet_balance": 626.13,
         "available_cash": 9.39,
         "credits_out": 616.74,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-10-02",
-        "ts_ms": 1759363200000,
+        "date": "2025-10-01",
+        "ts_ms": 1759276800000,
         "wallet_balance": 626.27,
         "available_cash": 9.39,
         "credits_out": 616.88,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-10-03",
-        "ts_ms": 1759449600000,
+        "date": "2025-10-02",
+        "ts_ms": 1759363200000,
         "wallet_balance": 626.4,
         "available_cash": 9.4,
         "credits_out": 617.0,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-10-04",
-        "ts_ms": 1759536000000,
+        "date": "2025-10-03",
+        "ts_ms": 1759449600000,
         "wallet_balance": 626.53,
         "available_cash": 9.4,
         "credits_out": 617.13,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2025-10-04",
+        "ts_ms": 1759536000000,
+        "wallet_balance": 626.65,
+        "available_cash": 9.4,
+        "credits_out": 617.25,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2025-10-05",
         "ts_ms": 1759622400000,
-        "wallet_balance": 626.66,
+        "wallet_balance": 626.78,
         "available_cash": 9.4,
-        "credits_out": 617.26,
+        "credits_out": 617.38,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-06",
         "ts_ms": 1759708800000,
-        "wallet_balance": 626.8,
+        "wallet_balance": 626.9,
         "available_cash": 9.4,
-        "credits_out": 617.4,
+        "credits_out": 617.5,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-07",
         "ts_ms": 1759795200000,
-        "wallet_balance": 626.93,
-        "available_cash": 9.4,
-        "credits_out": 617.53,
+        "wallet_balance": 627.03,
+        "available_cash": 9.41,
+        "credits_out": 617.62,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-08",
         "ts_ms": 1759881600000,
-        "wallet_balance": 627.06,
+        "wallet_balance": 627.15,
         "available_cash": 9.41,
-        "credits_out": 617.65,
+        "credits_out": 617.74,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-09",
         "ts_ms": 1759968000000,
-        "wallet_balance": 627.2,
+        "wallet_balance": 627.28,
         "available_cash": 9.41,
-        "credits_out": 617.79,
+        "credits_out": 617.87,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-10",
         "ts_ms": 1760054400000,
-        "wallet_balance": 627.33,
+        "wallet_balance": 627.41,
         "available_cash": 9.41,
-        "credits_out": 617.92,
+        "credits_out": 618.0,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-11",
         "ts_ms": 1760140800000,
-        "wallet_balance": 627.46,
+        "wallet_balance": 627.53,
         "available_cash": 9.41,
-        "credits_out": 618.05,
+        "credits_out": 618.12,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-12",
         "ts_ms": 1760227200000,
-        "wallet_balance": 627.6,
+        "wallet_balance": 627.66,
         "available_cash": 9.41,
-        "credits_out": 618.19,
+        "credits_out": 618.25,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-13",
         "ts_ms": 1760313600000,
-        "wallet_balance": 627.73,
+        "wallet_balance": 627.78,
         "available_cash": 9.42,
-        "credits_out": 618.31,
+        "credits_out": 618.36,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-14",
         "ts_ms": 1760400000000,
-        "wallet_balance": 627.86,
+        "wallet_balance": 627.89,
         "available_cash": 9.42,
-        "credits_out": 618.44,
+        "credits_out": 618.47,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-15",
         "ts_ms": 1760486400000,
-        "wallet_balance": 628.0,
+        "wallet_balance": 628.01,
         "available_cash": 9.42,
-        "credits_out": 618.58,
+        "credits_out": 618.59,
         "funding_symbol": "FUST"
       },
       {
@@ -2612,9 +2612,9 @@
       {
         "date": "2025-10-18",
         "ts_ms": 1760745600000,
-        "wallet_balance": 628.4,
+        "wallet_balance": 628.39,
         "available_cash": 9.43,
-        "credits_out": 618.97,
+        "credits_out": 618.96,
         "funding_symbol": "FUST"
       },
       {
@@ -2628,225 +2628,225 @@
       {
         "date": "2025-10-20",
         "ts_ms": 1760918400000,
-        "wallet_balance": 628.66,
+        "wallet_balance": 628.67,
         "available_cash": 9.43,
-        "credits_out": 619.23,
+        "credits_out": 619.24,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-21",
         "ts_ms": 1761004800000,
-        "wallet_balance": 628.8,
+        "wallet_balance": 628.82,
         "available_cash": 9.43,
-        "credits_out": 619.37,
+        "credits_out": 619.39,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-22",
         "ts_ms": 1761091200000,
-        "wallet_balance": 628.93,
+        "wallet_balance": 628.96,
         "available_cash": 9.43,
-        "credits_out": 619.5,
+        "credits_out": 619.53,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-23",
         "ts_ms": 1761177600000,
-        "wallet_balance": 629.06,
+        "wallet_balance": 629.1,
         "available_cash": 9.44,
-        "credits_out": 619.62,
+        "credits_out": 619.66,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-24",
         "ts_ms": 1761264000000,
-        "wallet_balance": 629.2,
+        "wallet_balance": 629.24,
         "available_cash": 9.44,
-        "credits_out": 619.76,
+        "credits_out": 619.8,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-25",
         "ts_ms": 1761350400000,
-        "wallet_balance": 629.33,
+        "wallet_balance": 629.38,
         "available_cash": 9.44,
-        "credits_out": 619.89,
+        "credits_out": 619.94,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-26",
         "ts_ms": 1761436800000,
-        "wallet_balance": 629.46,
+        "wallet_balance": 629.52,
         "available_cash": 9.44,
-        "credits_out": 620.02,
+        "credits_out": 620.08,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-27",
         "ts_ms": 1761523200000,
-        "wallet_balance": 629.6,
+        "wallet_balance": 629.66,
         "available_cash": 9.44,
-        "credits_out": 620.16,
+        "credits_out": 620.22,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-28",
         "ts_ms": 1761609600000,
-        "wallet_balance": 629.73,
+        "wallet_balance": 629.8,
         "available_cash": 9.45,
-        "credits_out": 620.28,
+        "credits_out": 620.35,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-29",
         "ts_ms": 1761696000000,
-        "wallet_balance": 629.86,
+        "wallet_balance": 629.95,
         "available_cash": 9.45,
-        "credits_out": 620.41,
+        "credits_out": 620.5,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-30",
         "ts_ms": 1761782400000,
-        "wallet_balance": 630.0,
+        "wallet_balance": 630.1,
         "available_cash": 9.45,
-        "credits_out": 620.55,
+        "credits_out": 620.65,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-10-31",
         "ts_ms": 1761868800000,
-        "wallet_balance": 630.13,
+        "wallet_balance": 630.25,
         "available_cash": 9.45,
-        "credits_out": 620.68,
+        "credits_out": 620.8,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-01",
         "ts_ms": 1761955200000,
-        "wallet_balance": 630.26,
-        "available_cash": 9.45,
-        "credits_out": 620.81,
+        "wallet_balance": 630.39,
+        "available_cash": 9.46,
+        "credits_out": 620.93,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-02",
         "ts_ms": 1762041600000,
-        "wallet_balance": 630.4,
-        "available_cash": 9.46,
-        "credits_out": 620.94,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2025-11-03",
-        "ts_ms": 1762128000000,
         "wallet_balance": 630.53,
         "available_cash": 9.46,
         "credits_out": 621.07,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2025-11-03",
+        "ts_ms": 1762128000000,
+        "wallet_balance": 630.67,
+        "available_cash": 9.46,
+        "credits_out": 621.21,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2025-11-04",
         "ts_ms": 1762214400000,
-        "wallet_balance": 630.66,
+        "wallet_balance": 630.79,
         "available_cash": 9.46,
-        "credits_out": 621.2,
+        "credits_out": 621.33,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-05",
         "ts_ms": 1762300800000,
-        "wallet_balance": 630.8,
+        "wallet_balance": 630.92,
         "available_cash": 9.46,
-        "credits_out": 621.34,
+        "credits_out": 621.46,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-06",
         "ts_ms": 1762387200000,
-        "wallet_balance": 630.93,
-        "available_cash": 9.46,
-        "credits_out": 621.47,
+        "wallet_balance": 631.04,
+        "available_cash": 9.47,
+        "credits_out": 621.57,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-07",
         "ts_ms": 1762473600000,
-        "wallet_balance": 631.06,
+        "wallet_balance": 631.17,
         "available_cash": 9.47,
-        "credits_out": 621.59,
+        "credits_out": 621.7,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-08",
         "ts_ms": 1762560000000,
-        "wallet_balance": 631.2,
+        "wallet_balance": 631.29,
         "available_cash": 9.47,
-        "credits_out": 621.73,
+        "credits_out": 621.82,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-09",
         "ts_ms": 1762646400000,
-        "wallet_balance": 631.33,
+        "wallet_balance": 631.42,
         "available_cash": 9.47,
-        "credits_out": 621.86,
+        "credits_out": 621.95,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-10",
         "ts_ms": 1762732800000,
-        "wallet_balance": 631.46,
+        "wallet_balance": 631.55,
         "available_cash": 9.47,
-        "credits_out": 621.99,
+        "credits_out": 622.08,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-11",
         "ts_ms": 1762819200000,
-        "wallet_balance": 631.6,
-        "available_cash": 9.47,
-        "credits_out": 622.13,
+        "wallet_balance": 631.67,
+        "available_cash": 9.48,
+        "credits_out": 622.19,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-12",
         "ts_ms": 1762905600000,
-        "wallet_balance": 631.73,
+        "wallet_balance": 631.8,
         "available_cash": 9.48,
-        "credits_out": 622.25,
+        "credits_out": 622.32,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-13",
         "ts_ms": 1762992000000,
-        "wallet_balance": 631.86,
+        "wallet_balance": 631.92,
         "available_cash": 9.48,
-        "credits_out": 622.38,
+        "credits_out": 622.44,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-14",
         "ts_ms": 1763078400000,
-        "wallet_balance": 632.0,
+        "wallet_balance": 632.04,
         "available_cash": 9.48,
-        "credits_out": 622.52,
+        "credits_out": 622.56,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-15",
         "ts_ms": 1763164800000,
-        "wallet_balance": 632.13,
+        "wallet_balance": 632.16,
         "available_cash": 9.48,
-        "credits_out": 622.65,
+        "credits_out": 622.68,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-16",
         "ts_ms": 1763251200000,
-        "wallet_balance": 632.26,
+        "wallet_balance": 632.28,
         "available_cash": 9.48,
-        "credits_out": 622.78,
+        "credits_out": 622.8,
         "funding_symbol": "FUST"
       },
       {
@@ -2884,249 +2884,249 @@
       {
         "date": "2025-11-21",
         "ts_ms": 1763683200000,
-        "wallet_balance": 632.93,
+        "wallet_balance": 632.94,
         "available_cash": 9.49,
-        "credits_out": 623.44,
+        "credits_out": 623.45,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-22",
         "ts_ms": 1763769600000,
-        "wallet_balance": 633.06,
+        "wallet_balance": 633.08,
         "available_cash": 9.5,
-        "credits_out": 623.56,
+        "credits_out": 623.58,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-23",
         "ts_ms": 1763856000000,
-        "wallet_balance": 633.2,
+        "wallet_balance": 633.22,
         "available_cash": 9.5,
-        "credits_out": 623.7,
+        "credits_out": 623.72,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-24",
         "ts_ms": 1763942400000,
-        "wallet_balance": 633.33,
+        "wallet_balance": 633.36,
         "available_cash": 9.5,
-        "credits_out": 623.83,
+        "credits_out": 623.86,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-25",
         "ts_ms": 1764028800000,
-        "wallet_balance": 633.46,
+        "wallet_balance": 633.5,
         "available_cash": 9.5,
-        "credits_out": 623.96,
+        "credits_out": 624.0,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-26",
         "ts_ms": 1764115200000,
-        "wallet_balance": 633.6,
+        "wallet_balance": 633.64,
         "available_cash": 9.5,
-        "credits_out": 624.1,
+        "credits_out": 624.14,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-27",
         "ts_ms": 1764201600000,
-        "wallet_balance": 633.73,
+        "wallet_balance": 633.78,
         "available_cash": 9.51,
-        "credits_out": 624.22,
+        "credits_out": 624.27,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-28",
         "ts_ms": 1764288000000,
-        "wallet_balance": 633.86,
+        "wallet_balance": 633.92,
         "available_cash": 9.51,
-        "credits_out": 624.35,
+        "credits_out": 624.41,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-29",
         "ts_ms": 1764374400000,
-        "wallet_balance": 634.0,
+        "wallet_balance": 634.07,
         "available_cash": 9.51,
-        "credits_out": 624.49,
+        "credits_out": 624.56,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-11-30",
         "ts_ms": 1764460800000,
-        "wallet_balance": 634.13,
+        "wallet_balance": 634.21,
         "available_cash": 9.51,
-        "credits_out": 624.62,
+        "credits_out": 624.7,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-01",
         "ts_ms": 1764547200000,
-        "wallet_balance": 634.26,
-        "available_cash": 9.51,
-        "credits_out": 624.75,
+        "wallet_balance": 634.36,
+        "available_cash": 9.52,
+        "credits_out": 624.84,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-02",
         "ts_ms": 1764633600000,
-        "wallet_balance": 634.4,
+        "wallet_balance": 634.51,
         "available_cash": 9.52,
-        "credits_out": 624.88,
+        "credits_out": 624.99,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-03",
         "ts_ms": 1764720000000,
-        "wallet_balance": 634.53,
-        "available_cash": 9.52,
-        "credits_out": 625.01,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2025-12-04",
-        "ts_ms": 1764806400000,
         "wallet_balance": 634.66,
         "available_cash": 9.52,
         "credits_out": 625.14,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-12-05",
-        "ts_ms": 1764892800000,
+        "date": "2025-12-04",
+        "ts_ms": 1764806400000,
         "wallet_balance": 634.8,
         "available_cash": 9.52,
         "credits_out": 625.28,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-12-06",
-        "ts_ms": 1764979200000,
+        "date": "2025-12-05",
+        "ts_ms": 1764892800000,
         "wallet_balance": 634.93,
         "available_cash": 9.52,
         "credits_out": 625.41,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2025-12-07",
-        "ts_ms": 1765065600000,
+        "date": "2025-12-06",
+        "ts_ms": 1764979200000,
         "wallet_balance": 635.06,
         "available_cash": 9.53,
         "credits_out": 625.53,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2025-12-07",
+        "ts_ms": 1765065600000,
+        "wallet_balance": 635.19,
+        "available_cash": 9.53,
+        "credits_out": 625.66,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2025-12-08",
         "ts_ms": 1765152000000,
-        "wallet_balance": 635.2,
+        "wallet_balance": 635.31,
         "available_cash": 9.53,
-        "credits_out": 625.67,
+        "credits_out": 625.78,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-09",
         "ts_ms": 1765238400000,
-        "wallet_balance": 635.33,
+        "wallet_balance": 635.43,
         "available_cash": 9.53,
-        "credits_out": 625.8,
+        "credits_out": 625.9,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-10",
         "ts_ms": 1765324800000,
-        "wallet_balance": 635.46,
+        "wallet_balance": 635.56,
         "available_cash": 9.53,
-        "credits_out": 625.93,
+        "credits_out": 626.03,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-11",
         "ts_ms": 1765411200000,
-        "wallet_balance": 635.6,
-        "available_cash": 9.53,
-        "credits_out": 626.07,
+        "wallet_balance": 635.69,
+        "available_cash": 9.54,
+        "credits_out": 626.15,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-12",
         "ts_ms": 1765497600000,
-        "wallet_balance": 635.73,
+        "wallet_balance": 635.81,
         "available_cash": 9.54,
-        "credits_out": 626.19,
+        "credits_out": 626.27,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-13",
         "ts_ms": 1765584000000,
-        "wallet_balance": 635.86,
+        "wallet_balance": 635.94,
         "available_cash": 9.54,
-        "credits_out": 626.32,
+        "credits_out": 626.4,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-14",
         "ts_ms": 1765670400000,
-        "wallet_balance": 636.0,
+        "wallet_balance": 636.07,
         "available_cash": 9.54,
-        "credits_out": 626.46,
+        "credits_out": 626.53,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-15",
         "ts_ms": 1765756800000,
-        "wallet_balance": 636.13,
+        "wallet_balance": 636.19,
         "available_cash": 9.54,
-        "credits_out": 626.59,
+        "credits_out": 626.65,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-16",
         "ts_ms": 1765843200000,
-        "wallet_balance": 636.26,
+        "wallet_balance": 636.31,
         "available_cash": 9.54,
-        "credits_out": 626.72,
+        "credits_out": 626.77,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-17",
         "ts_ms": 1765929600000,
-        "wallet_balance": 636.4,
+        "wallet_balance": 636.43,
         "available_cash": 9.55,
-        "credits_out": 626.85,
+        "credits_out": 626.88,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-18",
         "ts_ms": 1766016000000,
-        "wallet_balance": 636.53,
+        "wallet_balance": 636.54,
         "available_cash": 9.55,
-        "credits_out": 626.98,
+        "credits_out": 626.99,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-19",
         "ts_ms": 1766102400000,
-        "wallet_balance": 636.66,
+        "wallet_balance": 636.67,
         "available_cash": 9.55,
-        "credits_out": 627.11,
+        "credits_out": 627.12,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-20",
         "ts_ms": 1766188800000,
-        "wallet_balance": 636.8,
+        "wallet_balance": 636.79,
         "available_cash": 9.55,
-        "credits_out": 627.25,
+        "credits_out": 627.24,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-21",
         "ts_ms": 1766275200000,
-        "wallet_balance": 636.93,
+        "wallet_balance": 636.92,
         "available_cash": 9.55,
-        "credits_out": 627.38,
+        "credits_out": 627.37,
         "funding_symbol": "FUST"
       },
       {
@@ -3148,217 +3148,217 @@
       {
         "date": "2025-12-24",
         "ts_ms": 1766534400000,
-        "wallet_balance": 637.33,
+        "wallet_balance": 637.35,
         "available_cash": 9.56,
-        "credits_out": 627.77,
+        "credits_out": 627.79,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-25",
         "ts_ms": 1766620800000,
-        "wallet_balance": 637.46,
+        "wallet_balance": 637.49,
         "available_cash": 9.56,
-        "credits_out": 627.9,
+        "credits_out": 627.93,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-26",
         "ts_ms": 1766707200000,
-        "wallet_balance": 637.6,
+        "wallet_balance": 637.63,
         "available_cash": 9.56,
-        "credits_out": 628.04,
+        "credits_out": 628.07,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-27",
         "ts_ms": 1766793600000,
-        "wallet_balance": 637.73,
+        "wallet_balance": 637.77,
         "available_cash": 9.57,
-        "credits_out": 628.16,
+        "credits_out": 628.2,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-28",
         "ts_ms": 1766880000000,
-        "wallet_balance": 637.86,
+        "wallet_balance": 637.91,
         "available_cash": 9.57,
-        "credits_out": 628.29,
+        "credits_out": 628.34,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-29",
         "ts_ms": 1766966400000,
-        "wallet_balance": 638.0,
+        "wallet_balance": 638.05,
         "available_cash": 9.57,
-        "credits_out": 628.43,
+        "credits_out": 628.48,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-30",
         "ts_ms": 1767052800000,
-        "wallet_balance": 638.13,
+        "wallet_balance": 638.19,
         "available_cash": 9.57,
-        "credits_out": 628.56,
+        "credits_out": 628.62,
         "funding_symbol": "FUST"
       },
       {
         "date": "2025-12-31",
         "ts_ms": 1767139200000,
-        "wallet_balance": 638.26,
+        "wallet_balance": 638.33,
         "available_cash": 9.57,
-        "credits_out": 628.69,
+        "credits_out": 628.76,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-01",
         "ts_ms": 1767225600000,
-        "wallet_balance": 638.4,
+        "wallet_balance": 638.48,
         "available_cash": 9.58,
-        "credits_out": 628.82,
+        "credits_out": 628.9,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-02",
         "ts_ms": 1767312000000,
-        "wallet_balance": 638.53,
+        "wallet_balance": 638.63,
         "available_cash": 9.58,
-        "credits_out": 628.95,
+        "credits_out": 629.05,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-03",
         "ts_ms": 1767398400000,
-        "wallet_balance": 638.66,
+        "wallet_balance": 638.78,
         "available_cash": 9.58,
-        "credits_out": 629.08,
+        "credits_out": 629.2,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-04",
         "ts_ms": 1767484800000,
-        "wallet_balance": 638.8,
+        "wallet_balance": 638.92,
         "available_cash": 9.58,
-        "credits_out": 629.22,
+        "credits_out": 629.34,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-05",
         "ts_ms": 1767571200000,
-        "wallet_balance": 638.93,
-        "available_cash": 9.58,
-        "credits_out": 629.35,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2026-01-06",
-        "ts_ms": 1767657600000,
         "wallet_balance": 639.06,
         "available_cash": 9.59,
         "credits_out": 629.47,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-01-07",
-        "ts_ms": 1767744000000,
+        "date": "2026-01-06",
+        "ts_ms": 1767657600000,
         "wallet_balance": 639.2,
         "available_cash": 9.59,
         "credits_out": 629.61,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-01-08",
-        "ts_ms": 1767830400000,
+        "date": "2026-01-07",
+        "ts_ms": 1767744000000,
         "wallet_balance": 639.33,
         "available_cash": 9.59,
         "credits_out": 629.74,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2026-01-08",
+        "ts_ms": 1767830400000,
+        "wallet_balance": 639.45,
+        "available_cash": 9.59,
+        "credits_out": 629.86,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2026-01-09",
         "ts_ms": 1767916800000,
-        "wallet_balance": 639.46,
+        "wallet_balance": 639.58,
         "available_cash": 9.59,
-        "credits_out": 629.87,
+        "credits_out": 629.99,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-10",
         "ts_ms": 1768003200000,
-        "wallet_balance": 639.6,
-        "available_cash": 9.59,
-        "credits_out": 630.01,
+        "wallet_balance": 639.7,
+        "available_cash": 9.6,
+        "credits_out": 630.1,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-11",
         "ts_ms": 1768089600000,
-        "wallet_balance": 639.73,
+        "wallet_balance": 639.82,
         "available_cash": 9.6,
-        "credits_out": 630.13,
+        "credits_out": 630.22,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-12",
         "ts_ms": 1768176000000,
-        "wallet_balance": 639.86,
+        "wallet_balance": 639.95,
         "available_cash": 9.6,
-        "credits_out": 630.26,
+        "credits_out": 630.35,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-13",
         "ts_ms": 1768262400000,
-        "wallet_balance": 640.0,
+        "wallet_balance": 640.08,
         "available_cash": 9.6,
-        "credits_out": 630.4,
+        "credits_out": 630.48,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-14",
         "ts_ms": 1768348800000,
-        "wallet_balance": 640.13,
+        "wallet_balance": 640.21,
         "available_cash": 9.6,
-        "credits_out": 630.53,
+        "credits_out": 630.61,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-15",
         "ts_ms": 1768435200000,
-        "wallet_balance": 640.26,
+        "wallet_balance": 640.33,
         "available_cash": 9.6,
-        "credits_out": 630.66,
+        "credits_out": 630.73,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-16",
         "ts_ms": 1768521600000,
-        "wallet_balance": 640.39,
+        "wallet_balance": 640.45,
         "available_cash": 9.61,
-        "credits_out": 630.78,
+        "credits_out": 630.84,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-17",
         "ts_ms": 1768608000000,
-        "wallet_balance": 640.53,
+        "wallet_balance": 640.57,
         "available_cash": 9.61,
-        "credits_out": 630.92,
+        "credits_out": 630.96,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-18",
         "ts_ms": 1768694400000,
-        "wallet_balance": 640.66,
+        "wallet_balance": 640.69,
         "available_cash": 9.61,
-        "credits_out": 631.05,
+        "credits_out": 631.08,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-19",
         "ts_ms": 1768780800000,
-        "wallet_balance": 640.79,
+        "wallet_balance": 640.81,
         "available_cash": 9.61,
-        "credits_out": 631.18,
+        "credits_out": 631.2,
         "funding_symbol": "FUST"
       },
       {
@@ -3396,241 +3396,241 @@
       {
         "date": "2026-01-24",
         "ts_ms": 1769212800000,
-        "wallet_balance": 641.46,
+        "wallet_balance": 641.47,
         "available_cash": 9.62,
-        "credits_out": 631.84,
+        "credits_out": 631.85,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-25",
         "ts_ms": 1769299200000,
-        "wallet_balance": 641.59,
+        "wallet_balance": 641.61,
         "available_cash": 9.62,
-        "credits_out": 631.97,
+        "credits_out": 631.99,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-26",
         "ts_ms": 1769385600000,
-        "wallet_balance": 641.73,
+        "wallet_balance": 641.75,
         "available_cash": 9.63,
-        "credits_out": 632.1,
+        "credits_out": 632.12,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-27",
         "ts_ms": 1769472000000,
-        "wallet_balance": 641.86,
+        "wallet_balance": 641.89,
         "available_cash": 9.63,
-        "credits_out": 632.23,
+        "credits_out": 632.26,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-28",
         "ts_ms": 1769558400000,
-        "wallet_balance": 641.99,
+        "wallet_balance": 642.03,
         "available_cash": 9.63,
-        "credits_out": 632.36,
+        "credits_out": 632.4,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-29",
         "ts_ms": 1769644800000,
-        "wallet_balance": 642.13,
+        "wallet_balance": 642.17,
         "available_cash": 9.63,
-        "credits_out": 632.5,
+        "credits_out": 632.54,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-30",
         "ts_ms": 1769731200000,
-        "wallet_balance": 642.26,
+        "wallet_balance": 642.31,
         "available_cash": 9.63,
-        "credits_out": 632.63,
+        "credits_out": 632.68,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-01-31",
         "ts_ms": 1769817600000,
-        "wallet_balance": 642.39,
+        "wallet_balance": 642.45,
         "available_cash": 9.64,
-        "credits_out": 632.75,
+        "credits_out": 632.81,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-01",
         "ts_ms": 1769904000000,
-        "wallet_balance": 642.53,
+        "wallet_balance": 642.6,
         "available_cash": 9.64,
-        "credits_out": 632.89,
+        "credits_out": 632.96,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-02",
         "ts_ms": 1769990400000,
-        "wallet_balance": 642.66,
+        "wallet_balance": 642.74,
         "available_cash": 9.64,
-        "credits_out": 633.02,
+        "credits_out": 633.1,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-03",
         "ts_ms": 1770076800000,
-        "wallet_balance": 642.79,
+        "wallet_balance": 642.89,
         "available_cash": 9.64,
-        "credits_out": 633.15,
+        "credits_out": 633.25,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-04",
         "ts_ms": 1770163200000,
-        "wallet_balance": 642.93,
-        "available_cash": 9.64,
-        "credits_out": 633.29,
+        "wallet_balance": 643.04,
+        "available_cash": 9.65,
+        "credits_out": 633.39,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-05",
         "ts_ms": 1770249600000,
-        "wallet_balance": 643.06,
-        "available_cash": 9.65,
-        "credits_out": 633.41,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2026-02-06",
-        "ts_ms": 1770336000000,
         "wallet_balance": 643.19,
         "available_cash": 9.65,
         "credits_out": 633.54,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-02-07",
-        "ts_ms": 1770422400000,
+        "date": "2026-02-06",
+        "ts_ms": 1770336000000,
         "wallet_balance": 643.33,
         "available_cash": 9.65,
         "credits_out": 633.68,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-02-08",
-        "ts_ms": 1770508800000,
+        "date": "2026-02-07",
+        "ts_ms": 1770422400000,
         "wallet_balance": 643.46,
         "available_cash": 9.65,
         "credits_out": 633.81,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-02-09",
-        "ts_ms": 1770595200000,
+        "date": "2026-02-08",
+        "ts_ms": 1770508800000,
         "wallet_balance": 643.59,
         "available_cash": 9.65,
         "credits_out": 633.94,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2026-02-09",
+        "ts_ms": 1770595200000,
+        "wallet_balance": 643.72,
+        "available_cash": 9.66,
+        "credits_out": 634.06,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2026-02-10",
         "ts_ms": 1770681600000,
-        "wallet_balance": 643.73,
+        "wallet_balance": 643.84,
         "available_cash": 9.66,
-        "credits_out": 634.07,
+        "credits_out": 634.18,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-11",
         "ts_ms": 1770768000000,
-        "wallet_balance": 643.86,
+        "wallet_balance": 643.96,
         "available_cash": 9.66,
-        "credits_out": 634.2,
+        "credits_out": 634.3,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-12",
         "ts_ms": 1770854400000,
-        "wallet_balance": 643.99,
+        "wallet_balance": 644.09,
         "available_cash": 9.66,
-        "credits_out": 634.33,
+        "credits_out": 634.43,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-13",
         "ts_ms": 1770940800000,
-        "wallet_balance": 644.13,
+        "wallet_balance": 644.22,
         "available_cash": 9.66,
-        "credits_out": 634.47,
+        "credits_out": 634.56,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-14",
         "ts_ms": 1771027200000,
-        "wallet_balance": 644.26,
-        "available_cash": 9.66,
-        "credits_out": 634.6,
+        "wallet_balance": 644.34,
+        "available_cash": 9.67,
+        "credits_out": 634.67,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-15",
         "ts_ms": 1771113600000,
-        "wallet_balance": 644.39,
+        "wallet_balance": 644.47,
         "available_cash": 9.67,
-        "credits_out": 634.72,
+        "credits_out": 634.8,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-16",
         "ts_ms": 1771200000000,
-        "wallet_balance": 644.53,
+        "wallet_balance": 644.6,
         "available_cash": 9.67,
-        "credits_out": 634.86,
+        "credits_out": 634.93,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-17",
         "ts_ms": 1771286400000,
-        "wallet_balance": 644.66,
+        "wallet_balance": 644.72,
         "available_cash": 9.67,
-        "credits_out": 634.99,
+        "credits_out": 635.05,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-18",
         "ts_ms": 1771372800000,
-        "wallet_balance": 644.79,
+        "wallet_balance": 644.84,
         "available_cash": 9.67,
-        "credits_out": 635.12,
+        "credits_out": 635.17,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-19",
         "ts_ms": 1771459200000,
-        "wallet_balance": 644.93,
+        "wallet_balance": 644.96,
         "available_cash": 9.67,
-        "credits_out": 635.26,
+        "credits_out": 635.29,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-20",
         "ts_ms": 1771545600000,
-        "wallet_balance": 645.06,
+        "wallet_balance": 645.08,
         "available_cash": 9.68,
-        "credits_out": 635.38,
+        "credits_out": 635.4,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-21",
         "ts_ms": 1771632000000,
-        "wallet_balance": 645.19,
+        "wallet_balance": 645.2,
         "available_cash": 9.68,
-        "credits_out": 635.51,
+        "credits_out": 635.52,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-22",
         "ts_ms": 1771718400000,
-        "wallet_balance": 645.33,
+        "wallet_balance": 645.32,
         "available_cash": 9.68,
-        "credits_out": 635.65,
+        "credits_out": 635.64,
         "funding_symbol": "FUST"
       },
       {
@@ -3660,217 +3660,217 @@
       {
         "date": "2026-02-26",
         "ts_ms": 1772064000000,
-        "wallet_balance": 645.86,
+        "wallet_balance": 645.88,
         "available_cash": 9.69,
-        "credits_out": 636.17,
+        "credits_out": 636.19,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-27",
         "ts_ms": 1772150400000,
-        "wallet_balance": 645.99,
+        "wallet_balance": 646.02,
         "available_cash": 9.69,
-        "credits_out": 636.3,
+        "credits_out": 636.33,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-02-28",
         "ts_ms": 1772236800000,
-        "wallet_balance": 646.13,
+        "wallet_balance": 646.16,
         "available_cash": 9.69,
-        "credits_out": 636.44,
+        "credits_out": 636.47,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-01",
         "ts_ms": 1772323200000,
-        "wallet_balance": 646.26,
+        "wallet_balance": 646.3,
         "available_cash": 9.69,
-        "credits_out": 636.57,
+        "credits_out": 636.61,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-02",
         "ts_ms": 1772409600000,
-        "wallet_balance": 646.39,
+        "wallet_balance": 646.44,
         "available_cash": 9.7,
-        "credits_out": 636.69,
+        "credits_out": 636.74,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-03",
         "ts_ms": 1772496000000,
-        "wallet_balance": 646.53,
+        "wallet_balance": 646.58,
         "available_cash": 9.7,
-        "credits_out": 636.83,
+        "credits_out": 636.88,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-04",
         "ts_ms": 1772582400000,
-        "wallet_balance": 646.66,
+        "wallet_balance": 646.72,
         "available_cash": 9.7,
-        "credits_out": 636.96,
+        "credits_out": 637.02,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-05",
         "ts_ms": 1772668800000,
-        "wallet_balance": 646.79,
+        "wallet_balance": 646.86,
         "available_cash": 9.7,
-        "credits_out": 637.09,
+        "credits_out": 637.16,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-06",
         "ts_ms": 1772755200000,
-        "wallet_balance": 646.93,
-        "available_cash": 9.7,
-        "credits_out": 637.23,
+        "wallet_balance": 647.01,
+        "available_cash": 9.71,
+        "credits_out": 637.3,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-07",
         "ts_ms": 1772841600000,
-        "wallet_balance": 647.06,
+        "wallet_balance": 647.16,
         "available_cash": 9.71,
-        "credits_out": 637.35,
+        "credits_out": 637.45,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-08",
         "ts_ms": 1772928000000,
-        "wallet_balance": 647.19,
+        "wallet_balance": 647.31,
         "available_cash": 9.71,
-        "credits_out": 637.48,
+        "credits_out": 637.6,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-09",
         "ts_ms": 1773014400000,
-        "wallet_balance": 647.33,
+        "wallet_balance": 647.45,
         "available_cash": 9.71,
-        "credits_out": 637.62,
+        "credits_out": 637.74,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-10",
         "ts_ms": 1773100800000,
-        "wallet_balance": 647.46,
-        "available_cash": 9.71,
-        "credits_out": 637.75,
-        "funding_symbol": "FUST"
-      },
-      {
-        "date": "2026-03-11",
-        "ts_ms": 1773187200000,
         "wallet_balance": 647.59,
         "available_cash": 9.71,
         "credits_out": 637.88,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-03-12",
-        "ts_ms": 1773273600000,
+        "date": "2026-03-11",
+        "ts_ms": 1773187200000,
         "wallet_balance": 647.73,
         "available_cash": 9.72,
         "credits_out": 638.01,
         "funding_symbol": "FUST"
       },
       {
-        "date": "2026-03-13",
-        "ts_ms": 1773360000000,
+        "date": "2026-03-12",
+        "ts_ms": 1773273600000,
         "wallet_balance": 647.86,
         "available_cash": 9.72,
         "credits_out": 638.14,
         "funding_symbol": "FUST"
       },
       {
+        "date": "2026-03-13",
+        "ts_ms": 1773360000000,
+        "wallet_balance": 647.98,
+        "available_cash": 9.72,
+        "credits_out": 638.26,
+        "funding_symbol": "FUST"
+      },
+      {
         "date": "2026-03-14",
         "ts_ms": 1773446400000,
-        "wallet_balance": 647.99,
+        "wallet_balance": 648.11,
         "available_cash": 9.72,
-        "credits_out": 638.27,
+        "credits_out": 638.39,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-15",
         "ts_ms": 1773532800000,
-        "wallet_balance": 648.13,
+        "wallet_balance": 648.23,
         "available_cash": 9.72,
-        "credits_out": 638.41,
+        "credits_out": 638.51,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-16",
         "ts_ms": 1773619200000,
-        "wallet_balance": 648.26,
-        "available_cash": 9.72,
-        "credits_out": 638.54,
+        "wallet_balance": 648.36,
+        "available_cash": 9.73,
+        "credits_out": 638.63,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-17",
         "ts_ms": 1773705600000,
-        "wallet_balance": 648.39,
+        "wallet_balance": 648.48,
         "available_cash": 9.73,
-        "credits_out": 638.66,
+        "credits_out": 638.75,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-18",
         "ts_ms": 1773792000000,
-        "wallet_balance": 648.53,
+        "wallet_balance": 648.61,
         "available_cash": 9.73,
-        "credits_out": 638.8,
+        "credits_out": 638.88,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-19",
         "ts_ms": 1773878400000,
-        "wallet_balance": 648.66,
+        "wallet_balance": 648.74,
         "available_cash": 9.73,
-        "credits_out": 638.93,
+        "credits_out": 639.01,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-20",
         "ts_ms": 1773964800000,
-        "wallet_balance": 648.79,
+        "wallet_balance": 648.86,
         "available_cash": 9.73,
-        "credits_out": 639.06,
+        "credits_out": 639.13,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-21",
         "ts_ms": 1774051200000,
-        "wallet_balance": 648.93,
+        "wallet_balance": 648.99,
         "available_cash": 9.73,
-        "credits_out": 639.2,
+        "credits_out": 639.26,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-22",
         "ts_ms": 1774137600000,
-        "wallet_balance": 649.06,
+        "wallet_balance": 649.11,
         "available_cash": 9.74,
-        "credits_out": 639.32,
+        "credits_out": 639.37,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-23",
         "ts_ms": 1774224000000,
-        "wallet_balance": 649.19,
+        "wallet_balance": 649.23,
         "available_cash": 9.74,
-        "credits_out": 639.45,
+        "credits_out": 639.49,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-24",
         "ts_ms": 1774310400000,
-        "wallet_balance": 649.33,
+        "wallet_balance": 649.34,
         "available_cash": 9.74,
-        "credits_out": 639.59,
+        "credits_out": 639.6,
         "funding_symbol": "FUST"
       },
       {
@@ -3892,9 +3892,9 @@
       {
         "date": "2026-03-27",
         "ts_ms": 1774569600000,
-        "wallet_balance": 649.73,
+        "wallet_balance": 649.72,
         "available_cash": 9.75,
-        "credits_out": 639.98,
+        "credits_out": 639.97,
         "funding_symbol": "FUST"
       },
       {
@@ -3908,81 +3908,81 @@
       {
         "date": "2026-03-29",
         "ts_ms": 1774742400000,
-        "wallet_balance": 649.99,
+        "wallet_balance": 650.0,
         "available_cash": 9.75,
-        "credits_out": 640.24,
+        "credits_out": 640.25,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-30",
         "ts_ms": 1774828800000,
-        "wallet_balance": 650.13,
+        "wallet_balance": 650.14,
         "available_cash": 9.75,
-        "credits_out": 640.38,
+        "credits_out": 640.39,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-03-31",
         "ts_ms": 1774915200000,
-        "wallet_balance": 650.26,
+        "wallet_balance": 650.28,
         "available_cash": 9.75,
-        "credits_out": 640.51,
+        "credits_out": 640.53,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-01",
         "ts_ms": 1775001600000,
-        "wallet_balance": 650.39,
+        "wallet_balance": 650.43,
         "available_cash": 9.76,
-        "credits_out": 640.63,
+        "credits_out": 640.67,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-02",
         "ts_ms": 1775088000000,
-        "wallet_balance": 650.53,
+        "wallet_balance": 650.57,
         "available_cash": 9.76,
-        "credits_out": 640.77,
+        "credits_out": 640.81,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-03",
         "ts_ms": 1775174400000,
-        "wallet_balance": 650.66,
+        "wallet_balance": 650.7,
         "available_cash": 9.76,
-        "credits_out": 640.9,
+        "credits_out": 640.94,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-04",
         "ts_ms": 1775260800000,
-        "wallet_balance": 650.79,
+        "wallet_balance": 650.84,
         "available_cash": 9.76,
-        "credits_out": 641.03,
+        "credits_out": 641.08,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-05",
         "ts_ms": 1775347200000,
-        "wallet_balance": 650.93,
+        "wallet_balance": 650.98,
         "available_cash": 9.76,
-        "credits_out": 641.17,
+        "credits_out": 641.22,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-06",
         "ts_ms": 1775433600000,
-        "wallet_balance": 651.06,
+        "wallet_balance": 651.13,
         "available_cash": 9.77,
-        "credits_out": 641.29,
+        "credits_out": 641.36,
         "funding_symbol": "FUST"
       },
       {
         "date": "2026-04-07",
         "ts_ms": 1775520000000,
-        "wallet_balance": 651.19,
+        "wallet_balance": 651.27,
         "available_cash": 9.77,
-        "credits_out": 641.42,
+        "credits_out": 641.5,
         "funding_symbol": "FUST"
       }
     ]

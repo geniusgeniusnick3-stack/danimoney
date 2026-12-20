@@ -59,39 +59,54 @@ def test_translation_dictionary_covers_all_three_locales():
     # 字典分三次建立（const phrases=… 之後有兩個 Object.assign(phrases,…)）
     keys = set(re.findall(r"'([^']+)':\{\s*'zh-TW'", body))
     assert len(keys) > 120, f"unexpectedly small dictionary ({len(keys)} keys)"
-    for needed in ("Equity curve", "Market benchmark", "FEE-ADJUSTED", "NO OPEN INCIDENTS"):
+    for needed in ("Daily interest — USD", "Daily interest — USDT", "Market benchmark", "NO OPEN INCIDENTS"):
         assert needed in keys, f"missing translation for {needed!r}"
 
 
 # ---------------------------------------------------------------------------
-# Equity curve
+# Daily interest charts
 # ---------------------------------------------------------------------------
 
 
-def test_equity_panel_and_renderer_exist():
-    assert 'id="equityChart"' in HTML
-    assert "function renderEquity(" in script_body()
-    assert "#equityRangeLabel" in HTML
-    for label in ("30D", "90D", "ALL"):
-        assert f'data-eqdays="' in HTML and label in HTML
+def test_daily_interest_panels_are_separate_bar_charts():
+    """USD 與 USDT 各自一個每日利息柱狀圖，不共用同一個圖表。"""
+    assert 'id="usdInterestChart"' in HTML and 'id="ustInterestChart"' in HTML
+    assert "Daily interest — USD" in HTML and "Daily interest — USDT" in HTML
+    body = script_body()
+    assert "function renderInterest(" in body
+    assert "function renderInterestPanel(" in body
+    # 柱狀圖是 <rect>，不是折線
+    assert "bars+='<rect" in body
+    # 舊的雙線權益圖不該留著（死碼會讓人以為還有第二套圖）
+    assert "renderEquity" not in body
+    assert 'id="equityChart"' not in HTML
 
 
-def test_snapshot_series_accrues_simple_interest():
-    """權益曲線是「本金＋每日固定利息」，不是複利，也不是歸零鋸齒。
+def test_interest_bars_are_derived_from_snapshot_diffs():
+    body = script_body()
+    assert "function interestFromSeries(" in body
+    assert "series[i-1].wallet_balance" in body and "series[i].wallet_balance" in body
 
-    每日增量必須幾乎相同（四捨五入允許 1 分錢的抖動），且永不為負。
+
+def test_snapshot_series_accrues_daily_interest():
+    """錢包 = 本金＋累積利息：每日利息為正、有小幅波動、不可歸零或倒退。
+
+    每日利息是柱狀圖的來源，所以既要「穩步」（永不出現負值或回撤），
+    也要「有內容」（每天不完全一樣），否則柱子會是一片等高的假圖。
     """
     for symbol, principal in (("USD", 1000.0), ("USDT", 620.0)):
         series = DATA["snapshots"][symbol]
         balances = [row["wallet_balance"] for row in series]
 
         assert balances[0] == round(principal, 2)
-        assert balances[-1] > balances[0], f"{symbol} equity curve does not grow"
-        assert min(balances) >= principal, f"{symbol} equity resets below principal"
+        assert balances[-1] > balances[0], f"{symbol} never accrues interest"
+        assert min(balances) >= principal, f"{symbol} equity dips below principal"
 
-        deltas = {round(b - a, 2) for a, b in zip(balances, balances[1:])}
-        assert min(deltas) > 0, f"{symbol} has a non-positive daily delta"
-        assert len(deltas) <= 2, f"{symbol} daily accrual is not steady: {sorted(deltas)}"
+        deltas = [round(b - a, 2) for a, b in zip(balances, balances[1:])]
+        assert min(deltas) > 0, f"{symbol} has a non-positive daily interest"
+        avg = sum(deltas) / len(deltas)
+        assert all(0.6 * avg <= d <= 1.5 * avg for d in deltas), f"{symbol} daily interest swings too far"
+        assert len(set(deltas)) >= 3, f"{symbol} daily interest is flat — the bars would be meaningless"
 
 
 def test_both_series_cover_the_same_dates():

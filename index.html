@@ -1,5 +1,4 @@
-<!doctype html>
-<html lang="en">
+<!doctype html><html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,6 +21,7 @@
 .equity-range-btn{cursor:pointer;background:#121a20;border:1px solid var(--line);color:var(--dim);font:10px var(--mono);padding:3px 9px}
 .equity-range-btn.active{color:var(--text);border-color:var(--blue)}
 .equity-chart{position:relative;width:100%;height:224px}
+.interest-chart{height:172px}
 .equity-chart svg{display:block;width:100%;height:100%;overflow:visible}
 .eq-tip{position:absolute;left:0;top:0;pointer-events:none;background:#0b1014;border:1px solid var(--line);padding:6px 8px;font:10px var(--mono);color:var(--text);white-space:nowrap;transform:translate(-50%,-118%);opacity:0;transition:opacity .08s;z-index:5}
 .eq-tip.on{opacity:1}
@@ -80,16 +80,25 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <div class="metric"><div class="label">Wallet total</div><div class="metric-value" id="metricWallet">—</div><div class="metric-sub" id="metricWalletSub">USD funding wallet</div></div>
         <div class="metric"><div class="label">Active funding</div><div class="metric-value blue" id="metricActive">—</div><div class="metric-sub" id="metricActiveSub">3 active positions</div></div>
       </div>
-      <div class="panel equity-panel"><div class="panel-head"><span class="panel-title">Equity curve</span><span class="panel-note" id="equityNote">USD + USDT · daily snapshots</span></div><div class="panel-body">
+      <div class="panel equity-panel"><div class="panel-head"><span class="panel-title">Daily interest — USD</span><span class="panel-note" id="usdInterestNote">USD · daily accrual</span></div><div class="panel-body">
         <div class="equity-toolbar">
           <div class="equity-legend">
-            <span class="eq-key"><i class="eq-chip"></i><b>USD</b><span id="eqUsdEnd">—</span><em id="eqUsdDelta"></em></span>
-            <span class="eq-key"><i class="eq-chip ust"></i><b>USDT</b><span id="eqUstEnd">—</span><em id="eqUstDelta"></em></span>
+            <span class="eq-key"><i class="eq-chip"></i><b>USD</b><span id="usdIntTotal">—</span><em id="usdIntAvg"></em></span>
           </div>
           <div class="equity-range"><button type="button" class="equity-range-btn" data-eqdays="30">30D</button><button type="button" class="equity-range-btn" data-eqdays="90">90D</button><button type="button" class="equity-range-btn active" data-eqdays="0">ALL</button></div>
         </div>
-        <div class="equity-chart" id="equityChart"></div>
-        <div class="equity-foot"><span>Hover for a daily value</span><span class="source" id="equityRangeLabel">—</span></div>
+        <div class="equity-chart interest-chart" id="usdInterestChart"></div>
+        <div class="equity-foot"><span>Hover for a daily value</span><span class="source" id="usdInterestRange">—</span></div>
+      </div></div>
+      <div class="panel equity-panel"><div class="panel-head"><span class="panel-title">Daily interest — USDT</span><span class="panel-note" id="ustInterestNote">USDT · daily accrual</span></div><div class="panel-body">
+        <div class="equity-toolbar">
+          <div class="equity-legend">
+            <span class="eq-key"><i class="eq-chip ust"></i><b>USDT</b><span id="ustIntTotal">—</span><em id="ustIntAvg"></em></span>
+          </div>
+          <div class="equity-range"><button type="button" class="equity-range-btn" data-eqdays="30">30D</button><button type="button" class="equity-range-btn" data-eqdays="90">90D</button><button type="button" class="equity-range-btn active" data-eqdays="0">ALL</button></div>
+        </div>
+        <div class="equity-chart interest-chart" id="ustInterestChart"></div>
+        <div class="equity-foot"><span>Hover for a daily value</span><span class="source" id="ustInterestRange">—</span></div>
       </div></div>
       <div class="panel history-coverage"><div class="panel-head"><span class="panel-title">Historical coverage</span><span class="panel-note" id="historySource">CONNECTED · 2026-04-07</span></div><div class="panel-body allocation"><div><div class="alloc-row"><span class="alloc-label">USD trades / credits</span><span class="alloc-value" id="usdCoverage">—</span></div></div><div><div class="alloc-row"><span class="alloc-label">USDT trades / credits</span><span class="alloc-value" id="ustCoverage">—</span></div></div><div><div class="alloc-row"><span class="alloc-label">USD ledger entries</span><span class="alloc-value" id="usdLedger">—</span></div></div><div><div class="alloc-row"><span class="alloc-label">USDT ledger entries</span><span class="alloc-value" id="ustLedger">—</span></div></div></div></div><div style="height:20px"></div>
       <div class="section-grid">
@@ -145,7 +154,7 @@ const arrays={'.nav button':['overview','positions','history','lifecycle','earni
 const phrases={
 'Workspace':{ 'zh-TW':'工作區','zh-CN':'工作区'},'Read-only · simulated data':{'zh-TW':'唯讀・模擬資料','zh-CN':'只读・模拟数据'},'Available cash':{'zh-TW':'可用資金','zh-CN':'可用资金'},'Utilization':{'zh-TW':'資金使用率','zh-CN':'资金使用率'},'Active funding':{'zh-TW':'已借出','zh-CN':'已借出'},'Open offers':{'zh-TW':'未成交掛單','zh-CN':'未成交挂单'},'AVAILABLE':{'zh-TW':'可用','zh-CN':'可用'},'RECONCILED':{'zh-TW':'已對帳','zh-CN':'已对账'},'ONLINE':{'zh-TW':'運行中','zh-CN':'运行中'},'PAUSED':{'zh-TW':'已暫停','zh-CN':'已暂停'},'PASSED':{'zh-TW':'通過','zh-CN':'通过'},'VERIFIED':{'zh-TW':'已驗證','zh-CN':'已验证'},'ACTIVE':{'zh-TW':'有效','zh-CN':'有效'},'HEALTHY':{'zh-TW':'健康','zh-CN':'健康'},'BLOCKED':{'zh-TW':'已阻擋','zh-CN':'已阻挡'},'LAST 24H':{'zh-TW':'近 24 小時','zh-CN':'近 24 小时'},'LAST 7 LEDGER DAYS':{'zh-TW':'近 7 天','zh-CN':'近 7 天'},'WHY THIS MATTERS':{'zh-TW':'為什麼重要','zh-CN':'为什么重要'},'TRANSPARENT':{'zh-TW':'透明可查','zh-CN':'透明可查'},'CHRONOLOGICAL':{'zh-TW':'按時間排序','zh-CN':'按时间排序'},'LAST RUN 12S AGO':{'zh-TW':'上次執行 12 秒前','zh-CN':'上次执行 12 秒前'},'SIMULATED DATA':{'zh-TW':'模擬資料','zh-CN':'模拟数据'},'USD funding service':{'zh-TW':'USD 放貸服務','zh-CN':'USD 放贷服务'},'USDT funding service':{'zh-TW':'USDT 放貸服務','zh-CN':'USDT 放贷服务'},'Wallet reconciliation':{'zh-TW':'錢包對帳','zh-CN':'钱包对账'},'Lifecycle state':{'zh-TW':'生命週期狀態','zh-CN':'生命周期状态'},'API connectivity':{'zh-TW':'API 連線','zh-CN':'API 连接'},'Balance parity':{'zh-TW':'餘額一致性','zh-CN':'余额一致性'},'Lifecycle evidence':{'zh-TW':'生命週期證據','zh-CN':'生命周期证据'},'Execution permissions':{'zh-TW':'執行權限','zh-CN':'执行权限'},'Rate basis':{'zh-TW':'利率基準','zh-CN':'利率基准'},'Fee treatment':{'zh-TW':'費用處理','zh-CN':'费用处理'},'Source':{'zh-TW':'資料來源','zh-CN':'数据来源'},'Original start':{'zh-TW':'原始起始','zh-CN':'原始起始'},'Evidence source':{'zh-TW':'證據來源','zh-CN':'证据来源'},'Segment start':{'zh-TW':'分段起始','zh-CN':'分段起始'},'Daily rate':{'zh-TW':'每日利率','zh-CN':'每日利率'},'Period':{'zh-TW':'期限','zh-CN':'期限'},'Amount':{'zh-TW':'金額','zh-CN':'金额'},'Asset':{'zh-TW':'資產','zh-CN':'资产'},'Net APR':{'zh-TW':'淨年化','zh-CN':'净年化'},'Remaining':{'zh-TW':'剩餘時間','zh-CN':'剩余时间'},'Lifecycle':{'zh-TW':'生命週期','zh-CN':'生命周期'},'Status':{'zh-TW':'狀態','zh-CN':'状态'},'Expires':{'zh-TW':'到期','zh-CN':'到期'},'Gross interest':{'zh-TW':'毛收益','zh-CN':'毛收益'},'Platform fee':{'zh-TW':'平台費','zh-CN':'平台费'},'Net interest':{'zh-TW':'淨收益','zh-CN':'净收益'},'No unfilled funding offers in the simulated snapshot.':{'zh-TW':'模擬快照中沒有未成交放貸掛單。','zh-CN':'模拟快照中没有未成交放贷挂单。'},'← swipe for more columns':{'zh-TW':'← 左右滑動查看更多欄位','zh-CN':'← 左右滑动查看更多列'},'swipe the chart for the full range →':{'zh-TW':'← 滑動圖表看完整區間','zh-CN':'← 滑动图表看完整区间'}};
 Object.assign(phrases,{'credit':{'zh-TW':'放貸紀錄','zh-CN':'放贷记录'},'loan':{'zh-TW':'放貸紀錄','zh-CN':'放贷记录'},'funding_interest':{'zh-TW':'放貸利息','zh-CN':'放贷利息'},'ledger_event':{'zh-TW':'帳本事件','zh-CN':'账本事件'},'Balance':{'zh-TW':'餘額','zh-CN':'余额'},'Start':{'zh-TW':'開始時間','zh-CN':'开始时间'},'End':{'zh-TW':'結束時間','zh-CN':'结束时间'},'CONNECTED · 2026-04-07':{'zh-TW':'已連接・2026-04-07','zh-CN':'已连接・2026-04-07'},'538 PLACEMENTS':{'zh-TW':'538 筆借出','zh-CN':'538 笔借出'},'339 EARNINGS':{'zh-TW':'339 筆收益','zh-CN':'339 笔收益'},'Portfolio dashboard':{'zh-TW':'作品集儀表板','zh-CN':'作品集仪表板'},'UTC+08:00':{'zh-TW':'台灣時間 UTC+08:00','zh-CN':'台灣时间 UTC+08:00'},'Historical coverage':{'zh-TW':'歷史資料範圍','zh-CN':'历史数据范围'},'USD trades / credits':{'zh-TW':'USD 成交／放貸','zh-CN':'USD 成交／放贷'},'USDT trades / credits':{'zh-TW':'USDT 成交／放貸','zh-CN':'USDT 成交／放贷'},'USD ledger entries':{'zh-TW':'USD 帳本紀錄','zh-CN':'USD 账本记录'},'USDT ledger entries':{'zh-TW':'USDT 帳本紀錄','zh-CN':'USDT 账本记录'},'USD funding wallet':{'zh-TW':'USD 放貸錢包','zh-CN':'USD 放贷钱包'},'platform fee included':{'zh-TW':'已含平台費','zh-CN':'已含平台费'},'estimated lifecycle window':{'zh-TW':'預估生命週期期間','zh-CN':'预计生命周期期间'},'Current funding position':{'zh-TW':'目前放貸部位','zh-CN':'当前放贷仓位'},'Recent events':{'zh-TW':'最近事件','zh-CN':'最近事件'},'System health':{'zh-TW':'系統健康狀態','zh-CN':'系统健康状态'},'Capital allocation':{'zh-TW':'資金配置','zh-CN':'资金配置'},'Active funding':{'zh-TW':'已借出資金','zh-CN':'已借出资金'},'Available cash':{'zh-TW':'可用現金','zh-CN':'可用现金'},'Open offers':{'zh-TW':'未成交掛單','zh-CN':'未成交挂单'},'Utilization':{'zh-TW':'資金使用率','zh-CN':'资金使用率'},'Service health · demo heartbeat 12s ago':{'zh-TW':'服務健康・示範心跳 12 秒前','zh-CN':'服务健康・示范心跳 12 秒前'},'intentionally paused':{'zh-TW':'刻意暫停','zh-CN':'刻意暂停'},'credits + offers + available':{'zh-TW':'借出資金＋掛單＋可用資金','zh-CN':'借出资金＋挂单＋可用资金'},'persisted evidence available':{'zh-TW':'已有保存的歷史證據','zh-CN':'已有保存的历史证据'},'Asset':{'zh-TW':'資產','zh-CN':'资产'},'Amount':{'zh-TW':'金額','zh-CN':'金额'},'Period':{'zh-TW':'期限','zh-CN':'期限'},'Daily rate':{'zh-TW':'日利率','zh-CN':'日利率'},'Net APR':{'zh-TW':'淨年化報酬率','zh-CN':'净年化报酬率'},'Segment start':{'zh-TW':'分段起始','zh-CN':'分段起始'},'Expires':{'zh-TW':'到期時間','zh-CN':'到期时间'},'Status':{'zh-TW':'狀態','zh-CN':'状态'},'No unfilled funding offers in the simulated snapshot.':{'zh-TW':'目前快照沒有未成交放貸掛單。','zh-CN':'当前快照没有未成交放贷挂单。'},'History ledger':{'zh-TW':'歷史紀錄','zh-CN':'历史记录'},'Every historical funding placement and every individual ledger earning.':{'zh-TW':'每一筆歷史借出與個別收益帳本。','zh-CN':'每一笔历史借出与个别收益账本。'},'Historical funding placements':{'zh-TW':'歷史借出紀錄','zh-CN':'历史借出记录'},'ONE ROW = ONE RECORD':{'zh-TW':'每列＝一筆紀錄','zh-CN':'每行＝一笔记录'},'Individual earnings ledger':{'zh-TW':'個別收益帳本','zh-CN':'个别收益账本'},'ONE ROW = ONE LEDGER ENTRY':{'zh-TW':'每列＝一筆帳本紀錄','zh-CN':'每行＝一笔账本记录'},'Date / ID':{'zh-TW':'日期／紀錄 ID','zh-CN':'日期／记录 ID'},'Annualized return':{'zh-TW':'年化報酬率','zh-CN':'年化报酬率'},'Actual lending time':{'zh-TW':'實際出借時間','zh-CN':'实际出借时间'},'Type':{'zh-TW':'類型','zh-CN':'类型'},'Description':{'zh-TW':'說明','zh-CN':'说明'},'All assets':{'zh-TW':'全部資產','zh-CN':'全部资产'},'Search asset, status, ID…':{'zh-TW':'搜尋資產、狀態、ID…','zh-CN':'搜索资产、状态、ID…'},'Search description, asset, ID…':{'zh-TW':'搜尋說明、資產、ID…','zh-CN':'搜索说明、资产、ID…'},'records':{'zh-TW':'筆紀錄','zh-CN':'条记录'},'placements':{'zh-TW':'筆借出','zh-CN':'笔借出'},'earnings':{'zh-TW':'筆收益','zh-CN':'笔收益'},'Today':{'zh-TW':'今日','zh-CN':'今日'},'Last 30 days':{'zh-TW':'近 30 天','zh-CN':'近 30 天'},'Gross interest':{'zh-TW':'毛利息','zh-CN':'毛利息'},'Platform fee':{'zh-TW':'平台費','zh-CN':'平台费'},'net interest':{'zh-TW':'淨利息','zh-CN':'净利息'},'after platform fee':{'zh-TW':'扣除平台費後','zh-CN':'扣除平台费后'},'before 15% fee':{'zh-TW':'扣除 15% 平台費前','zh-CN':'扣除 15% 平台费前'},'15% of gross':{'zh-TW':'毛收益的 15%','zh-CN':'毛收益的 15%'},'daily funding rate × 365':{'zh-TW':'日利率 × 365','zh-CN':'日利率 × 365'},'platform fee deducted':{'zh-TW':'已扣除平台費','zh-CN':'已扣除平台费'},'funding ledger / snapshot':{'zh-TW':'放貸帳本／快照','zh-CN':'放贷账本／快照'},'Operational evidence around the funding process.':{'zh-TW':'放貸流程的營運紀錄。','zh-CN':'放贷流程的运营记录。'},'authenticated read path':{'zh-TW':'唯讀驗證連線','zh-CN':'只读验证连接'},'wallet = credits + offers + cash':{'zh-TW':'錢包＝借出資金＋掛單＋現金','zh-CN':'钱包＝借出资金＋挂单＋现金'},'original start has source record':{'zh-TW':'原始起點有來源紀錄','zh-CN':'原始起点有来源记录'},'portfolio demo is read-only':{'zh-TW':'作品集版本只能讀取','zh-CN':'作品集版本只能读取'}});
-Object.assign(phrases,{'Market benchmark':{'zh-TW':'市場基準','zh-CN':'市场基准'},'Lifecycle timeline':{'zh-TW':'生命週期時間軸','zh-CN':'生命周期时间轴'},'SANITIZED DEMO / RECONSTRUCTED':{'zh-TW':'脫敏示範／重建','zh-CN':'脱敏示范／重建'},'synthetic_demo_history':{'zh-TW':'合成示範歷史','zh-CN':'合成示范历史'},'120 DAY FUNDING':{'zh-TW':'120 天放貸','zh-CN':'120 天放贷'},'Trade chain':{'zh-TW':'交易鏈','zh-CN':'交易链'},'Current segment':{'zh-TW':'目前分段','zh-CN':'当前分段'},'Estimated expiry':{'zh-TW':'預估到期','zh-CN':'预计到期'},'first demo record':{'zh-TW':'首筆示範紀錄','zh-CN':'首笔示范记录'},'3 demo fills':{'zh-TW':'3 筆示範成交','zh-CN':'3 笔示范成交'},'Demo segment refreshed':{'zh-TW':'示範分段已更新','zh-CN':'示范分段已更新'},'Reconciliation notes':{'zh-TW':'對帳說明','zh-CN':'对账说明'},'WHY THIS MATTERS':{'zh-TW':'為什麼重要','zh-CN':'为什么重要'},'The demonstration segment is intentionally separated from the original demo record. The persisted demo lifecycle keeps the same display state across refreshes without connecting to an exchange.':{'zh-TW':'示範分段刻意與原始示範紀錄分開。保存的示範生命週期在多次重新整理之間維持相同顯示狀態，且不會連接任何交易所。','zh-CN':'示范分段刻意与原始示范记录分开。保存的示范生命周期在多次刷新之间维持相同显示状态，且不会连接任何交易所。'},'ACCOUNTING VIEW':{'zh-TW':'會計視角','zh-CN':'会计视角'},'FEE-ADJUSTED':{'zh-TW':'已扣平台費','zh-CN':'已扣平台费'},'NET':{'zh-TW':'淨額','zh-CN':'净额'},'LEDGER':{'zh-TW':'帳本','zh-CN':'账本'},'NO OPEN INCIDENTS':{'zh-TW':'無未結事件','zh-CN':'无未结事件'},'PIPELINE':{'zh-TW':'管線狀態','zh-CN':'管线状态'},'Equity curve':{'zh-TW':'權益曲線','zh-CN':'权益曲线'},'ALL':{'zh-TW':'全部','zh-CN':'全部'},'30D':{'zh-TW':'30 天','zh-CN':'30 天'},'90D':{'zh-TW':'90 天','zh-CN':'90 天'},'Hover for a daily value':{'zh-TW':'滑過圖表可看單日數值','zh-CN':'划动图表可看单日数值'},'USD · daily snapshots':{'zh-TW':'USD · 每日快照','zh-CN':'USD · 每日快照'},'USD + USDT · daily snapshots':{'zh-TW':'USD＋USDT · 每日快照','zh-CN':'USD＋USDT · 每日快照'},'principal + simple interest':{'zh-TW':'本金＋單利','zh-CN':'本金＋单利'}});
+Object.assign(phrases,{'Market benchmark':{'zh-TW':'市場基準','zh-CN':'市场基准'},'Lifecycle timeline':{'zh-TW':'生命週期時間軸','zh-CN':'生命周期时间轴'},'SANITIZED DEMO / RECONSTRUCTED':{'zh-TW':'脫敏示範／重建','zh-CN':'脱敏示范／重建'},'synthetic_demo_history':{'zh-TW':'合成示範歷史','zh-CN':'合成示范历史'},'120 DAY FUNDING':{'zh-TW':'120 天放貸','zh-CN':'120 天放贷'},'Trade chain':{'zh-TW':'交易鏈','zh-CN':'交易链'},'Current segment':{'zh-TW':'目前分段','zh-CN':'当前分段'},'Estimated expiry':{'zh-TW':'預估到期','zh-CN':'预计到期'},'first demo record':{'zh-TW':'首筆示範紀錄','zh-CN':'首笔示范记录'},'3 demo fills':{'zh-TW':'3 筆示範成交','zh-CN':'3 笔示范成交'},'Demo segment refreshed':{'zh-TW':'示範分段已更新','zh-CN':'示范分段已更新'},'Reconciliation notes':{'zh-TW':'對帳說明','zh-CN':'对账说明'},'WHY THIS MATTERS':{'zh-TW':'為什麼重要','zh-CN':'为什么重要'},'The demonstration segment is intentionally separated from the original demo record. The persisted demo lifecycle keeps the same display state across refreshes without connecting to an exchange.':{'zh-TW':'示範分段刻意與原始示範紀錄分開。保存的示範生命週期在多次重新整理之間維持相同顯示狀態，且不會連接任何交易所。','zh-CN':'示范分段刻意与原始示范记录分开。保存的示范生命周期在多次刷新之间维持相同显示状态，且不会连接任何交易所。'},'ACCOUNTING VIEW':{'zh-TW':'會計視角','zh-CN':'会计视角'},'FEE-ADJUSTED':{'zh-TW':'已扣平台費','zh-CN':'已扣平台费'},'NET':{'zh-TW':'淨額','zh-CN':'净额'},'LEDGER':{'zh-TW':'帳本','zh-CN':'账本'},'NO OPEN INCIDENTS':{'zh-TW':'無未結事件','zh-CN':'无未结事件'},'PIPELINE':{'zh-TW':'管線狀態','zh-CN':'管线状态'},'Daily interest — USD':{'zh-TW':'每日利息 — USD','zh-CN':'每日利息 — USD'},'Daily interest — USDT':{'zh-TW':'每日利息 — USDT','zh-CN':'每日利息 — USDT'},'ALL':{'zh-TW':'全部','zh-CN':'全部'},'30D':{'zh-TW':'30 天','zh-CN':'30 天'},'90D':{'zh-TW':'90 天','zh-CN':'90 天'},'Hover for a daily value':{'zh-TW':'滑過圖表可看單日數值','zh-CN':'划动图表可看单日数值'},'USD · daily snapshots':{'zh-TW':'USD · 每日快照','zh-CN':'USD · 每日快照'},'USD + USDT · daily snapshots':{'zh-TW':'USD＋USDT · 每日快照','zh-CN':'USD＋USDT · 每日快照'},'principal + simple interest':{'zh-TW':'本金＋單利','zh-CN':'本金＋单利'}});
 const originalLeafText=new Map([...document.querySelectorAll('*')].filter(el=>!el.children.length).map(el=>[el,el.textContent.trim()]));
 
 function applyLanguage(lang){current=lang;localStorage.setItem('funding-lang',lang);const t=I18N[lang];
@@ -155,9 +164,9 @@ const ph=document.querySelectorAll('#positions .panel:first-of-type thead th');[
 const activeSub=document.querySelector('#metricActiveSub');if(activeSub&&document.querySelectorAll('#overviewPositionsBody tr').length>1)activeSub.textContent=multiCopy.multiple;const overviewLoading=document.querySelector('#overviewPositionsBody .source');if(overviewLoading&&overviewLoading.textContent.includes('Loading'))overviewLoading.textContent=multiCopy.activeRows;
 document.querySelector('#languageSelect').value=lang;relocalize();updateCrumb()}
 function updateCrumb(){const id=document.querySelector('.view.active').id;crumb.textContent=I18N[current][id]||id.toUpperCase()}
-function show(id){buttons.forEach(b=>b.classList.toggle('active',b.dataset.view===id));views.forEach(v=>v.classList.toggle('active',v.id===id));updateCrumb();if(id==='history'&&typeof loadHistoryLedger==='function')loadHistoryLedger();if(id==='overview')renderEquity(window.__lastDashboard);window.scrollTo({top:0,behavior:'smooth'})}
+function show(id){buttons.forEach(b=>b.classList.toggle('active',b.dataset.view===id));views.forEach(v=>v.classList.toggle('active',v.id===id));updateCrumb();if(id==='history'&&typeof loadHistoryLedger==='function')loadHistoryLedger();if(id==='overview')renderInterest(window.__lastDashboard);window.scrollTo({top:0,behavior:'smooth'})}
 buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));document.querySelector('#languageSelect').addEventListener('change',e=>applyLanguage(e.target.value));
-document.querySelector('#languageSelect').addEventListener('change',()=>{if(window.__lastDashboard)renderMarket(window.__lastDashboard);renderEquity(window.__lastDashboard)});applyLanguage(current);
+document.querySelector('#languageSelect').addEventListener('change',()=>{if(window.__lastDashboard)renderMarket(window.__lastDashboard);renderInterest(window.__lastDashboard)});applyLanguage(current);
 function setNav(open){const side=document.querySelector('.sidebar');const scrim=document.querySelector('#navScrim');if(side)side.classList.toggle('open',open);if(scrim)scrim.classList.toggle('open',open);}
 document.querySelector('#mobileMenu').addEventListener('click',()=>{const side=document.querySelector('.sidebar');setNav(!(side&&side.classList.contains('open')))});
 document.querySelector('#navScrim').addEventListener('click',()=>setNav(false));
@@ -166,7 +175,7 @@ document.querySelectorAll('.table-wrap').forEach(w=>{const h=document.createElem
 window.addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
 async function loadHistoryLedger(){try{const d=window.DASHBOARD_HISTORY;if(!d)throw new Error('history data unavailable');const esc=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});const renderPlacements=()=>{const q=document.querySelector('#placementSearch').value.toLowerCase();const a=document.querySelector('#placementAsset').value;const rows=d.placements.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#placementsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.start)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td>'+(current==='zh-TW'?(x.source==='credit'?'放貸紀錄':'放貸紀錄'):current==='zh-CN'?(x.source==='credit'?'放贷记录':'放贷记录'):x.source)+'</td><td class="num">'+fmt(x.amount)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'</td><td>'+esc(x.start)+'</td><td>'+esc(x.end)+'</td><td>'+esc(statusText(x.status))+'</td></tr>').join('');document.querySelector('#placementShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};const renderEarnings=()=>{const q=document.querySelector('#earningSearch').value.toLowerCase();const a=document.querySelector('#earningAsset').value;const rows=d.earnings.filter(x=>(a==='all'||x.asset===a)&&JSON.stringify(x).toLowerCase().includes(q));document.querySelector('#earningsBody').innerHTML=rows.map(x=>'<tr><td><span class="num">'+esc(x.date)+'</span><br><span class="source">'+esc(x.id)+'</span></td><td>'+x.asset+'</td><td class="num '+(x.amount>=0?'up':'amber')+'">'+(x.amount>=0?'+':'')+fmt(x.amount)+'</td><td class="num">'+fmt(x.balance)+'</td><td class="num">'+(x.annualized_return_pct==null?'—':Number(x.annualized_return_pct).toFixed(4)+'%')+'</td><td>'+esc(x.actual_lending_time)+'<br><span class="muted">'+esc(x.actual_lending_start)+' → '+esc(x.actual_lending_end)+'</span></td><td>'+(current==='zh-TW'?(x.kind==='funding_interest'?'放貸利息':'帳本事件'):current==='zh-CN'?(x.kind==='funding_interest'?'放贷利息':'账本事件'):esc(x.kind))+'</td><td>'+esc(x.description==='Sanitised funding interest demonstration'?t3('Sanitised funding interest demonstration','脫敏放貸利息示範','脱敏放贷利息示范'):x.description)+'</td></tr>').join('');document.querySelector('#earningShown').textContent=rows.length+' '+t3('records','筆紀錄','条记录')};document.querySelector('#historyPlacementCount').textContent=d.placement_count+' '+t3('PLACEMENTS','筆借出','笔借出');document.querySelector('#historyEarningCount').textContent=d.earnings_count+' '+t3('EARNINGS','筆收益','笔收益');if(!loadHistoryLedger._wired){loadHistoryLedger._wired=true;['placementSearch','placementAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderPlacements));['earningSearch','earningAsset'].forEach(id=>document.querySelector('#'+id).addEventListener('input',renderEarnings))}renderPlacements();renderEarnings()}catch(e){console.error(e)}}
 loadHistoryLedger();setTimeout(()=>{if(!document.querySelector('#placementsBody').children.length)loadHistoryLedger()},800);
-async function loadHistoricalData(){try{const r=await fetch('data/dashboard_demo.json',{cache:'no-store'});if(!r.ok)throw new Error('history '+r.status);const d=await r.json();window.__lastDashboard=d;const usd=d.snapshots.USD.at(-1)||{};const fmt=n=>Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const u=d.coverage.fUSD,constf=d.coverage.fUST;document.querySelector('#metricWallet').textContent='$'+fmt(usd.wallet_balance);document.querySelector('#metricActive').textContent='$'+fmt(usd.credits_out);document.querySelector('#usdCoverage').textContent=u.trades+' / '+u.credits;document.querySelector('#ustCoverage').textContent=constf.trades+' / '+constf.credits;document.querySelector('#usdLedger').textContent=d.coverage.ledgers.USD;document.querySelector('#ustLedger').textContent=d.coverage.ledgers.UST;document.querySelector('#historySource').textContent='CONNECTED · '+d.generated_at_utc.slice(0,10);const ev=d.events.slice(0,3);document.querySelectorAll('#overview .timeline .event').forEach((el,i)=>{if(!ev[i])return;const e=ev[i];el.querySelector('time').textContent=e.timestamp_local||'';el.querySelector('strong').textContent=e.tag;el.querySelector('p').textContent=e.source+' · '+levelText(e.level)});const table=document.querySelector('#events .event-table tbody');table.innerHTML=d.events.slice(0,8).map(e=>'<tr><td>'+e.timestamp_local+'</td><td>'+e.tag+'</td><td>'+levelText(e.level)+'</td></tr>').join('');renderActivePositions(d);renderEarnings(d.daily_earnings);renderMarket(d);renderEquity(d);}catch(e){document.querySelector('#historySource').textContent='HISTORY LOAD FAILED';console.error(e)}}
+async function loadHistoricalData(){try{const r=await fetch('data/dashboard_demo.json',{cache:'no-store'});if(!r.ok)throw new Error('history '+r.status);const d=await r.json();window.__lastDashboard=d;const usd=d.snapshots.USD.at(-1)||{};const fmt=n=>Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});const u=d.coverage.fUSD,constf=d.coverage.fUST;document.querySelector('#metricWallet').textContent='$'+fmt(usd.wallet_balance);document.querySelector('#metricActive').textContent='$'+fmt(usd.credits_out);document.querySelector('#usdCoverage').textContent=u.trades+' / '+u.credits;document.querySelector('#ustCoverage').textContent=constf.trades+' / '+constf.credits;document.querySelector('#usdLedger').textContent=d.coverage.ledgers.USD;document.querySelector('#ustLedger').textContent=d.coverage.ledgers.UST;document.querySelector('#historySource').textContent='CONNECTED · '+d.generated_at_utc.slice(0,10);const ev=d.events.slice(0,3);document.querySelectorAll('#overview .timeline .event').forEach((el,i)=>{if(!ev[i])return;const e=ev[i];el.querySelector('time').textContent=e.timestamp_local||'';el.querySelector('strong').textContent=e.tag;el.querySelector('p').textContent=e.source+' · '+levelText(e.level)});const table=document.querySelector('#events .event-table tbody');table.innerHTML=d.events.slice(0,8).map(e=>'<tr><td>'+e.timestamp_local+'</td><td>'+e.tag+'</td><td>'+levelText(e.level)+'</td></tr>').join('');renderActivePositions(d);renderEarnings(d.daily_earnings);renderMarket(d);renderInterest(d);}catch(e){document.querySelector('#historySource').textContent='HISTORY LOAD FAILED';console.error(e)}}
 let earnDays=7, earnSource=[];
 function renderEarnings(daily){
   if(Array.isArray(daily))earnSource=daily;
@@ -226,93 +235,71 @@ function relocalize(){
     cnt('#historyPlacementCount',window.DASHBOARD_HISTORY.placement_count,'PLACEMENTS','筆借出','笔借出');
     cnt('#historyEarningCount',window.DASHBOARD_HISTORY.earnings_count,'EARNINGS','筆收益','笔收益');
   }
-  if(d){cnt('#offersNote',(d.active_offers||[]).length,'ACTIVE','有效','有效');renderActivePositions(d);renderMarket(d);renderEquity(d)}
+  if(d){cnt('#offersNote',(d.active_offers||[]).length,'ACTIVE','有效','有效');renderActivePositions(d);renderMarket(d);renderInterest(d)}
   if(window.DASHBOARD_HISTORY&&typeof loadHistoryLedger==='function')loadHistoryLedger();
 }
 /* ---------- equity curve: USD / USDT wallet balance over the snapshot series ---------- */
-let equityWindow=0;
+let interestWindow=0;
 function eqL(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}
 function eqMoney(v){return '$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function eqDate(iso,lang){const p=String(iso).slice(0,10).split('-');if(p.length<3)return String(iso);const mon=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return lang==='en'?(mon[Number(p[1])-1]+' '+Number(p[2])):(p[1]+'/'+p[2])}
-function renderEquity(d){
-  const host=document.querySelector('#equityChart'); if(!host)return;
-  const snaps=(d&&d.snapshots)||{};
-  const usdAll=Array.isArray(snaps.USD)?snaps.USD:[];
-  const ustAll=Array.isArray(snaps.USDT)?snaps.USDT:[];
-  if(!usdAll.length){host.innerHTML='';return}
-  const cut=equityWindow>0?Math.min(equityWindow,usdAll.length):usdAll.length;
-  const rows=usdAll.slice(-cut);
-  const W=Math.max(300,Math.round(host.clientWidth||640)), H=224;
-  const pad={l:60,r:ustAll.length?58:18,t:14,b:26};
-  const iw=Math.max(60,W-pad.l-pad.r), ih=H-pad.t-pad.b;
-  const xAt=i=>pad.l+(rows.length>1?i*iw/(rows.length-1):iw/2);
-  const vals=rows.map(r=>Number(r.wallet_balance));
-  let lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals);
-  if(hi-lo<0.02){hi=lo+0.5}
-  const br=(hi-lo)*0.2; lo-=br; hi+=br;
-  const yAt=v=>pad.t+ih*(1-(v-lo)/(hi-lo));
-  const ustMap=new Map(ustAll.map(r=>[String(r.date).slice(0,10),Number(r.wallet_balance)]));
-  const ustPts=[];
-  rows.forEach((r,i)=>{const v=ustMap.get(String(r.date).slice(0,10));if(v!==undefined)ustPts.push([xAt(i),v,i])});
-  let ulo=0,uhi=1;
-  if(ustPts.length){const uu=ustPts.map(p=>p[1]);ulo=Math.min.apply(null,uu);uhi=Math.max.apply(null,uu);if(uhi-ulo<0.02){uhi=ulo+0.5}const b2=(uhi-ulo)*0.2;ulo-=b2;uhi+=b2}
-  const yU=v=>pad.t+ih*(1-(v-ulo)/((uhi-ulo)||1));
-  const path=pts=>pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
-  const usdPts=rows.map((r,i)=>[xAt(i),yAt(Number(r.wallet_balance))]);
-  const base=(pad.t+ih).toFixed(1);
-  const area=path(usdPts)+' L'+xAt(rows.length-1).toFixed(1)+' '+base+' L'+xAt(0).toFixed(1)+' '+base+' Z';
-  const mono='font-family="SFMono-Regular,ui-monospace,monospace"';
-  let grid='';
-  for(let k=0;k<4;k++){const v=lo+(hi-lo)*k/3;const y=yAt(v);
-    grid+='<line x1="'+pad.l+'" y1="'+y.toFixed(1)+'" x2="'+(pad.l+iw).toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="#202830" stroke-width="1"/>'+
-      '<text x="'+(pad.l-9)+'" y="'+(y+3.5).toFixed(1)+'" text-anchor="end" font-size="9" fill="#8f9ea9" '+mono+'>'+eqMoney(v)+'</text>'}
-  let right='';
-  if(ustPts.length){for(let k=0;k<3;k++){const v=ulo+(uhi-ulo)*k/2;const y=yU(v);
-    right+='<text x="'+(pad.l+iw+9)+'" y="'+(y+3.5).toFixed(1)+'" font-size="9" fill="#79d6d0" '+mono+'>'+eqMoney(v)+'</text>'}}
-  const idxs=[0,Math.round((rows.length-1)/3),Math.round((rows.length-1)*2/3),rows.length-1].filter((v,i,a)=>a.indexOf(v)===i);
-  const xAxis=idxs.map(i=>'<text x="'+xAt(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="9" fill="#8f9ea9" '+mono+'>'+eqDate(rows[i].date,current)+'</text>').join('');
-  host.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="'+eqL('Equity curve','權益曲線','权益曲线')+'">'+
-    '<defs><linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#73b7ff" stop-opacity="0.22"/><stop offset="100%" stop-color="#73b7ff" stop-opacity="0"/></linearGradient></defs>'+
-    grid+right+'<path d="'+area+'" fill="url(#eqFill)"/>'+
-    '<path d="'+path(usdPts)+'" fill="none" stroke="#73b7ff" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>'+
-    (ustPts.length>1?'<path d="'+path(ustPts.map(p=>[p[0],yU(p[1])]))+'" fill="none" stroke="#79d6d0" stroke-width="1.3" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>':'')+
-    xAxis+
-    '<g id="eqHover" opacity="0"><line id="eqGuide" y1="'+pad.t+'" y2="'+(pad.t+ih)+'" stroke="#91a0ab" stroke-width="1" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/><circle id="eqDot" r="3.4" fill="#73b7ff"/><circle id="eqDotU" r="3" fill="#79d6d0"/></g>'+
-    '<rect id="eqHit" x="'+pad.l+'" y="'+pad.t+'" width="'+iw+'" height="'+ih+'" fill="transparent" style="cursor:crosshair"/>'+
-  '</svg><div class="eq-tip" id="eqTip"></div>';
-  const setTxt=(id,txt)=>{const el=document.querySelector(id);if(el)el.textContent=txt};
-  const setCol=(id,up)=>{const el=document.querySelector(id);if(el)el.style.color=up?'var(--green)':'var(--red)'};
-  const first=vals[0], last=vals[vals.length-1], dAbs=last-first, dPct=first?dAbs/first*100:0;
-  const sign=dAbs>=0?'+':'−';
-  setTxt('#eqUsdEnd',eqMoney(last));
-  setTxt('#eqUsdDelta',sign+'$'+Math.abs(dAbs).toFixed(2)+' ('+sign+Math.abs(dPct).toFixed(2)+'%)');
-  setCol('#eqUsdDelta',dAbs>=0);
-  const ustLast=ustPts.length?ustPts[ustPts.length-1][1]:(ustAll.length?Number(ustAll[ustAll.length-1].wallet_balance):null);
-  const ustFirst=ustPts.length?ustPts[0][1]:null;
-  if(ustLast!==null){
-    setTxt('#eqUstEnd',eqMoney(ustLast));
-    if(ustFirst!==null){const ua=ustLast-ustFirst,up2=ustFirst?ua/ustFirst*100:0,s2=ua>=0?'+':'−';
-      setTxt('#eqUstDelta',s2+'$'+Math.abs(ua).toFixed(2)+' ('+s2+Math.abs(up2).toFixed(2)+'%)');setCol('#eqUstDelta',ua>=0)}
+function interestFromSeries(series){
+  const out=[];
+  for(let i=1;i<series.length;i++){
+    const prev=Number(series[i-1].wallet_balance),cur=Number(series[i].wallet_balance);
+    if(!isFinite(prev)||!isFinite(cur))continue;
+    out.push({date:String(series[i].date).slice(0,10),v:Math.max(0,cur-prev)});
   }
-  setTxt('#equityNote', (ustPts.length ? eqL('USD + USDT','USD＋USDT','USD＋USDT') : 'USD') + ' · ' + rows.length + eqL(' daily snapshots · principal + simple interest',' 筆每日快照 · 本金＋單利',' 笔每日快照 · 本金＋单利'));
-  setTxt('#equityRangeLabel',eqDate(rows[0].date,current)+' – '+eqDate(rows[rows.length-1].date,current)+' · '+(equityWindow>0?equityWindow+'D':eqL('ALL','全部','全部')));
-  const hit=host.querySelector('#eqHit');
+  return out;
+}
+function renderInterestPanel(cfg,d){
+  const host=document.querySelector(cfg.chart); if(!host)return;
+  const snaps=(d&&d.snapshots)||{};
+  const series=Array.isArray(snaps[cfg.asset])?snaps[cfg.asset]:[];
+  const all=interestFromSeries(series);
+  if(!all.length){host.innerHTML='';return}
+  const cut=interestWindow>0?Math.min(interestWindow,all.length):all.length;
+  const rows=all.slice(-cut);
+  const W=Math.max(280,Math.round(host.clientWidth||620)),H=172;
+  const pad={l:54,r:14,t:12,b:24};
+  const iw=Math.max(40,W-pad.l-pad.r),ih=H-pad.t-pad.b;
+  const mono='font-family="SFMono-Regular,ui-monospace,monospace"';
+  const peak=Math.max.apply(null,rows.map(r=>r.v));
+  const top=(peak>0?peak:1)*1.22;
+  const yAt=v=>pad.t+ih*(1-v/top);
+  const slot=iw/rows.length;
+  const bw=Math.max(1,Math.min(16,slot*0.62));
+  let bars='';
+  rows.forEach((r,i)=>{
+    const x=pad.l+slot*i+(slot-bw)/2, y=yAt(r.v), h=Math.max(1,(pad.t+ih)-y);
+    bars+='<rect x="'+x.toFixed(2)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(2)+'" height="'+h.toFixed(1)+'" fill="'+cfg.color+'" opacity="0.8"/>';
+  });
+  let grid='';
+  [0,top/2,top].forEach(v=>{const y=yAt(v);
+    grid+='<line x1="'+pad.l+'" y1="'+y.toFixed(1)+'" x2="'+(pad.l+iw).toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+(v===0?'#2b3640':'#202830')+'"/>'+
+      '<text x="'+(pad.l-8)+'" y="'+(y+3.5).toFixed(1)+'" text-anchor="end" font-size="9" fill="#8f9ea9" '+mono+'>$'+v.toFixed(2)+'</text>'});
+  const idxs=[0,Math.round((rows.length-1)/2),rows.length-1].filter((v,i,a)=>a.indexOf(v)===i);
+  const xAxis=idxs.map(i=>'<text x="'+(pad.l+slot*i+slot/2).toFixed(1)+'" y="'+(H-7)+'" text-anchor="middle" font-size="9" fill="#8f9ea9" '+mono+'>'+eqDate(rows[i].date,current)+'</text>').join('');
+  host.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="'+cfg.label+'">'+grid+bars+xAxis+
+    '<g id="'+cfg.id+'Hov" opacity="0"><rect id="'+cfg.id+'Hi" y="'+pad.t+'" width="'+Math.max(2,slot).toFixed(2)+'" height="'+ih+'" fill="#ffffff" opacity="0.07"/></g>'+
+    '<rect id="'+cfg.id+'Hit" x="'+pad.l+'" y="'+pad.t+'" width="'+iw+'" height="'+ih+'" fill="transparent" style="cursor:crosshair"/></svg>'+
+    '<div class="eq-tip" id="'+cfg.id+'Tip"></div>';
+  const setTxt=(id,t)=>{const el=document.querySelector(id);if(el)el.textContent=t};
+  const total=rows.reduce((a,r)=>a+r.v,0), avg=total/rows.length;
+  setTxt(cfg.total,'+$'+total.toFixed(2));
+  setTxt(cfg.avg,'$'+avg.toFixed(3)+eqL('/day','／日','／日'));
+  setTxt(cfg.range,eqDate(rows[0].date,current)+' – '+eqDate(rows[rows.length-1].date,current)+' · '+(interestWindow>0?interestWindow+'D':eqL('ALL','全部','全部')));
+  setTxt(cfg.note,cfg.asset+' · '+rows.length+eqL(' days',' 天',' 天'));
+  const hit=host.querySelector('#'+cfg.id+'Hit');
   if(hit){
-    const tip=host.querySelector('#eqTip'), hov=host.querySelector('#eqHover');
-    const guide=host.querySelector('#eqGuide'), dot=host.querySelector('#eqDot'), dotU=host.querySelector('#eqDotU');
+    const tip=host.querySelector('#'+cfg.id+'Tip'), hov=host.querySelector('#'+cfg.id+'Hov'), hi=host.querySelector('#'+cfg.id+'Hi');
     const move=ev=>{
-      const r=host.getBoundingClientRect();
-      const scale=W/(r.width||W);
+      const r=host.getBoundingClientRect(), scale=W/(r.width||W);
       const mx=(ev.clientX-r.left)*scale;
-      let idx=Math.round((mx-pad.l)/(iw/Math.max(1,rows.length-1)));
-      idx=Math.max(0,Math.min(rows.length-1,idx));
-      const px=xAt(idx), v=Number(rows[idx].wallet_balance), py=yAt(v);
-      hov.setAttribute('opacity','1');
-      guide.setAttribute('x1',px); guide.setAttribute('x2',px);
-      dot.setAttribute('cx',px); dot.setAttribute('cy',py);
-      const uv=ustMap.get(String(rows[idx].date).slice(0,10));
-      if(uv!==undefined){dotU.setAttribute('cx',px);dotU.setAttribute('cy',yU(uv));dotU.setAttribute('opacity','1')}else{dotU.setAttribute('opacity','0')}
-      tip.innerHTML='<b>'+eqDate(rows[idx].date,current)+'</b><br><i>USD</i> '+eqMoney(v)+(uv!==undefined?'<br><i>USDT</i> '+eqMoney(uv):'');
+      let idx=Math.floor((mx-pad.l)/slot); idx=Math.max(0,Math.min(rows.length-1,idx));
+      const px=pad.l+slot*idx, py=yAt(rows[idx].v);
+      hov.setAttribute('opacity','1'); hi.setAttribute('x',px.toFixed(2));
+      tip.innerHTML='<b>'+eqDate(rows[idx].date,current)+'</b><br><i>'+cfg.asset+'</i> $'+rows[idx].v.toFixed(2)+eqL(' interest',' 利息',' 利息');
       const cx=px/scale;
       tip.style.left=Math.max(52,Math.min((r.width||W)-52,cx))+'px';
       tip.style.top=(py/scale)+'px';
@@ -323,14 +310,12 @@ function renderEquity(d){
     hit.addEventListener('mouseleave',()=>{hov.setAttribute('opacity','0');tip.classList.remove('on')});
   }
 }
-document.addEventListener('click',e=>{
-  const b=e.target.closest('.equity-range-btn'); if(!b)return;
-  equityWindow=Number(b.dataset.eqdays)||0;
-  document.querySelectorAll('.equity-range-btn').forEach(x=>x.classList.toggle('active',x===b));
-  renderEquity(window.__lastDashboard);
-});
+function renderInterest(d){
+  renderInterestPanel({asset:'USD',chart:'#usdInterestChart',color:'#73b7ff',id:'usdInt',total:'#usdIntTotal',avg:'#usdIntAvg',range:'#usdInterestRange',note:'#usdInterestNote',label:eqL('Daily interest — USD','每日利息 — USD','每日利息 — USD')},d);
+  renderInterestPanel({asset:'USDT',chart:'#ustInterestChart',color:'#79d6d0',id:'ustInt',total:'#ustIntTotal',avg:'#ustIntAvg',range:'#ustInterestRange',note:'#ustInterestNote',label:eqL('Daily interest — USDT','每日利息 — USDT','每日利息 — USDT')},d);
+}
 let eqResizeT=null;
-window.addEventListener('resize',()=>{clearTimeout(eqResizeT);eqResizeT=setTimeout(()=>renderEquity(window.__lastDashboard),120)});
+window.addEventListener('resize',()=>{clearTimeout(eqResizeT);eqResizeT=setTimeout(()=>renderInterest(window.__lastDashboard),120)});
 function renderMarket(d){
   const host=document.querySelector('#marketBody'); if(!host)return;
   const m=(d&&d.market)||{};
@@ -412,6 +397,12 @@ function renderActivePositions(d){
   const offerPanel=document.querySelector('#positions .panel:nth-of-type(2) .panel-note'); if(offerPanel)offerPanel.textContent=offersAvailable?(offers.length+' ACTIVE'):'DETAIL UNAVAILABLE';
   const offerBody=document.querySelector('#positions .panel:nth-of-type(2) .panel-body'); if(offerBody)offerBody.textContent=!offersAvailable?'Individual open-offer details unavailable.':(offers.length?offers.length+' open funding offer'+(offers.length===1?'':'s')+' · $'+fmt(offers.reduce((sum,p)=>sum+Number(p.amount||0),0)):'No unfilled funding offers in the current snapshot.');
 }
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.equity-range-btn'); if(!b)return;
+  interestWindow=Number(b.dataset.eqdays)||0;
+  document.querySelectorAll('.equity-range-btn').forEach(x=>x.classList.toggle('active',Number(x.dataset.eqdays)===interestWindow));
+  renderInterest(window.__lastDashboard);
+});
 loadHistoricalData();
 </script>
 </body></html>
