@@ -154,3 +154,108 @@ def test_no_service_in_the_health_panel_is_paused():
     panel = re.search(r'<div class="panel-body health-list">(.*?)</div></div>', HTML, re.S)
     assert panel, "找不到系統健康 panel"
     assert "PAUSED" not in panel.group(1)
+
+
+# ---------------------------------------------------------------------------
+# Cross-page consistency: the same money must not appear as two numbers
+# ---------------------------------------------------------------------------
+
+HIST = json.loads((ROOT / "data" / "dashboard_history.json").read_text(encoding="utf-8"))
+
+
+def _daily_interest(series):
+    return {
+        row["date"]: round(b["wallet_balance"] - a["wallet_balance"], 2)
+        for a, b in zip(series, series[1:])
+        for row in [b]
+    }
+
+
+def test_earnings_tab_equals_interest_chart_total():
+    """收益分頁的近 30 天淨利息，必須等於首頁柱狀圖 30D 的合計。"""
+    daily = DATA["daily_earnings"]
+    tab_total = round(sum(row["usd_net"] + row["ust_net"] for row in daily), 2)
+
+    chart_total = 0.0
+    for symbol in ("USD", "USDT"):
+        series = DATA["snapshots"][symbol]
+        deltas = _daily_interest(series)
+        chart_total += sum(deltas[d["date"]] for d in daily)
+    assert abs(tab_total - round(chart_total, 2)) <= 0.02, (
+        f"收益分頁 {tab_total} 與柱狀圖 {round(chart_total, 2)} 對不上"
+    )
+
+
+def test_earnings_tab_starts_at_the_chart_tail():
+    """收益分頁的日期必須是快照的最後 30 天，不能停留在別的月份。"""
+    assert DATA["daily_earnings"][-1]["date"] == DATA["snapshots"]["USD"][-1]["date"]
+    assert len(DATA["daily_earnings"]) == 30
+
+
+def test_history_earnings_ledger_matches_snapshots():
+    """歷史帳本每筆：金額＝該資產當日利息，餘額＝該資產當日錢包。"""
+    deltas = {s: _daily_interest(DATA["snapshots"][s]) for s in ("USD", "USDT")}
+    wallets = {s: {r["date"]: r["wallet_balance"] for r in DATA["snapshots"][s]} for s in ("USD", "USDT")}
+
+    for row in HIST["earnings"]:
+        day, asset = row["date"][:10], row["asset"]
+        assert abs(row["amount"] - deltas[asset][day]) <= 0.02, row
+        assert abs(row["balance"] - wallets[asset][day]) <= 0.02, row
+
+
+def test_active_positions_add_up_to_credited_funds():
+    """已借出部位的合計＝快照裡的 credits_out，指標數字才有依據。"""
+    for asset in ("USD", "USDT"):
+        total = round(sum(p["amount"] for p in DATA["active_positions"] if p["asset"] == asset), 2)
+        latest = DATA["snapshots"][asset][-1]["credits_out"]
+        assert abs(total - latest) <= 0.02, f"{asset} 部位合計 {total} ≠ credits_out {latest}"
+
+        implied = sum(p["amount"] * p["rate_daily"] for p in DATA["active_positions"] if p["asset"] == asset)
+        actual = _daily_interest(DATA["snapshots"][asset])[DATA["snapshots"][asset][-1]["date"]]
+        assert abs(implied - actual) <= 0.02, f"{asset} 部位利率推算出 {implied:.3f}/日，實際 {actual}/日"
+
+
+def test_placement_and_market_rates_are_live_plausible():
+    """日利率要落在放貸市場的合理區間；年化不得出現 700% 這種數字。"""
+    for row in HIST["placements"]:
+        annual = row["rate_daily"] * 365
+        assert 0.02 <= annual <= 0.20, f"{row['id']} 年化 {annual:.1%} 不合理"
+
+    for sym, stat in DATA["market"].items():
+        assert abs(stat["frr_daily_pct"] * 365 * 100 - stat["frr_apr_pct"]) < 0.05, (
+            f"{sym} 的日利率與年化不一致"
+        )
+
+
+def test_history_bundle_is_not_stale():
+    """頁面載入的是 dashboard_history.js；只更新 .json 會讓畫面上是舊數字。"""
+    js = (ROOT / "data" / "dashboard_history.js").read_text(encoding="utf-8")
+    payload = js[js.index("{"): js.rindex("}") + 1]
+    assert json.loads(payload) == HIST, "dashboard_history.js 與 .json 不同步（畫面會顯示舊資料）"
+
+
+def test_history_ledger_covers_the_earnings_window():
+    """帳本要涵蓋收益分頁的 30 天，否則兩個分頁講的是不同時間。"""
+    first, last = HIST["earnings"][0]["date"][:10], HIST["earnings"][-1]["date"][:10]
+    assert last == DATA["snapshots"]["USD"][-1]["date"]
+    assert first <= DATA["daily_earnings"][0]["date"]
+
+
+def test_history_script_version_tracks_the_data_date():
+    """快取破除：data 換日期就要改 ?v=，否則瀏覽器會拿舊帳本。
+
+    版本字串只要以資料日期開頭即可（可再加後綴，例如 20260407b）。
+    """
+    m = re.search(r'dashboard_history\.js\?v=([A-Za-z0-9\-]+)', HTML)
+    assert m, "找不到 dashboard_history.js 的版本參數"
+    stamp = m.group(1)
+    data_date = HIST["generated_at_utc"][:10].replace("-", "")
+    assert stamp.startswith(data_date), f"帳本日期 {data_date} 但版本是 {stamp}"
+
+
+def test_placement_rows_have_the_columns_the_table_renders():
+    """表格會讀 annualized_return_pct / actual_lending_time，缺了就整欄變「—」。"""
+    for row in HIST["placements"]:
+        assert row.get("annualized_return_pct") is not None, row["id"]
+        assert row.get("actual_lending_time") not in (None, ""), row["id"]
+        assert abs(row["annualized_return_pct"] - row["rate_daily"] * 365 * 100) < 0.01

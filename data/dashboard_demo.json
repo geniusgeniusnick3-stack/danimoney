@@ -41,183 +41,183 @@
   },
   "daily_earnings": [
     {
-      "date": "2026-01-01",
-      "usd_net": 0.02,
-      "ust_net": 0.01,
-      "entries": 3
-    },
-    {
-      "date": "2026-01-02",
-      "usd_net": 0.024,
-      "ust_net": 0.013,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-03",
-      "usd_net": 0.028,
-      "ust_net": 0.016,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-04",
-      "usd_net": 0.032,
-      "ust_net": 0.019,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-05",
-      "usd_net": 0.036,
-      "ust_net": 0.022,
-      "entries": 4
-    },
-    {
-      "date": "2026-01-06",
-      "usd_net": 0.04,
-      "ust_net": 0.01,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-07",
-      "usd_net": 0.044,
-      "ust_net": 0.013,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-08",
-      "usd_net": 0.02,
-      "ust_net": 0.016,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-09",
-      "usd_net": 0.024,
-      "ust_net": 0.019,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-10",
-      "usd_net": 0.028,
-      "ust_net": 0.022,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-11",
-      "usd_net": 0.032,
-      "ust_net": 0.01,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-12",
-      "usd_net": 0.036,
-      "ust_net": 0.013,
-      "entries": 6
-    },
-    {
-      "date": "2026-01-13",
-      "usd_net": 0.04,
-      "ust_net": 0.016,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-14",
-      "usd_net": 0.044,
-      "ust_net": 0.019,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-15",
-      "usd_net": 0.02,
-      "ust_net": 0.022,
-      "entries": 1
-    },
-    {
-      "date": "2026-01-16",
-      "usd_net": 0.024,
-      "ust_net": 0.01,
-      "entries": 8
-    },
-    {
-      "date": "2026-01-17",
-      "usd_net": 0.028,
-      "ust_net": 0.013,
+      "date": "2026-03-09",
+      "usd_net": 0.26,
+      "ust_net": 0.14,
       "entries": 2
     },
     {
-      "date": "2026-01-18",
-      "usd_net": 0.032,
-      "ust_net": 0.016,
+      "date": "2026-03-10",
+      "usd_net": 0.26,
+      "ust_net": 0.14,
       "entries": 2
     },
     {
-      "date": "2026-01-19",
-      "usd_net": 0.036,
-      "ust_net": 0.019,
+      "date": "2026-03-11",
+      "usd_net": 0.26,
+      "ust_net": 0.14,
       "entries": 2
     },
     {
-      "date": "2026-01-20",
-      "usd_net": 0.04,
-      "ust_net": 0.022,
+      "date": "2026-03-12",
+      "usd_net": 0.24,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-21",
-      "usd_net": 0.044,
-      "ust_net": 0.01,
+      "date": "2026-03-13",
+      "usd_net": 0.24,
+      "ust_net": 0.12,
       "entries": 2
     },
     {
-      "date": "2026-01-22",
-      "usd_net": 0.02,
-      "ust_net": 0.013,
+      "date": "2026-03-14",
+      "usd_net": 0.22,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-23",
-      "usd_net": 0.024,
-      "ust_net": 0.016,
+      "date": "2026-03-15",
+      "usd_net": 0.22,
+      "ust_net": 0.12,
       "entries": 2
     },
     {
-      "date": "2026-01-24",
-      "usd_net": 0.028,
-      "ust_net": 0.019,
+      "date": "2026-03-16",
+      "usd_net": 0.22,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-25",
-      "usd_net": 0.032,
-      "ust_net": 0.022,
+      "date": "2026-03-17",
+      "usd_net": 0.22,
+      "ust_net": 0.12,
       "entries": 2
     },
     {
-      "date": "2026-01-26",
-      "usd_net": 0.036,
-      "ust_net": 0.01,
+      "date": "2026-03-18",
+      "usd_net": 0.23,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-27",
-      "usd_net": 0.04,
-      "ust_net": 0.013,
+      "date": "2026-03-19",
+      "usd_net": 0.23,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-28",
-      "usd_net": 0.044,
-      "ust_net": 0.016,
+      "date": "2026-03-20",
+      "usd_net": 0.23,
+      "ust_net": 0.12,
       "entries": 2
     },
     {
-      "date": "2026-01-29",
-      "usd_net": 0.02,
-      "ust_net": 0.019,
+      "date": "2026-03-21",
+      "usd_net": 0.23,
+      "ust_net": 0.13,
       "entries": 2
     },
     {
-      "date": "2026-01-30",
-      "usd_net": 0.024,
-      "ust_net": 0.022,
+      "date": "2026-03-22",
+      "usd_net": 0.23,
+      "ust_net": 0.12,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-23",
+      "usd_net": 0.22,
+      "ust_net": 0.12,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-24",
+      "usd_net": 0.22,
+      "ust_net": 0.11,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-25",
+      "usd_net": 0.22,
+      "ust_net": 0.12,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-26",
+      "usd_net": 0.22,
+      "ust_net": 0.13,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-27",
+      "usd_net": 0.23,
+      "ust_net": 0.13,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-28",
+      "usd_net": 0.24,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-29",
+      "usd_net": 0.25,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-30",
+      "usd_net": 0.25,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-03-31",
+      "usd_net": 0.27,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-01",
+      "usd_net": 0.26,
+      "ust_net": 0.15,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-02",
+      "usd_net": 0.27,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-03",
+      "usd_net": 0.26,
+      "ust_net": 0.13,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-04",
+      "usd_net": 0.25,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-05",
+      "usd_net": 0.25,
+      "ust_net": 0.14,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-06",
+      "usd_net": 0.26,
+      "ust_net": 0.15,
+      "entries": 2
+    },
+    {
+      "date": "2026-04-07",
+      "usd_net": 0.25,
+      "ust_net": 0.14,
       "entries": 2
     }
   ],
@@ -3993,9 +3993,9 @@
       "asset": "USD",
       "symbol": "fUSD",
       "kind": "credit",
-      "amount": 520.0,
+      "amount": 582.92,
       "status": "ACTIVE",
-      "rate_daily": 0.00025,
+      "rate_daily": 0.000235,
       "period_days": 30,
       "remaining_label": "21d 04h"
     },
@@ -4004,9 +4004,9 @@
       "asset": "USD",
       "symbol": "fUSD",
       "kind": "credit",
-      "amount": 465.0,
+      "amount": 458.01,
       "status": "ACTIVE",
-      "rate_daily": 0.00027,
+      "rate_daily": 0.000252,
       "period_days": 60,
       "remaining_label": "47d 16h"
     },
@@ -4015,9 +4015,9 @@
       "asset": "USDT",
       "symbol": "fUST",
       "kind": "credit",
-      "amount": 611.95,
+      "amount": 641.5,
       "status": "ACTIVE",
-      "rate_daily": 0.00022,
+      "rate_daily": 0.000209,
       "period_days": 14,
       "remaining_label": "09d 08h"
     }
@@ -4760,7 +4760,7 @@
     "fUSD": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
       "frr_apr_pct": 10,
-      "frr_daily_pct": 0.0001,
+      "frr_daily_pct": 0.000274,
       "frr_24h_min_pct": 9,
       "frr_24h_max_pct": 11,
       "avg_period_days": 30,
@@ -4773,7 +4773,7 @@
     "fUST": {
       "as_of_utc": "2026-04-07T00:00:00+00:00",
       "frr_apr_pct": 9,
-      "frr_daily_pct": 0.0001,
+      "frr_daily_pct": 0.000247,
       "frr_24h_min_pct": 8,
       "frr_24h_max_pct": 10,
       "avg_period_days": 30,
