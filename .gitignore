@@ -10,3 +10,10 @@ private_history_normalized.json
 REVIEW_SPEC.md
 __pycache__/
 *.pyc
+
+# Next.js excerpt (app/)
+app/node_modules/
+app/.next/
+app/.turbo/
+app/.vercel/
+app/*.tsbuildinfo
