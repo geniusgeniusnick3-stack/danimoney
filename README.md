@@ -1,5 +1,7 @@
 # Danimoney — Funding Operations Platform (Showcase)
 
+> **中文說明 →** [README.zh-TW.md](README.zh-TW.md)
+
 Architecture and code showcase for a **non-custodial** funding-operations SaaS:
 customers connect a restricted exchange API key, and the platform lends their
 balance on the peer-to-peer funding market on their behalf. Funds never leave
