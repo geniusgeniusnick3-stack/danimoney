@@ -518,18 +518,26 @@ SIMP_TO_TRAD = dict(zip(_SIMP_CHARS, _TRAD_CHARS))
 SIMP_TO_TRAD.pop("台", None)
 
 
+def _has_cjk(text: str) -> bool:
+    return any("\u4e00" <= ch <= "\u9fff" for ch in text)
+
+
 def _bilingual_strings() -> list[tuple[str, str, str]]:
     """把所有「簡中會用到」的字串收集起來：(來源標籤, zh-TW 值, zh-CN 值)。
 
-    四種產生點都要掃，只掃字典物件會漏掉 `t3()` 呼叫與三元分支
-    （第 4 輪外部審查指出這是資料層測試的缺口）。
+    四種產生點都要掃，只掃字典物件會漏掉函式呼叫與三元分支
+    （第 4、5 輪外部審查連續指出這裡的缺口：先是 `t3()`，再來是 `cnt()`）。
+
+    第三類刻意**不依賴函式名**：只要是「連續三個字串常值、後兩個含中文」就當成
+    (英文, 繁中, 簡中)。`t3()`／`L()`／`eqL()`／`cnt()` 以及以後新增的輔助函式
+    都會被同一條規則覆蓋，不必再逐一補名單。
     """
     out: list[tuple[str, str, str]] = []
     for tw, cn in re.findall(r"'zh-TW'\s*:\s*'([^']*)'\s*,\s*'zh-CN'\s*:\s*'([^']*)'", HTML):
         out.append(("dictionary", tw, cn))
-    for fn in ("t3", "L", "eqL"):
-        for a, b, c in re.findall(rf"\b{fn}\('([^']*)','([^']*)','([^']*)'\)", HTML):
-            out.append((f"{fn}()", b, c))
+    for a, b, c in re.findall(r"'([^']*)'\s*,\s*'([^']*)'\s*,\s*'([^']*)'", HTML):
+        if _has_cjk(b) and _has_cjk(c):
+            out.append(("triple-literal", b, c))
     for m in re.finditer(r"(?:current|lang)\s*===\s*'zh-CN'\s*\?\s*'([^']*)'", HTML):
         out.append(("ternary", "", m.group(1)))
     for v in re.findall(r"'zh-CN'\s*:\s*'([^']*)'", HTML):
