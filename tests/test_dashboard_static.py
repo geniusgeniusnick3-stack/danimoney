@@ -602,3 +602,25 @@ def test_language_is_only_selected_through_the_helpers():
         stripped = stripped.replace(sig, "")
     leftover = re.findall(r"(?:current|lang)\s*===\s*'(?:en|zh-TW|zh-CN)'", stripped)
     assert not leftover, f"helper 之外仍有 {len(leftover)} 處語言比較，請改用 t3()/isEn()/pickLang()"
+
+
+def test_language_lookup_falls_back_to_english_not_the_other_chinese():
+    """用字典索引取字時（`x[current]`、`phrases[base][lang]`），缺鍵必須退回英文原文。
+
+    第 9 輪外部審查把「依 current/lang 取字典值」也算進同一家族。這種索引不是
+    危險寫法（它沒有把同一句中文複製兩份），但前提是：缺 zh-CN 條目時要退回英文，
+    而不是退回另一種中文——否則就會出現「簡中模式顯示繁中」那個原始症狀。
+    """
+    body = script_body()
+    # localizeValue 的字典查找要有 hasOwnProperty 守衛
+    assert "hasOwnProperty.call(hit,current)?hit[current]:null" in body, \
+        "localizeValue 的字典查找沒有缺鍵退回英文的守衛"
+    # 靜態文字節點那一輪也要有同樣守衛
+    assert "Object.prototype.hasOwnProperty.call(phrases[base],lang)?phrases[base][lang]:base" in body, \
+        "phrases 查找沒有缺鍵退回原文字的守衛"
+    # 三語 helper 的預設分支必須是英文
+    for sig in (
+        "function t3(en,zh,cn){return current==='zh-TW'?zh:(current==='zh-CN'?cn:en)}",
+        "function pickLang(lang,en,zh){return lang==='en'?en:zh}",
+    ):
+        assert sig in body, f"helper 的預設分支不是英文：{sig[:40]}"
