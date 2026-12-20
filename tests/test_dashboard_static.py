@@ -416,3 +416,24 @@ def test_localisation_rules_hold_no_hardcoded_chinese():
     for key in ("day", "hour", "active", "pos", "tpe", "tradeId", "y", "mo", "dy"):
         assert f"{key}:{{'zh-TW'" in body, f"RULE_W 缺 {key}"
         assert f"{key}:{{'zh-TW'" in body and "'zh-CN'" in body, "RULE_W 缺 zh-CN 欄"
+
+
+# 由 zhconv 對本檔字典的 zh-TW 值轉簡推導出來的「轉簡會變」字集。
+# 只涵蓋本檔實際用到的字；新增字典條目若用到別的字，這張表要一起補。
+TRAD_ONLY = set(
+    "來個僅儀別動務區單圍圖執報場實寫尋對帳彙後態戶掛擋據擬數時暫會欄權歷沒淨準灣為無營狀現環產筆範紀細結統維線總"
+    "脫與處視計語說證讀貸費資軸連週運過錄錢鏈開間際預額類顯餘驗麼點"
+)
+
+
+def test_zh_cn_dictionary_values_are_simplified():
+    """字典的 zh-CN 值不得混入繁體字。
+
+    實測案例（2026-12-21 第三輪外部審查）：`'UTC+08:00'` 的 zh-CN 寫成
+    「台灣时间」，切到簡中時頂欄就露出「灣」。這類錯誤靠人眼掃不到，
+    因為同一條目的繁中欄是正確的。`台`／`臺` 屬異體用法，兩邊都允許，故不列入。
+    """
+    pairs = re.findall(r"'zh-TW'\s*:\s*'([^']*)'\s*,\s*'zh-CN'\s*:\s*'([^']*)'", HTML)
+    assert len(pairs) > 120, f"只找到 {len(pairs)} 條雙語字串，字典結構可能被改掉"
+    offenders = [(tw, cn, "".join(sorted(set(cn) & TRAD_ONLY))) for tw, cn in pairs if set(cn) & TRAD_ONLY]
+    assert not offenders, f"zh-CN 值含繁體字：{offenders[:5]}"
