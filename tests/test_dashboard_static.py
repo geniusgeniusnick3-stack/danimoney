@@ -76,18 +76,31 @@ def test_equity_panel_and_renderer_exist():
         assert f'data-eqdays="' in HTML and label in HTML
 
 
-def test_snapshot_series_compounds_instead_of_repeating():
+def test_snapshot_series_accrues_simple_interest():
+    """權益曲線是「本金＋每日固定利息」，不是複利，也不是歸零鋸齒。
+
+    每日增量必須幾乎相同（四捨五入允許 1 分錢的抖動），且永不為負。
+    """
     for symbol, principal in (("USD", 1000.0), ("USDT", 620.0)):
         series = DATA["snapshots"][symbol]
         balances = [row["wallet_balance"] for row in series]
 
         assert balances[0] == round(principal, 2)
         assert balances[-1] > balances[0], f"{symbol} equity curve does not grow"
-        # 不再有「每隔幾天歸零」的鋸齒：任何一天都不該掉回起點
-        assert min(balances) >= principal - 1, f"{symbol} equity resets to principal"
-        # 不要出現大幅回撤
-        worst = min(b - a for a, b in zip(balances, balances[1:]))
-        assert worst > -1.0, f"{symbol} has an unrealistic daily drawdown of {worst}"
+        assert min(balances) >= principal, f"{symbol} equity resets below principal"
+
+        deltas = {round(b - a, 2) for a, b in zip(balances, balances[1:])}
+        assert min(deltas) > 0, f"{symbol} has a non-positive daily delta"
+        assert len(deltas) <= 2, f"{symbol} daily accrual is not steady: {sorted(deltas)}"
+
+
+def test_both_series_cover_the_same_dates():
+    """兩條線在任何範圍（30D/90D/ALL）都要有資料，USDT 不能中途斷掉。"""
+    usd = [row["date"] for row in DATA["snapshots"]["USD"]]
+    ust = [row["date"] for row in DATA["snapshots"]["USDT"]]
+    assert usd == ust, "USD / USDT snapshot dates diverge; the USDT line would vanish"
+    # 序列要結束在儀表板的 as-of 日期
+    assert usd[-1] == DATA["generated_at_utc"][:10]
 
 
 def test_snapshot_rows_are_internally_consistent():
@@ -102,3 +115,27 @@ def test_snapshot_rows_are_internally_consistent():
 def test_dates_are_synthetic_not_production_dates():
     # 舊版 demo 曾沿用生產事件的日期（09 Oct / 08 Oct / 30 Sep / 02 Sep）
     assert not re.search(r"\b0[0-9] (Oct|Sep)\b", HTML)
+
+
+# ---------------------------------------------------------------------------
+# Consistent story: active USDT positions mean the USDT service is running
+# ---------------------------------------------------------------------------
+
+
+def test_usdt_service_is_online_when_usdt_positions_exist():
+    assets = {p["asset"] for p in DATA["active_positions"]}
+    assert "USDT" in assets, "示範資料應含 USDT 放貸部位"
+
+    health = re.findall(r'<div class="health">.*?</span></div>', HTML, re.S)
+    usdt_block = [b for b in health if "USDT funding service" in b]
+    assert usdt_block, "找不到 USDT funding service 的系統健康列"
+    block = usdt_block[0]
+    assert "PAUSED" not in block, "有 USDT 部位卻把 USDT 服務顯示成 PAUSED，自相矛盾"
+    assert "ONLINE" in block
+
+
+def test_no_service_in_the_health_panel_is_paused():
+    """系統健康面板只列服務本身；任何一個服務都不該是暫停狀態。"""
+    panel = re.search(r'<div class="panel-body health-list">(.*?)</div></div>', HTML, re.S)
+    assert panel, "找不到系統健康 panel"
+    assert "PAUSED" not in panel.group(1)
