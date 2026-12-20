@@ -1,5 +1,7 @@
 # Danimoney — Funding Operations Platform (Showcase)
 
+[![tests](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml/badge.svg)](https://github.com/geniusgeniusnick3-stack/danimoney/actions/workflows/tests.yml)
+
 > **中文說明 →** [README.zh-TW.md](README.zh-TW.md)
 
 Architecture and code showcase for a **non-custodial** funding-operations SaaS:
@@ -89,6 +91,8 @@ python3 -m pytest -q      # pytest is the only development dependency
 gate), order sizing and splitting, the replay summary, and the boundaries this
 repository claims: standard library only, no network or exchange client, no
 production policy values.
+
+CI runs the same suite on Python 3.11, 3.12 and 3.13 (`.github/workflows/tests.yml`).
 
 ## Stack
 
